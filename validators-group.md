@@ -23,9 +23,9 @@ Thus, each staked node $i$, after obtaining the RandHound randomness $rnd_e$ at 
 $$
 \begin{align*}
 ticket_{i,e,v} &= VRF_{sk_i} ("validators" || rnd_e || config_e || v) \cr
-VRF_{sk_i} &: \textit{verifiable random function} \cr
-config_e &: \textit{list of all staked validators at epoch $i$} \cr
-v &: \textit{view number}
+VRF_{sk_i}&: \textit{verifiable random function} \cr
+config_e&: \textit{list of all staked validators at epoch $i$} \cr
+v&: \textit{view number}
 \end{align*}
 $$
 
