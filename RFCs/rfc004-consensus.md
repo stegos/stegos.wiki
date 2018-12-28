@@ -151,7 +151,11 @@ The same as for <a href="#propose"><b>PROPOSE</b></a>
 #### Transitions
 
 * => <a href="#commit"><b>NEW_ROUND</b></a> if sealed block is received on time.
-* If block is not received before `deadline` when every validator form multi-signature using Precommit_Accept messages, applies this block to local blockchain copy and broadcasts this block to all nodes, including non-validators.
+* If block is not received before `deadline` when every validator:
+  - Forms multi-signature using Precommit_Accept messages.
+  - Applies this block to local blockchain copy.
+  - Broadcasts this block to all nodes, including non-validators.
+  - Moves to <a href="#commit"><b>NEW_ROUND</b></a> state.
 
 ## MESSAGES
 
