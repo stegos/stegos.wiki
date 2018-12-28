@@ -78,6 +78,12 @@ The same as for <a href="#propose"><b>Propose</b></a>
 
 Node collects all valid Prevote and Precommit messages with the same `round` and `proposal_hash`.
 
+### Transitions
+
+* => TODO <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> if `prevote_accepts` has 2/3+ votes.
+* => <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> if `prevote_reject` has 2/3+ vote.
+* => <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> on `deadline`.
+
 ### PRECOMMIT_ACCEPT
 
 Node collects all valid Prevote and Precommit messages with the same `round` and `proposal_hash`.
@@ -148,4 +154,5 @@ pub enum ConsensusMessageBody {
 ## TODO
 
 1. Node can transfer from <a href="#new_round"><b>NEW_ROUND</b></a> to <a href="#prevote_reject"><b>PREVOTE_REJECT</b></a> state if proposal has not been received before `deadline`. Our `PrevoteReject` message contains `proposal_hash` which can't be calculated without having a proposal.
+2. What to do if node is in <a href="#new_round"><b>PREVOT_REJECT</b></a> state, but 2/3+ prevoted to accept block?
  
