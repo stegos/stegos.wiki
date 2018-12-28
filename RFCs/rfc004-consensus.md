@@ -76,7 +76,13 @@ The same as for <a href="#propose"><b>Propose</b></a>
 ### PREVOTE_REJECT
 <a name="prevote_reject"></a>
 
-Node collects all valid Prevote and Precommit messages with the same `round` and `proposal_hash`.
+* A proposal has been received and node rejected this proposal OR proposal has not been received on time.
+* Node is waiting for 2/3 of PrevoteAccept or PrevoteReject messages.
+* All valid Prevote and Precommit messages of this round must be accepted and queued to `prevote_accepts`/`prevote_rejects`/`precommit_rejects`/`precommit_rejects` arrays.
+
+#### State
+
+The same as for <a href="#propose"><b>Propose</b></a>
 
 ### Transitions
 
@@ -86,13 +92,44 @@ Node collects all valid Prevote and Precommit messages with the same `round` and
 
 ### PRECOMMIT_ACCEPT
 
-Node collects all valid Prevote and Precommit messages with the same `round` and `proposal_hash`.
+* A proposal has been received.
+* Node pre-voted for this proposal.
+* 2/3+ of other nodes prevote for this proposal.
+* Node is waiting for 2/3 of PrecommitAccept or PrecommitReject messages.
+* All valid Precommit messages of this round must be accepted and queued to `precommit_rejects`/`precommit_rejects` arrays. Prevote messages don't matter anymore and can be ignored.
+
+#### State
+
+The same as for <a href="#propose"><b>Propose</b></a>
+
+### Transitions
+
+* => <a href="#commit"><b>COMMIT</b></a> if `precommit_accepts` has 2/3+ votes.
+* => TODO??? <a href="#commit"><b>NEW_ROUND</b></a> if `precommit_rejects` has 2/3+ votes.
+* => TODO??? on `deadline`.
 
 ### PRECOMMIT_REJECT
 <a name="precommit_reject"></a>
 
+### Transitions
+
+* => <a href="#commit"><b>NEW_ROUND</b></a> if `precommit_rejects` has 2/3+ votes.
+* => TODO??? if `precommit_accepts` has 2/3+ votes.
+* => TODO??? on `deadline`.
+
 ### Commit
 <a name="commit"></a>
+
+* Node is waiting for a sealed block send by leader.
+* Leader collects `request_hash_sig` from all Precommit_Accept messages and form a multi-signature.
+* Leader adds multi-signature to the block.
+* Leader applies the sealed block to local blockchain.  
+* Leader broadcasts the sealed block to ALL nodes including non-validators using some special topic.
+
+### Transitions
+
+* => <a href="#commit"><b>NEW_ROUND</b></a> if sealed block is received on time.
+* If block is not received before `deadline` when every validator form multi-signature using Precommit_Accept messages, applies this block to local blockchain copy and broadcasts this block to all nodes, including non-validators.
 
 ## Messages
 
@@ -154,5 +191,5 @@ pub enum ConsensusMessageBody {
 ## TODO
 
 1. Node can transfer from <a href="#new_round"><b>NEW_ROUND</b></a> to <a href="#prevote_reject"><b>PREVOTE_REJECT</b></a> state if proposal has not been received before `deadline`. Our `PrevoteReject` message contains `proposal_hash` which can't be calculated without having a proposal.
-2. What to do if node is in <a href="#new_round"><b>PREVOT_REJECT</b></a> state, but 2/3+ prevoted to accept block?
+2. What to do if node is in <a href="#new_round"><b>PREVOTE_REJECT</b></a> state, but 2/3+ prevoted to accept block?
  
