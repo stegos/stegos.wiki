@@ -7,7 +7,7 @@ Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pB
 
 This protocol modeled as a replicated state machine. Every state transition MUST produce a new network message.
 
-### NewRound
+### NEW_ROUND
 
 <a name="new_round"></a>
 
@@ -24,10 +24,10 @@ This protocol modeled as a replicated state machine. Every state transition MUST
 
 #### Transitions:
 
-* => <a href="#propose"><b>Propose State</b></a> on <a href="#messages"><b>Propose Message</b></a> from current leader.
-* => ??? on `CONSENSUS_TIMEOUT`.
+* => <a href="#propose"><b>PROPOSE</b></a> on <a href="#messages"><b>Propose Message</b></a> from current leader.
+* => TODO: ??? on `deadline`.
 
-### Propose State
+### PROPOSE
 <a name="propose"></a>
 
 * A proposal has been received.
@@ -51,11 +51,11 @@ This protocol modeled as a replicated state machine. Every state transition MUST
 
 #### Transitions:
 
-* => <a href="#prevote_accept"><b>PrevoteAccept State</b></a> if node accepts `Request`.
-* => <a href="#prevote_reject"><b>PrevoteReject State</b></a> if node rejects `Request`.
-* => **PANIC** on `deadline. `deadline` must never occur because node must finish validation before `deadline`. Otherwise either node's performance is not enough or `CONSENSUS_TIMEOUT` is unrealistic. Nothing except **PANIC** can be done in both cases.
+* => <a href="#prevote_accept"><b>PREVOTE_ACCEPT</b></a> if node accepts `Request`.
+* => <a href="#prevote_reject"><b>PREVOTE_REJECT</b></a> if node rejects `Request`.
+* => **PANIC** on `deadline`. `deadline` must never occur because node must finish validation before `deadline`. Otherwise either node's performance is not enough or `CONSENSUS_TIMEOUT` is unrealistic. Nothing except **PANIC** can be done in both cases.
 
-### Prevote_Accept
+### PREVOTE_ACCEPT
 <a name="prevote_accept"></a>
 
 * A proposal has been received.
@@ -69,20 +69,20 @@ The same as for <a href="#propose"><b>Propose</b></a>
 
 ### Transitions
 
-* => <a href="#precommit_accept"><b>PrecommitAccept State</b></a> if `prevote_accepts` has 2/3+ votes.
-* => <a href="#prevote_reject"><b>PrecommitReject State</b></a> if `prevote_reject` has 2/3+ vote.
-* => <a href="#prevote_reject"><b>PrecommitReject State</b></a> on `deadline`.
+* => <a href="#precommit_accept"><b>PRECOMMIT_ACCEPT</b></a> if `prevote_accepts` has 2/3+ votes.
+* => <a href="#prevote_reject"><b>PRECOMMIT_REJECT</b></a> if `prevote_reject` has 2/3+ vote.
+* => <a href="#prevote_reject"><b>PRECOMMIT_REJECT</b></a> on `deadline`.
 
-### Prevote_Reject
+### PREVOTE_REJECT
 <a name="prevote_reject"></a>
 
 Node collects all valid Prevote and Precommit messages with the same `round` and `proposal_hash`.
 
-### Precommit_Accept
+### PRECOMMIT_ACCEPT
 
 Node collects all valid Prevote and Precommit messages with the same `round` and `proposal_hash`.
 
-### Precommit_Reject
+### PRECOMMIT_REJECT
 <a name="precommit_reject"></a>
 
 ### Commit
