@@ -71,14 +71,14 @@ TODO: draw a new state diagram.
 * Nodes moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL"</b></a> if 2/3 of PrecommitReject votes have been collected (node's own vote doesn't matter).
 * Node accepts `SealedBlock` if it has 2/3 of votes (own vote doesn't matter) and moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL</b></a>.
 
+TODO: timeout and locks
+
 ### WAIT_COMMIT
 <a name="wait_precommit"></a>
  
 * Leader creates multisignature, sends `SealedBlock` and moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL</b></a> if 2/3 of PrecommitAccept votes have been collected and these 2/3 includes leader's PrecommitAccept.
 * Node accepts `SealedBlock` if it has 2/3 of votes (own vote doesn't matter) and moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL</b></a>.
 * Node plays leader's role on `deadline` (only if this node PreVoted and Precommited to this block).
-
-TODO: timeout and locks
 
 ## MESSAGES
 
