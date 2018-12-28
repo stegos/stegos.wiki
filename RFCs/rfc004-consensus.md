@@ -25,7 +25,7 @@ This protocol modeled as a replicated state machine. Every state transition MUST
 #### Transitions:
 
 * => <a href="#propose"><b>PROPOSE</b></a> on <a href="#messages"><b>Propose Message</b></a> from current leader.
-* => TODO: ??? on `deadline`.
+* => <a href="#prevote_reject"><b>PREVOTE_REJECT</b></a> on `deadline`.
 
 ### PROPOSE
 <a name="propose"></a>
@@ -144,3 +144,8 @@ pub enum ConsensusMessageBody {
 [1]: http://pmg.csail.mit.edu/papers/osdi99.pdf
 [2]: https://allquantor.at/blockchainbib/pdf/buchman2016tendermint.pdf
 
+
+## Unresolved Issues
+
+1. Node can transfer from <a href="#new_round"><b>NEW_ROUND</b></a> to <a href="#prevote_reject"><b>PREVOTE_REJECT</b></a> state if proposal has not been received before `deadline. Our `PrevoteReject` message contains `proposal_hash` which can't be calculated without having a proposal.
+ 
