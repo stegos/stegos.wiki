@@ -5,6 +5,8 @@ Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pB
 
 ![State Diagram](https://raw.githubusercontent.com/wiki/stegos/stegos/RFCs/tendermint-state-diagram.png)
 
+This protocol modeled as a replicated state machine. Every state transition MUST produce a new network message.
+
 ### NewRound
 
 <a name="new_round"></a>
@@ -22,7 +24,7 @@ Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pB
 
 #### Transitions:
 
-* => <a href="#propose"><b>Propose State</b></a> on <a href="#messages">Propose Message</a> from current leader.
+* => <a href="#propose"><b>Propose State</b></a> on <a href="#messages"><b>Propose Message</b></a> from current leader.
 * => ??? on `CONSENSUS_TIMEOUT`.
 
 ### Propose State
