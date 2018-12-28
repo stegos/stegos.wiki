@@ -22,7 +22,7 @@ Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pB
 
 #### Transitions:
 
-* => <a href="#propose"><b>Propose State</b></a> on <a href="messages">Propose Message</a> from current leader.
+* => <a href="#propose"><b>Propose State</b></a> on <a href="#messages">Propose Message</a> from current leader.
 * => ??? on `CONSENSUS_TIMEOUT`.
 
 ### Propose State
@@ -64,7 +64,7 @@ Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pB
 
 #### State
 
-The same as for <a href="propose"><b>Propose</b></a>
+The same as for <a href="#propose"><b>Propose</b></a>
 
 ### Transitions
 
