@@ -73,6 +73,7 @@ TODO: draw a new state diagram.
 * Node doesn't accept Prevote messages anymore.
 * Nodes moves to <a href="#wait_commit"><b>WAIT_COMMIT</b></a> if 2/3 of PrecommitAccept votes have been collected (node's own vote doesn't matter).
 * Nodes moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL"</b></a> if 2/3 of PrecommitReject votes have been collected (node's own vote doesn't matter).
+* Node accepts `SealedBlock` if it has 2/3 of votes (own vote doesn't matter) and moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL</b></a>.
 
 ### WAIT_COMMIT
 <a name="wait_precommit"></a>
