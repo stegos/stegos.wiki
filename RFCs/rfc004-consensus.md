@@ -25,10 +25,10 @@ TODO: draw a new state diagram.
 
 * A new round has started. 
 * No proposal received yet. 
-* Node is waiting for a proposal signed by `leader`.
-* Leader is forming Proposal and sends it to the network.
-* Node moves to <a href="#wait_precommit"><b>WAIT_PREVOTE</b></a> when a signed proposal is received from current leader.
-* Node sends PrevoteReject and moves to <a href="#wait_precommit"><b>WAIT_PREVOTE</b></a> on `deadline`.
+* `Node` is waiting for a proposal signed by `Leader`.
+* `Leader` is forming `Proposal` and sends it to the network.
+* `Node` moves to <a href="#wait_precommit"><b>WAIT_PREVOTE</b></a> when a signed `Proposal` is received from the current `Leader`.
+* `Node` sends `PrevoteReject` message and moves to <a href="#wait_precommit"><b>WAIT_PREVOTE</b></a> on `deadline`.
 
 #### State
 
@@ -40,45 +40,45 @@ TODO: draw a new state diagram.
 ### WAIT_PREVOTE
 <a name="wait_prevote"></a>
 
-* If proposal has been received then node validates proposal and sends either `PrevoteAccept` or `PrevoteReject` before `deadline`. Node PANICS if it can't finish validation before `deadline`.
-* Node collects all valid Prevote and Precommit messages for this round.
-* Node sends `PrecommitAccept` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> if it has accepted proposal and 2/3 of PrevoteAccept messages have been collected.
-* Node sends `PrecommitReject` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> if it has rejected accepted but 2/3 of PrevoteReject have been collected.
-* Node sends `PrecommitReject` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> if it has rejected proposal and 2/3 of PrevoteReject messages have been collected.
-* Node sends `PrecommitReject` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> if it has rejected proposal but 2/3 of PrevoteAccept have been collected.
+* If `Proposal` has been received then node validates `Proposal` and sends either `PrevoteAccept` or `PrevoteReject` before `deadline`. Node `PANICS` if it can't finish validation before `deadline`.
+* Node collects all valid `Prevote` and `Precommit` messages for this round.
+* Node sends `PrecommitAccept` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> if it has accepted proposal and 2/3 of `PrevoteAccept` messages have been collected.
+* Node sends `PrecommitReject` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> if it has rejected accepted but 2/3 of PrevoteReject have been collected. **[???]**
+* Node sends `PrecommitReject` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> if it has rejected proposal and 2/3 of PrevoteReject messages have been collected. **[???]**
+* Node sends `PrecommitReject` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> if it has rejected proposal but 2/3 of `PrevoteAccept` have been collected.
 * Node sends `PrecommitReject` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> on `deadline`.
 
 #### State
 
 - `round: u64` - round ID.
 - `deadline: Instant` - deadline when state must be changed.
-- `leader: SecurePublicKey` - leader's PBC secure public key.
-- `validators: Set<SecurePublicKey>` - the list of validators, including leader.
+- `leader: SecurePublicKey` - `Leader's` PBC secure public key.
+- `validators: Set<SecurePublicKey>` - the list of validators, including `Leader`.
 - `request: Request` - a request to negotiate
 - `proof: Proof` - a proof needed to validate Request
 - `proposal_hash` - a hash of `Proposal` message.
-- `prevote_accepts`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteAccept votes.
-- `prevote_rejects`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteReject votes.
-- `precommit_accepts`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteAccept votes.
-- `precommit_rejects`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteReject votes.
+- `prevote_accepts`: `Map<SecurePublicKey, SecureSignature>` - the set of PrevoteAccept votes.
+- `prevote_rejects`: `Map<SecurePublicKey, SecureSignature>` - the set of PrevoteReject votes.
+- `precommit_accepts`: `Map<SecurePublicKey, SecureSignature>` - the set of PrevoteAccept votes.
+- `precommit_rejects`: `Map<SecurePublicKey, SecureSignature>` - the set of PrevoteReject votes.
 
 ### WAIT_PRECOMMIT
 <a name="wait_precommit"></a>
 
-* Node collects all valid Precommit messages for this round.
-* Node doesn't accept Prevote messages anymore.
-* Nodes moves to <a href="#wait_commit"><b>WAIT_COMMIT</b></a> if 2/3 of PrecommitAccept votes have been collected (node's own vote doesn't matter).
-* Nodes moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL"</b></a> if 2/3 of PrecommitReject votes have been collected (node's own vote doesn't matter).
-* Node accepts `SealedBlock` if it has 2/3 of votes (own vote doesn't matter) and moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL</b></a>.
+* `Node` collects all valid `Precommit` messages for this round.
+* `Node` does not accept `Prevote` messages anymore.
+* `Node` moves to <a href="#wait_commit"><b>WAIT_COMMIT</b></a> if 2/3 of `PrecommitAccept` votes have been collected (`Node's` own vote doesn't matter).
+* `Node` moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL"</b></a> if 2/3 of `PrecommitReject` votes have been collected (`Node's` own vote doesn't matter).
+* `Node` accepts `SealedBlock` if it has 2/3 of votes (own vote doesn't matter) and moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL</b></a>.
 
-TODO: timeout and locks
+*TODO: timeout and locks*
 
 ### WAIT_COMMIT
 <a name="wait_precommit"></a>
  
-* Leader creates multisignature, sends `SealedBlock` and moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL</b></a> if 2/3 of PrecommitAccept votes have been collected and these 2/3 includes leader's PrecommitAccept.
-* Node accepts `SealedBlock` if it has 2/3 of votes (own vote doesn't matter) and moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL</b></a>.
-* Node plays leader's role on `deadline` (only if this node PreVoted and Precommited to this block).
+* `Leader` creates multisignature, sends `SealedBlock` and moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL</b></a> if 2/3 of `PrecommitAccept` votes have been collected and these 2/3 include `Leader's` `PrecommitAccept`. **[???]**
+* `Node` accepts `SealedBlock` if it has 2/3 of votes (own vote doesn't matter) and moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL</b></a>.
+* `Node` plays `Leader's` role on `deadline` (only if this node `PreVoted` and `Precommited` to this block). **[???]**
 
 ## MESSAGES
 
