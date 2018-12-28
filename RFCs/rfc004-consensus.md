@@ -145,7 +145,7 @@ pub enum ConsensusMessageBody {
 [2]: https://allquantor.at/blockchainbib/pdf/buchman2016tendermint.pdf
 
 
-## Unresolved Issues
+## TODO
 
-1. Node can transfer from <a href="#new_round"><b>NEW_ROUND</b></a> to <a href="#prevote_reject"><b>PREVOTE_REJECT</b></a> state if proposal has not been received before `deadline. Our `PrevoteReject` message contains `proposal_hash` which can't be calculated without having a proposal.
+1. Node can transfer from <a href="#new_round"><b>NEW_ROUND</b></a> to <a href="#prevote_reject"><b>PREVOTE_REJECT</b></a> state if proposal has not been received before `deadline`. Our `PrevoteReject` message contains `proposal_hash` which can't be calculated without having a proposal.
  
