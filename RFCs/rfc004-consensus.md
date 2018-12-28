@@ -31,6 +31,7 @@ This protocol modeled as a replicated state machine. Every state transition MUST
 * A new round has started. 
 * No proposal received yet. 
 * Node is waiting for a proposal signed by `leader`.
+* Leader is forming Proposal and sends it to the network.
 
 #### State
 
@@ -87,8 +88,8 @@ The same as for <a href="#propose"><b>PROPOSE</b></a>
 ### Transitions
 
 * => <a href="#precommit_accept"><b>PRECOMMIT_ACCEPT</b></a> if `prevote_accepts` has 2/3+ votes.
-* => <a href="#prevote_reject"><b>PRECOMMIT_REJECT</b></a> if `prevote_reject` has 2/3+ vote.
-* => <a href="#prevote_reject"><b>PRECOMMIT_REJECT</b></a> on `deadline`.
+* => <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> if `precommit_reject` has 2/3+ vote.
+* => <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> on `deadline`.
 
 ### PREVOTE_REJECT
 <a name="prevote_reject"></a>
@@ -103,7 +104,7 @@ The same as for <a href="#propose"><b>PROPOSE</b></a>
 
 #### Transitions
 
-* => TODO <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> if `prevote_accepts` has 2/3+ votes.
+* => TODO??? <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> if `prevote_accepts` has 2/3+ votes.
 * => <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> if `prevote_reject` has 2/3+ vote.
 * => <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> on `deadline`.
 
@@ -122,7 +123,7 @@ The same as for <a href="#propose"><b>PROPOSE</b></a>
 #### Transitions
 
 * => <a href="#commit"><b>COMMIT</b></a> if `precommit_accepts` has 2/3+ votes.
-* => TODO??? <a href="#commit"><b>NEW_ROUND</b></a> if `precommit_rejects` has 2/3+ votes.
+* => TODO??? **PANIC** if `precommit_rejects` has 2/3+ votes. Network is forked in this case. It can only happen when more then 1/3 of nodes are Byzantine.
 * => TODO??? on `deadline`.
 
 ### PRECOMMIT_REJECT
@@ -220,7 +221,8 @@ pub enum ConsensusMessageBody {
 
 <a name="todo"></a>
 
-1. Node can transfer from <a href="#new_round"><b>NEW_ROUND</b></a> to <a href="#prevote_reject"><b>PREVOTE_REJECT</b></a> state if proposal has not been received before `deadline`. Our `PrevoteReject` message contains `proposal_hash` which can't be calculated without having a proposal.
-2. What to do if node is in <a href="#new_round"><b>PREVOTE_REJECT</b></a> state, but 2/3+ prevoted to accept block?
-3. If sealed block is not received before `deadline` in `COMMIT` phase when every validator node forms multi-sign (can be different of different nodes), seal the block, applies this block to local blockchain copy and broadcast block to the network.
+1. Node can transfer from <a href="#new_round"><b>NEW_ROUND</b></a> to <a href="#prevote_reject"><b>PREVOTE_REJECT</b></a> state if proposal has not been received before `deadline`. Our `PrevoteReject` message contains `proposal_hash` which can't be calculated without having a proposal. (remove `proposal_hash` from requests`).
+2. What to do if node is in <a href="#new_round"><b>PREVOTE_REJECT</b></a> state, but 2/3+ pre-voted to accept proposal? (move to PREVOTE_REJECT anyway).
+3. What to do if node is in <a href="#new_round"><b>PRECOMMIT_ACCEPT</b></a> state, but 2/3+ pre-commited to reject the proposal? (PANIC!)
+4. If sealed block is not received before `deadline` in `COMMIT` phase when every validator node forms multi-sign (can be different of different nodes), seal the block, applies this block to local blockchain copy and broadcast block to the network.
  
