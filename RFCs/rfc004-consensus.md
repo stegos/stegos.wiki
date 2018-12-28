@@ -24,7 +24,7 @@ TODO: draw a new state diagram.
 <a name="wait_proposal"></a>
 
 * A new round has started. 
-* No proposal received yet. 
+* No `Proposal` received yet. 
 * `Node` is waiting for a proposal signed by `Leader`.
 * `Leader` is forming `Proposal` and sends it to the network.
 * `Node` moves to <a href="#wait_precommit"><b>WAIT_PREVOTE</b></a> when a signed `Proposal` is received from the current `Leader`.
