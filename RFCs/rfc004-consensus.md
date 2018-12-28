@@ -1,9 +1,67 @@
-Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pBFT)** [[1]] protocol in **Tendermint** [[2]] interpretation for for blockchain.
+Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pBFT)** [[1]] protocol with **Tendermint** [[2]] adapation for blockchain.
 
 
 ## States
 
 ![State Diagram](https://raw.githubusercontent.com/wiki/stegos/stegos/RFCs/tendermint-state-diagram.png)
+
+
+### NewRound
+
+<a name="new_round"></a>
+
+A new round started. No proposal received yet.
+
+#### State
+
+- `round: u64` - round ID.
+- `deadline: Instant` - deadline when state must be changed.
+- `leader: SecurePublicKey` - leader's PBC secure public key.
+- `validators: Set<SecurePublicKey>` - the list of validators, including leader.
+
+#### Transitions:
+
+* => <a href="propose"><b>Propose State</b></a> on <a href="messages">Propose Message</a> from current leader.
+* => ??? on `CONSENSUS_TIMEOUT`.
+
+### Propose State
+<a name="propose"></a>
+
+Proposal received and node is validating it.
+
+#### State
+
+- `round: u64` - round ID.
+- `deadline: Instant` - deadline when state must be changed.
+- `leader: SecurePublicKey` - leader's PBC secure public key.
+- `validators: Set<SecurePublicKey>` - the list of validators, including leader.
+- `request: Request` - a request to negotiate
+- `proof: Proof` - a proof needed to validate Request
+- `proposal_hash` - a hash of `Proposal` message.
+- `prevote_accepts`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteAccept votes.
+- `prevote_rejects`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteReject votes.
+- `precommit_accepts`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteAccept votes.
+- `precommit_rejects`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteReject votes.
+
+#### Transitions:
+
+* => <a href="prevote_accept"><b>PrevoteAccept State</b></a> if node accepts `Request`.
+* => <a href="prevote_reject"><b>PrevoteReject State</b></a> if node rejects `Request`.
+
+Node must finish validation before `deadline`
+
+
+
+### Prevote_Accept
+
+### Prevote_Reject
+
+### Precommit_Accept
+
+### Precommit_Reject
+
+### Commit
+
 
 
 ## Messages
@@ -24,13 +82,14 @@ pub struct ConsensusMessage {
 
 Payload:
 
+<a name="messages"></a>
 ```
 pub enum ConsensusMessageBody {
     Propose {
         // A request to sign
         request: Request, // a request to sign
 
-        // A proof needed to sign Request.
+        // A proof needed to validate Request.
         // Used by Validators to check that Request is valid.
         proof: Proof, 
 
