@@ -76,7 +76,7 @@ TODO: draw a new state diagram.
 ### WAIT_COMMIT
 <a name="wait_precommit"></a>
  
-* `Leader` creates multisignature, sends `SealedBlock` and moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL</b></a> if 2/3 of `PrecommitAccept` votes have been collected and these 2/3 include `Leader's` `PrecommitAccept`. **[???]**
+* `Leader` creates multisignature, sends `SealedBlock` and moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL</b></a> if 2/3 of `PrecommitAccept` votes have been collected and these 2/3 include `Leader's` `PrecommitAccept`.
 * `Node` accepts `SealedBlock` if it has 2/3 of votes (own vote doesn't matter) and moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL</b></a>.
 * `Node` seals the block and sends it to the network on `deadline` (only if this node `PreVoted` and `Precommited` to this block). 
 
