@@ -4,17 +4,16 @@ Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pB
 
 1. <a href="#states">STATES</a>
 
-* <a href="#new_round">NEW_ROUND</a>
-* <a href="#propose">PROPOSE</a>
-* <a href="#prevote_accept">PREVOTE_ACCEPT</a>
-* <a href="#prevote_reject">PREVOTE_REJECT</a>
-* <a href="#precommit_accept">PRECOMMIT_ACCEPT</a>
-* <a href="#precommit_reject">PRECOMMIT_REJECT</a>
-* <a href="#commit">COMMIT</a>
+* <a href="#wait_proposal">WAIT_PROPOSAL</a>
+* <a href="#wait_prevote">WAIT_PREVOTE</a>
+* <a href="#wait_precommit">WAIT_PRECOMMIT</a>
+* <a href="#wait_commit">WAIT_COMMIT</a>
 
-2. <a href="#messages">MESSAGES</a>
+2. <a href="#implementation">IMPLEMENTATION</a>
 
-3. <a href="#todo">TODO</a>
+3. <a href="#messages">MESSAGES</a>
+
+4. <a href="#todo">TODO</a>
 
 ## STATES
 
@@ -24,9 +23,9 @@ Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pB
 
 This protocol modeled as a replicated state machine. Every state transition MUST produce a new network message.
 
-### NEW_ROUND
+### WAIT_PROPOSAL
 
-<a name="new_round"></a>
+<a name="wait_proposal"></a>
 
 * A new round has started. 
 * No proposal received yet. 
@@ -45,15 +44,36 @@ This protocol modeled as a replicated state machine. Every state transition MUST
 * => <a href="#propose"><b>PROPOSE</b></a> on <a href="#messages"><b>Propose Message</b></a> from current leader.
 * => <a href="#prevote_reject"><b>PREVOTE_REJECT</b></a> on `deadline`.
 
-### PROPOSE
-<a name="propose"></a>
+### WAIT_PREVOTE
+<a name="wait_prevote"></a>
 
 * A proposal has been received.
-* Node is validating the proposal. 
-* Node must finish validation before `deadline`.
-* Node collects all valid Prevote and Precommit messages with the same `round` and `proposal_hash`.
+* Node validates proposal and send either `PrevoteAccept` or `PrevoteReject` before `deadline`.
+* Node PANICS if it can't finish validation before `deadline.
+* Node collects all valid Prevote and Precommit messages for this round.
+* Node sends `PrecommitAccept` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> if it has accepted proposal and 2/3 of PrevoteAccept messages have been collected.
+* Node sends `PrecommitReject` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> if it has rejected proposal and 2/3 of PrevoteRejected messages have been collected.
+* Node sends `PrecommitReject` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> if it has rejected proposal but 2/3 of PrevoteAccept have been collected.
+* Node sends `PrecommitReject` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> otherwise on `deadline`.
 
-#### State
+### WAIT_PRECOMMIT
+<a name="wait_precommit"></a>
+
+* Node collects all valid Precommit messages for this round.
+* Node doesn't accept Prevote messages anymore.
+* Nodes moves to <a href="#wait_commit"><b>WAIT_COMMIT</b></a> if 2/3 of PrecommitAccept votes have been collected (node's own vote doesn't matter).
+* Nodes moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL"</b></a> if 2/3 of PrecommitReject votes have been collected (node's own vote doesn't matter).
+
+### WAIT_COMMIT
+<a name="wait_precommit"></a>
+ 
+* Leader creates multisignature, sends `SealedBlock` and moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL</b></a> if 2/3 of PrecommitAccept votes have been collected and these 2/3 includes leader's PrecommitAccept.
+* Node accepts `SealedBlock` if it has 2/3 of votes (own vote doesn't matter) and moves to <a href="#wait_proposal"><b>WAIT_PROPOSAL</b></a>.
+* Node plays leader's role on `deadline` (only if this node PreVoted and Precommited to this block).
+
+TODO: timeout and locks
+
+## STATE IMPLEMENTATION
 
 - `round: u64` - round ID.
 - `deadline: Instant` - deadline when state must be changed.
@@ -66,97 +86,6 @@ This protocol modeled as a replicated state machine. Every state transition MUST
 - `prevote_rejects`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteReject votes.
 - `precommit_accepts`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteAccept votes.
 - `precommit_rejects`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteReject votes.
-
-#### Transitions:
-
-* => <a href="#prevote_accept"><b>PREVOTE_ACCEPT</b></a> if node accepts `Request`.
-* => <a href="#prevote_reject"><b>PREVOTE_REJECT</b></a> if node rejects `Request`.
-* => **PANIC** on `deadline`. `deadline` must never occur because node must finish validation before `deadline`. Otherwise either node's performance is not enough or `CONSENSUS_TIMEOUT` is unrealistic. Nothing except **PANIC** can be done in both cases.
-
-### PREVOTE_ACCEPT
-<a name="prevote_accept"></a>
-
-* A proposal has been received.
-* Node accepted this proposal.
-* Node is waiting for 2/3 of PrevoteAccept or PrevoteReject messages.
-* All valid Prevote and Precommit messages of this round must be accepted and queued to `prevote_accepts`/`prevote_rejects`/`precommit_rejects`/`precommit_rejects` arrays.
-
-#### State
-
-The same as for <a href="#propose"><b>PROPOSE</b></a>
-
-### Transitions
-
-* => <a href="#precommit_accept"><b>PRECOMMIT_ACCEPT</b></a> if `prevote_accepts` has 2/3+ votes.
-* => <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> if `precommit_reject` has 2/3+ vote.
-* => <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> on `deadline`.
-
-### PREVOTE_REJECT
-<a name="prevote_reject"></a>
-
-* A proposal has been received and node rejected this proposal OR proposal has not been received on time.
-* Node is waiting for 2/3 of PrevoteAccept or PrevoteReject messages.
-* All valid Prevote and Precommit messages of this round must be accepted and queued to `prevote_accepts`/`prevote_rejects`/`precommit_rejects`/`precommit_rejects` arrays.
-
-#### State
-
-The same as for <a href="#propose"><b>PROPOSE</b></a>
-
-#### Transitions
-
-* => TODO??? <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> if `prevote_accepts` has 2/3+ votes.
-* => <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> if `prevote_reject` has 2/3+ vote.
-* => <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> on `deadline`.
-
-### PRECOMMIT_ACCEPT
-
-* A proposal has been received.
-* Node pre-voted for this proposal.
-* 2/3+ of other nodes prevote for this proposal.
-* Node is waiting for 2/3 of PrecommitAccept or PrecommitReject messages.
-* All valid Precommit messages of this round must be accepted and queued to `precommit_rejects`/`precommit_rejects` arrays. Prevote messages don't matter anymore and can be ignored.
-
-#### State
-
-The same as for <a href="#propose"><b>PROPOSE</b></a>
-
-#### Transitions
-
-* => <a href="#commit"><b>COMMIT</b></a> if `precommit_accepts` has 2/3+ votes.
-* => TODO??? **PANIC** if `precommit_rejects` has 2/3+ votes. Network is forked in this case. It can only happen when more then 1/3 of nodes are Byzantine.
-* => TODO??? on `deadline`.
-
-### PRECOMMIT_REJECT
-<a name="precommit_reject"></a>
-
-### Transitions
-
-* => <a href="#commit"><b>NEW_ROUND</b></a> if `precommit_rejects` has 2/3+ votes.
-* => TODO??? if `precommit_accepts` has 2/3+ votes.
-* => TODO??? on `deadline`.
-
-## COMMIT
-
-<a name="commit"></a>
-
-* Node is waiting for a sealed block send by leader.
-* Leader collects `request_hash_sig` from all Precommit_Accept messages and form a multi-signature.
-* Leader adds multi-signature to the block.
-* Leader applies the sealed block to local blockchain.  
-* Leader broadcasts the sealed block to ALL nodes including non-validators using some special topic.
-
-#### State
-
-The same as for <a href="#propose"><b>PROPOSE</b></a>
-
-#### Transitions
-
-* => <a href="#commit"><b>NEW_ROUND</b></a> if sealed block is received on time.
-* If block is not received before `deadline` when every validator:
-  - Forms multi-signature using Precommit_Accept messages.
-  - Applies this block to local blockchain copy.
-  - Broadcasts this block to all nodes, including non-validators.
-  - Moves to <a href="#commit"><b>NEW_ROUND</b></a> state.
 
 ## MESSAGES
 
@@ -215,14 +144,3 @@ pub enum ConsensusMessageBody {
  
 [1]: http://pmg.csail.mit.edu/papers/osdi99.pdf
 [2]: https://allquantor.at/blockchainbib/pdf/buchman2016tendermint.pdf
-
-
-## TODO
-
-<a name="todo"></a>
-
-1. Node can transfer from <a href="#new_round"><b>NEW_ROUND</b></a> to <a href="#prevote_reject"><b>PREVOTE_REJECT</b></a> state if proposal has not been received before `deadline`. Our `PrevoteReject` message contains `proposal_hash` which can't be calculated without having a proposal. (remove `proposal_hash` from requests`).
-2. What to do if node is in <a href="#new_round"><b>PREVOTE_REJECT</b></a> state, but 2/3+ pre-voted to accept proposal? (move to PREVOTE_REJECT anyway).
-3. What to do if node is in <a href="#new_round"><b>PRECOMMIT_ACCEPT</b></a> state, but 2/3+ pre-commited to reject the proposal? (PANIC!)
-4. If sealed block is not received before `deadline` in `COMMIT` phase when every validator node forms multi-sign (can be different of different nodes), seal the block, applies this block to local blockchain copy and broadcast block to the network.
- 
