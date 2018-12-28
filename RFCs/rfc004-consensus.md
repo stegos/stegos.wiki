@@ -19,9 +19,9 @@ Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pB
 
 <a name="states"></a>
 
-![State Diagram](https://raw.githubusercontent.com/wiki/stegos/stegos/RFCs/tendermint-state-diagram.png)
+TODO: draw a new state diagram.
 
-This protocol modeled as a replicated state machine. Every state transition MUST produce a new network message.
+![State Diagram](https://raw.githubusercontent.com/wiki/stegos/stegos/RFCs/tendermint-state-diagram.png)
 
 ### WAIT_PROPOSAL
 
