@@ -53,8 +53,7 @@ This protocol modeled as a replicated state machine. Every state transition MUST
 
 * => <a href="#prevote_accept"><b>PrevoteAccept State</b></a> if node accepts `Request`.
 * => <a href="#prevote_reject"><b>PrevoteReject State</b></a> if node rejects `Request`.
-
-**Timeout** is never occur here because node MUST finish validation before `deadline`.
+* => **PANIC** on `deadline. `deadline` must never occur because node must finish validation before `deadline`. Otherwise either node's performance is not enough or `CONSENSUS_TIMEOUT` is unrealistic. Nothing except **PANIC** can be done in both cases.
 
 ### Prevote_Accept
 <a name="prevote_accept"></a>
