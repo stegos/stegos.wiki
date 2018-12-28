@@ -10,7 +10,9 @@ Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pB
 
 <a name="new_round"></a>
 
-A new round started. No proposal received yet.
+* A new round has started. 
+* No proposal received yet. 
+* Node is waiting for a proposal signed by `leader`.
 
 #### State
 
@@ -27,7 +29,10 @@ A new round started. No proposal received yet.
 ### Propose State
 <a name="propose"></a>
 
-Proposal received and node is validating it.
+* A proposal has been received.
+* Node is validating the proposal. 
+* Node must finish validation before `deadline`.
+* Node collects all valid Prevote and Precommit messages with the same `round` and `proposal_hash`.
 
 #### State
 
@@ -48,15 +53,32 @@ Proposal received and node is validating it.
 * => <a href="prevote_accept"><b>PrevoteAccept State</b></a> if node accepts `Request`.
 * => <a href="prevote_reject"><b>PrevoteReject State</b></a> if node rejects `Request`.
 
-Node must finish validation before `deadline`
-
-
+**Timeout** is never occur here because node MUST finish validation before `deadline`.
 
 ### Prevote_Accept
 
+* A proposal has been received.
+* Node accepted this proposal.
+* Node is waiting for 2/3 of PrevoteAccept or PrevoteReject messages.
+* All valid Prevote and Precommit messages of this round must be accepted and queued to `prevote_accepts`/`prevote_rejects`/`precommit_rejects`/`precommit_rejects` arrays.
+
+#### State
+
+The same as for <a href="propose"><b>Propose</b></a>
+
+### Transitions
+
+* => <a href="precommit_accept"><b>PrecommitAccept State</b></a> if `prevote_accepts` has 2/3+ votes.
+* => <a href="prevote_reject"><b>PrecommitReject State</b></a> if `prevote_reject` has 2/3+ vote.
+* => <a href="prevote_reject"><b>PrecommitReject State</b></a> on `deadline`.
+
 ### Prevote_Reject
 
+Node collects all valid Prevote and Precommit messages with the same `round` and `proposal_hash`.
+
 ### Precommit_Accept
+
+Node collects all valid Prevote and Precommit messages with the same `round` and `proposal_hash`.
 
 ### Precommit_Reject
 
