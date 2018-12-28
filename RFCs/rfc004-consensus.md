@@ -192,4 +192,5 @@ pub enum ConsensusMessageBody {
 
 1. Node can transfer from <a href="#new_round"><b>NEW_ROUND</b></a> to <a href="#prevote_reject"><b>PREVOTE_REJECT</b></a> state if proposal has not been received before `deadline`. Our `PrevoteReject` message contains `proposal_hash` which can't be calculated without having a proposal.
 2. What to do if node is in <a href="#new_round"><b>PREVOTE_REJECT</b></a> state, but 2/3+ prevoted to accept block?
+3. If sealed block is not received before `deadline` in `COMMIT` phase when every validator node forms multi-sign (can be different of different nodes), seal the block, applies this block to local blockchain copy and broadcast block to the network.
  
