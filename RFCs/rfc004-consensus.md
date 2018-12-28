@@ -27,6 +27,8 @@ TODO: draw a new state diagram.
 * No proposal received yet. 
 * Node is waiting for a proposal signed by `leader`.
 * Leader is forming Proposal and sends it to the network.
+* Node moves to <a href="#wait_precommit"><b>WAIT_PREVOTE</b></a> when a signed proposal is received from current leader.
+* Node sends PrevoteReject and moves to <a href="#wait_precommit"><b>WAIT_PREVOTE</b></a> on `deadline`.
 
 #### State
 
@@ -34,11 +36,6 @@ TODO: draw a new state diagram.
 - `deadline: Instant` - deadline when state must be changed.
 - `leader: SecurePublicKey` - leader's PBC secure public key.
 - `validators: Set<SecurePublicKey>` - the list of validators, including leader.
-
-#### Transitions:
-
-* => <a href="#propose"><b>PROPOSE</b></a> on <a href="#messages"><b>Propose Message</b></a> from current leader.
-* => <a href="#prevote_reject"><b>PREVOTE_REJECT</b></a> on `deadline`.
 
 ### WAIT_PREVOTE
 <a name="wait_prevote"></a>
