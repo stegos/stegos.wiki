@@ -3,7 +3,7 @@ Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pB
 
 ## States
 
-[[RFCs/tenderming-state-diagram.png]]
+[[tenderming-state-diagram.png]]
 
 ### 
 
