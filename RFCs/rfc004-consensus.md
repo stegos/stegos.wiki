@@ -1,6 +1,6 @@
 Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pBFT)** [[1]] protocol with **Tendermint** [[2]] adapation for blockchain.
 
-Table of contents:
+**Table of contents**:
 
 1. <a href="#states">STATES</a>
 
@@ -10,6 +10,7 @@ Table of contents:
 * <a href="#prevote_reject">PREVOTE_REJECT</a>
 * <a href="#precommit_accept">PRECOMMIT_ACCEPT</a>
 * <a href="#precommit_reject">PRECOMMIT_REJECT</a>
+* <a href="#commit">COMMIT</a>
 
 2. <a href="#messages">MESSAGES</a>
 
