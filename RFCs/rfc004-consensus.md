@@ -1,7 +1,23 @@
 Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pBFT)** [[1]] protocol with **Tendermint** [[2]] adapation for blockchain.
 
+Table of contents:
 
-## States
+1. <a href="#states">STATES</a>
+
+* <a href="#new_round">NEW_ROUND</a>
+* <a href="#propose">PROPOSE</a>
+* <a href="#prevote_accept">PREVOTE_ACCEPT</a>
+* <a href="#prevote_reject">PREVOTE_REJECT</a>
+* <a href="#precommit_accept">PRECOMMIT_ACCEPT</a>
+* <a href="#precommit_reject">PRECOMMIT_REJECT</a>
+
+2. <a href="#messages">MESSAGES</a>
+
+3. <a href="#todo">TODO</a>
+
+## STATES
+
+<a name="states"></a>
 
 ![State Diagram](https://raw.githubusercontent.com/wiki/stegos/stegos/RFCs/tendermint-state-diagram.png)
 
@@ -65,7 +81,7 @@ This protocol modeled as a replicated state machine. Every state transition MUST
 
 #### State
 
-The same as for <a href="#propose"><b>Propose</b></a>
+The same as for <a href="#propose"><b>PROPOSE</b></a>
 
 ### Transitions
 
@@ -82,9 +98,9 @@ The same as for <a href="#propose"><b>Propose</b></a>
 
 #### State
 
-The same as for <a href="#propose"><b>Propose</b></a>
+The same as for <a href="#propose"><b>PROPOSE</b></a>
 
-### Transitions
+#### Transitions
 
 * => TODO <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> if `prevote_accepts` has 2/3+ votes.
 * => <a href="#precommit_reject"><b>PRECOMMIT_REJECT</b></a> if `prevote_reject` has 2/3+ vote.
@@ -100,9 +116,9 @@ The same as for <a href="#propose"><b>Propose</b></a>
 
 #### State
 
-The same as for <a href="#propose"><b>Propose</b></a>
+The same as for <a href="#propose"><b>PROPOSE</b></a>
 
-### Transitions
+#### Transitions
 
 * => <a href="#commit"><b>COMMIT</b></a> if `precommit_accepts` has 2/3+ votes.
 * => TODO??? <a href="#commit"><b>NEW_ROUND</b></a> if `precommit_rejects` has 2/3+ votes.
@@ -117,7 +133,8 @@ The same as for <a href="#propose"><b>Propose</b></a>
 * => TODO??? if `precommit_accepts` has 2/3+ votes.
 * => TODO??? on `deadline`.
 
-### Commit
+## COMMIT
+
 <a name="commit"></a>
 
 * Node is waiting for a sealed block send by leader.
@@ -126,12 +143,18 @@ The same as for <a href="#propose"><b>Propose</b></a>
 * Leader applies the sealed block to local blockchain.  
 * Leader broadcasts the sealed block to ALL nodes including non-validators using some special topic.
 
-### Transitions
+#### State
+
+The same as for <a href="#propose"><b>PROPOSE</b></a>
+
+#### Transitions
 
 * => <a href="#commit"><b>NEW_ROUND</b></a> if sealed block is received on time.
 * If block is not received before `deadline` when every validator form multi-signature using Precommit_Accept messages, applies this block to local blockchain copy and broadcasts this block to all nodes, including non-validators.
 
-## Messages
+## MESSAGES
+
+<a name="messages"></a>
 
 Basic Packet Structure:
 
@@ -189,6 +212,8 @@ pub enum ConsensusMessageBody {
 
 
 ## TODO
+
+<a name="todo"></a>
 
 1. Node can transfer from <a href="#new_round"><b>NEW_ROUND</b></a> to <a href="#prevote_reject"><b>PREVOTE_REJECT</b></a> state if proposal has not been received before `deadline`. Our `PrevoteReject` message contains `proposal_hash` which can't be calculated without having a proposal.
 2. What to do if node is in <a href="#new_round"><b>PREVOTE_REJECT</b></a> state, but 2/3+ prevoted to accept block?
