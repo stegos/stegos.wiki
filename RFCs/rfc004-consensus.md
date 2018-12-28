@@ -9,11 +9,9 @@ Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pB
 * <a href="#wait_precommit">WAIT_PRECOMMIT</a>
 * <a href="#wait_commit">WAIT_COMMIT</a>
 
-2. <a href="#implementation">IMPLEMENTATION</a>
+2. <a href="#messages">MESSAGES</a>
 
-3. <a href="#messages">MESSAGES</a>
-
-4. <a href="#todo">TODO</a>
+3. <a href="#todo">TODO</a>
 
 ## STATES
 
@@ -56,6 +54,20 @@ TODO: draw a new state diagram.
 * Node sends `PrecommitReject` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> if it has rejected proposal but 2/3 of PrevoteAccept have been collected.
 * Node sends `PrecommitReject` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> otherwise on `deadline`.
 
+#### State
+
+- `round: u64` - round ID.
+- `deadline: Instant` - deadline when state must be changed.
+- `leader: SecurePublicKey` - leader's PBC secure public key.
+- `validators: Set<SecurePublicKey>` - the list of validators, including leader.
+- `request: Request` - a request to negotiate
+- `proof: Proof` - a proof needed to validate Request
+- `proposal_hash` - a hash of `Proposal` message.
+- `prevote_accepts`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteAccept votes.
+- `prevote_rejects`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteReject votes.
+- `precommit_accepts`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteAccept votes.
+- `precommit_rejects`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteReject votes.
+
 ### WAIT_PRECOMMIT
 <a name="wait_precommit"></a>
 
@@ -72,22 +84,6 @@ TODO: draw a new state diagram.
 * Node plays leader's role on `deadline` (only if this node PreVoted and Precommited to this block).
 
 TODO: timeout and locks
-
-## STATE IMPLEMENTATION
-
-<a name="implementation"></a>
-
-- `round: u64` - round ID.
-- `deadline: Instant` - deadline when state must be changed.
-- `leader: SecurePublicKey` - leader's PBC secure public key.
-- `validators: Set<SecurePublicKey>` - the list of validators, including leader.
-- `request: Request` - a request to negotiate
-- `proof: Proof` - a proof needed to validate Request
-- `proposal_hash` - a hash of `Proposal` message.
-- `prevote_accepts`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteAccept votes.
-- `prevote_rejects`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteReject votes.
-- `precommit_accepts`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteAccept votes.
-- `precommit_rejects`: Map<SecurePublicKey, SecureSignature>` - the set of PrevoteReject votes.
 
 ## MESSAGES
 
