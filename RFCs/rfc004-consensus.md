@@ -19,8 +19,6 @@ Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pB
 
 TODO: draw a new state diagram.
 
-![State Diagram](https://raw.githubusercontent.com/wiki/stegos/stegos/RFCs/tendermint-state-diagram.png)
-
 ### WAIT_PROPOSAL
 
 <a name="wait_proposal"></a>
@@ -88,6 +86,8 @@ TODO: timeout and locks
 ## MESSAGES
 
 <a name="messages"></a>
+
+![Messages](https://raw.githubusercontent.com/wiki/stegos/stegos/RFCs/tendermint-state-diagram.png)
 
 Basic Packet Structure:
 
