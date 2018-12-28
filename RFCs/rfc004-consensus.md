@@ -75,6 +75,8 @@ TODO: timeout and locks
 
 ## STATE IMPLEMENTATION
 
+<a name="implementation"></a>
+
 - `round: u64` - round ID.
 - `deadline: Instant` - deadline when state must be changed.
 - `leader: SecurePublicKey` - leader's PBC secure public key.
