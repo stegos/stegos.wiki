@@ -40,8 +40,7 @@ TODO: draw a new state diagram.
 ### WAIT_PREVOTE
 <a name="wait_prevote"></a>
 
-* A proposal has been received.
-* Node validates proposal and send either `PrevoteAccept` or `PrevoteReject` before `deadline`.
+* If proposal was received then node validates proposal and send either `PrevoteAccept` or `PrevoteReject` before `deadline`.
 * Node PANICS if it can't finish validation before `deadline.
 * Node collects all valid Prevote and Precommit messages for this round.
 * Node sends `PrecommitAccept` and moves to <a href="#wait_precommit"><b>WAIT_PRECOMMIT</b></a> if it has accepted proposal and 2/3 of PrevoteAccept messages have been collected.
