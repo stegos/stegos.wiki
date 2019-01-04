@@ -1,9 +1,7 @@
 Stegos Consensus Algorithm is based on **Practical Byzantine Fault Tolerance (pBFT)** [[1]].
 
 Unlike **Tendermint** [[2]], this protocol doesn't implement idea of rotating leaders and locks.
-The same leader is used for all rounds in epoch. The number of rounds and/or `SealedBlocks` is limited to some reasonable value.
-In case of dead leader or when +2/3 supermajority has lost, the protocol itself <a href="#failure">blocks completely</a>.
-A new `ValidatorGroup` with a new leader is created in this case.
+The same leader is used for all rounds in epoch. The number of rounds and/or `SealedBlocks` is limited to some reasonable value. In case of leader failure or when +2/3 supermajority is lost, the protocol itself <a href="#failure">blocks completely</a>. A new `ValidatorGroup` with a new leader is created in this case.
 
 **Table of contents**:
 
