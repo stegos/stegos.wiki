@@ -25,4 +25,4 @@ Valid nodes should participate in consensus, if they found that ticket, that was
 
 If by result of VRF tickets mechanism, different nodes decide about different group "candidates", the network should choose between them, by using "fork resolution mechanism".
 
-If by result of VRF tickets mechanism, no one produce new KeyBlock for time `T` then node start new round of VRF tickets mechanism, it should increase `viewchange` counter `V` and https://github.com/stegos/stegos/wiki/_new#ticket-propagation
+If by result of VRF tickets mechanism, no one produce new KeyBlock for time `T` then node start new round of VRF tickets mechanism, it should increase `viewchange` counter `V` and https://github.com/stegos/stegos/wiki/RFC004-VRF-tickets-for-random.#ticket-propagation
