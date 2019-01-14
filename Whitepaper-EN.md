@@ -305,7 +305,7 @@ Unlike other privacy tokens, green functions just like a *virtual mining rig*: t
 ​​Stegos will not hold an ICO or issue ERC20 tokens. The native tokens, STG and STX, will be available once the mainnet is launched. The STG token will be privately sold to high net-worth individuals and companies. When posted as collateral by nodes wishing to support the Stegos platform, the STG token gives the right to earn block rewards and fees in STX tokens. 100 billion STX tokens will be issued over 20 years.
 ​​
 ### ​​Funding
-​​Stegos will generate a total of 1 billion STG tokens. Up to 51.25% of STG will be privately sold to reach a target of $30M (million). Stegos has raised $15M (million) of this target in 2018. Once the mainnet is launched, STG tokens will be sold directly to the general public using the built-in DEX. 
+​​Stegos will generate a total of 1 billion STG tokens. Up to 51.25% of STG may be privately sold to reach a maximum of of $30M (million). Stegos has raised $15M (million) of this target in 2018. Once the mainnet is launched, STG tokens will be sold directly to the general public using the built-in DEX. 
 
 ## ​​Technical Overview​​
 Following is a brief technical summary, with more detail available in our Technical Paper. 
