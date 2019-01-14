@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-* Whitepaper ([EN](#whitepaper-en), [CN](#whitepaper-cn))
+* Whitepaper ([EN](whitepaper-en), [CN](whitepaper-cn))
 * Sprint Results
 ** [234](https://github.com/stegos/stegos/wiki/Sprint-%234)
 ** [235](https://github.com/stegos/stegos/wiki/Sprint-%235)
