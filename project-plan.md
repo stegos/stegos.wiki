@@ -1,4 +1,4 @@
-# Stegos Testnet-1: Project Plan
+# Stegos Testnet Project Plan
 
 ----------
 # MVP
