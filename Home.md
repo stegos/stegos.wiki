@@ -3,5 +3,5 @@
 ## Table of Contents
 
 * Whitepaper ([EN](Whitepaper-EN), [CN](Whitepaper-CN))
-* [Technical paper](https://stegos.com/docs/yellopaper.pdf)
+* [Technical paper](https://stegos.com/docs/yellowpaper.pdf)
 * [Stegos Testnet Project Plan](project-plan)
