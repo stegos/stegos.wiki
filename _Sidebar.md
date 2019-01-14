@@ -1,7 +1,7 @@
 [Home](Home)
 ---
 
-* [Project Plan](project-plan)
+* [TestNet-1 Project Plan](project-plan)
 
 * RFCs
   * [RFC001 Networking overview](rfc001-networking)
