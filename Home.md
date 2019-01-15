@@ -3,6 +3,5 @@
 ## Table of Contents
 
 * Whitepaper ([EN](Whitepaper-EN), [CN](Whitepaper-CN))
-* Sprint Results
-  * [234](https://github.com/stegos/stegos/wiki/Sprint-%234)
-  * [235](https://github.com/stegos/stegos/wiki/Sprint-%235)
+* [Technical paper](https://stegos.com/docs/yellowpaper.pdf)
+* [Stegos Testnet Project Plan](project-plan)

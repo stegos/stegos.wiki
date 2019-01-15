@@ -1,8 +1,7 @@
 [Home](Home)
 ---
 
-* Architecture
-  * [Validators Group Formation](validators-group)
+* [Stegos TestNet Project Plan](project-plan)
 
 * RFCs
   * [RFC001 Networking overview](rfc001-networking)
