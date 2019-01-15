@@ -298,7 +298,7 @@ Unlike other privacy tokens, green functions just like a *virtual mining rig*: t
 ​​Lending green to Ethan will increase his stake and his probability of earning block rewards and fees. David, the lender, can ask for his tokens at any time. Ethan is happy to earn blue tokens more often and David is happy to have his green tokens working for him.
 ​​
 ### ​​Privacy for everyone
-​​At Stegos, privacy for everyone is our passion. However, even though the price of blue tokens will be low and stable, we realize that not everyone will be able to afford them. Because of this, Stegos will bootstrap the ecosystem by giving away blue tokens to different projects in exchange for integration with the Stegos Privacy Suite or for building brand-new privacy apps. Additionally, Stegos will establish a Privacy Foundation and seed it with a pre-mine of blue tokens. A fixed percentage of each block reward will be automatically transferred to the foundation, to be given away to those most in need of privacy.
+​​At Stegos, privacy for everyone is our passion. However, even though the price of blue tokens will be low and stable, we realize that not everyone will be able to afford them. Because of this, Stegos will bootstrap the ecosystem by giving away blue tokens to different projects in exchange for integration with the Stegos Privacy Suite or for building brand-new privacy apps.
 
 ## ​​The Financials
 ### ​​No ICO
