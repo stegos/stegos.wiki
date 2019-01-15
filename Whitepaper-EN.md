@@ -60,10 +60,10 @@ Stegos uses transactional sharding to scale. Separate groups of Stegos validator
 Stegos is friendly to the environment and does not require megawatts of electricity to be spent for mining blocks. Stegos is using PoS (Proof-of-Stake) consensus, building on advancements in distributed systems theory and cryptography. Each new Stegos block must be verified and confirmed by a group of validators, all of which must put tokens in escrow (stake).
 
 
-The size of the tokens staked has a direct effect on the probability of a validator to win a block and earn transaction fees. Stegos does not have block rewards but replaces them with the *Jackpot*.
+The size of the tokens staked has a direct effect on the probability of a validator to win a block and earn block reward and transaction fees.
 
 
-This is a feature unique to Stegos and a lottery concept that everyone is familiar with. A portion of the fees from each block are added to the *Jackpot* and any stake forfeited by a validator caught cheating goes into the *Jackpot* as well.
+The *Jackpot* is a feature unique to Stegos and a lottery concept that everyone is familiar with. A portion of each block reward is added to the *Jackpot* and any stake forfeited by a validator caught cheating goes into the *Jackpot* as well.
 
 
 The *Jackpot* is distributed every few thousand blocks when validators run a cryptographic lottery based on verifiable distributed randomness. The amount in the *Jackpot* is then transferred to the winner. The longer a validator keeps its stake and participates in consensus, the higher the probability of winning the *Jackpot* lottery!
