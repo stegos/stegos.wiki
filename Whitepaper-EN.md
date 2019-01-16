@@ -22,6 +22,7 @@ Visit [our website](https://stegos.com) and join [our Telegram community](https:
 * ​​[The Financials](#the-financials)
 	* [​​No ICO](#no-ico)
 	* [Funding](#funding)
+	* [Monetary Policy](#monetary-policy)
 * ​​[Technical Overview](#technical-overview)
 	* [UTXO and Proof-of-Stake](#utxo-and-proof-of-stake)
 	* [Transactions and Non-Interactive Zero-Knowledge Proofs](#transactions-and-non-interactive-zero-knowledge-proofs)
