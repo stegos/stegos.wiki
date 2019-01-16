@@ -16,8 +16,7 @@ Visit [our website](https://stegos.com) and join [our Telegram community](https:
 	* [Vault, Charlie’s Story](#vault-charlies-story)
 * [A Channel Of Privacy](#a-channel-of-privacy)
 * [Investing in Privacy](#investing-in-privacy)
-	* [​​A Conflict of Interest](#​​a-conflict-of-interest)
-	* [The Tale of Two Tokens](#the-tale-of-two-tokens)
+	* [The Tale of a Token](#the-tale-of-two-tokens)
 	* [Passive Income](#passive-income)
 	* [Privacy For Everyone](#privacy-for-everyone)
 * ​​[The Financials](#the-financials)
@@ -248,63 +247,40 @@ All of these people have important secrets. To protect these secrets and the peo
 ​​Each of these examples is an opportunity for growth, not only for the organizations that sign on with Stegos, but also for the Stegos Privacy Project and contributors. Wide use of Stegos technology stimulates viral growth of the Stegos Privacy Network and explosive demand for the Stegos Privacy Coin. 
 
 ## ​​Investing in Privacy
-### ​​A conflict of interest
+### ​​The tale of a token
 ​​Ethan is a technical and savvy cryptocurrency investor who made a fortune by being an early Ethereum developer. He reads whitepapers and digs into the technical papers. Ethan wants to contribute to the development of the Stegos Privacy Platform and buy Stegos Privacy Coins in a private sale.
 ​​
 
-​​Ethan also wants to try to make money with the Stegos network by becoming a validator. By running his own node and putting tokens in escrow (staking), Ethan will have a chance to earn block rewards and transaction fees every time he is selected as the leader of a consensus round. The more tokens Ethan stakes, the higher the chance of him being selected as the leader. Ethan wants the price of the token to go as high as possible so that he can make a great return on the Stegos Privacy Coins that he purchased.
-​​
+​​Ethan also wants to try to make money with the Stegos network by becoming a validator. By running his own node and putting tokens in escrow (staking), Ethan will have a chance to earn block rewards and transaction fees every time he is selected as the leader of a consensus round. The more tokens Ethan stakes, the higher the chance of him being selected as the leader.
 
-​​On the other hand, Alice, Bob, and Charlie, the users of the Stegos Privacy Platform, want the token to be as close to free as possible. A lower priced token will make it much easier for Alice, Bob and Charlie to afford to use the Stegos Privacy Suite, and the more people that use the Stegos Privacy Suite, the greater the privacy benefits of the platform.
-​​
-
-​​The problem is that a low token price will deprive Ethan from realizing a good return on his tokens. Ethan will likely abandon his support for the Stegos platform, and move on to greener pastures. He feels torn by this conflict, and he is anxious about Stegos favoring users over investors. Ethan is afraid of losing the Stegos Privacy Coins that he purchased.
-​​
-
-​​Ethan should be able to buy Stegos Privacy Coins based on the merits of the project and the huge potential of its innovative approach to privacy. He already has enough things to worry about and a conflict of interest shouldn’t be one of them. 
-​​
-
-​​Stegos understands Ethan’s predicament and wants to ease his burden. We value and appreciate cryptocurrency investors like Ethan. After all, there will be no Stegos Privacy Suite without investors and we want to make investing in privacy easy for Ethan.
-​​
-
-​​Stegos has carefully analyzed existing token economic models and has come up with a solution that protects the interests of cryptocurrency investors like Ethan, while also offering users like Alice, Bob and Charlie an affordable privacy platform.
-​​
-### ​​The tale of two tokens
-​​Stegos has two types of privacy tokens: STG (green) and STX (blue). Ethan, and other cryptocurrency investors like him, receive the green token after the private sale or ICO. Ethan can sell green on an exchange or buy more of it. Green can be used for payment just like any other privacy token, e.g. Monero, Dash, ZCash or Grin. 
+STG is the ​​Stegos privacy token. Ethan, and other cryptocurrency investors like him, receive STG after the private sale. Ethan can buy more STG on a centralized exchange or the Stegos DEX. STG can be used for payment just like any other privacy token, e.g. Monero, Dash, ZCash or Grin. 
 
 
-Unlike other privacy tokens, green functions just like a *virtual mining rig*: the more green you accumulate, the higher your *hash rate*. The more green that Ethan puts into escrow (stakes), the higher the probability of him winning block rewards and collecting transaction fees those blocks.
+Unlike other privacy tokens, STG works just like a *virtual mining rig*: the more STG you accumulate, the higher your *hash rate*. The more STG that Ethan puts into escrow (stakes), the higher the probability of him winning block rewards and collecting transaction fees those blocks.
 
-
-​​Green is designed to be a deflationary token, meaning the overall quantity starts at 1 billion and goes down with time. Stegos will automatically achieve a set rate of deflation, e.g. 1-3% per year, by “burning” transaction fees when green is used. This approach is simple since these fees are paid in green. Green is expected to be a highly volatile token and its price may jump wildly as investors re-evaluate the future success of the Stegos Privacy Project.
-​​
-
-​​On the other hand, the blue token is not used for staking. Blue is meant to be a *stable coin* with an algorithmically controlled inflation rate. Alice, Bob, Charlie and other users like them need blue to pay for their use of the Stegos Privacy Suite and other applications built on the Stegos Privacy Platform. When the blue is used, the transaction fees are also paid with blue. When Ethan is the leader of a consensus round, he would earn block rewards and collect transaction fees in blue.
-​​
-
-​​Unlike green, blue is not distributed to private sale and ICO contributors. It is injected into the system through block rewards. The price of blue is meant to stay even. Stegos will automatically control the rate of inflation by varying the size of the block rewards and the burning of the blue fees. This can be done by analyzing the number of transactions in each block, for example. A low number of transactions per block may indicate that the blue economy needs to be stimulated by increasing the number of tokens in each block reward and thus injecting more tokens into the system.
-​​
-
-​​The intent is for blue to have high velocity, i.e. change hands as quickly as possible with the use of privacy applications. The inflation rate and decreasing price of blue will encourage Ethan to sell collected block rewards and transaction fees as quickly as possible. This will inject blue back into circulation and make it available again to new users of the Stegos Privacy Suite, as well as other privacy applications.
-​​
-
-​​Ethan can use the proceeds from the sale of blue to quickly buy and stake more green and increase his chances of earning blue tokens. Ethan will earn more blue tokens as his stake increases and more users join the Stegos Privacy Platform. Privacy becomes a good investment for Ethan.
-​​
 ### ​​Passive income
-​​David is a friend of Ethan’s. He is also a savvy cryptocurrency investor and digs into whitepapers. David is not comfortable running a node or being a validator, but he wants to put the green tokens he bought from the Stegos private sale to work. More importantly, David trusts Ethan and his technical skills so he is willing to lend his green to Ethan in exchange for a portion of the block rewards and transaction fees. 
+​​David is a friend of Ethan’s. He is also a savvy cryptocurrency investor and digs into whitepapers. David is not comfortable running a node or being a validator, but he wants to put the STG tokens he bought from the Stegos private sale to work. More importantly, David trusts Ethan and his technical skills so he is willing to lend his STG to Ethan in exchange for a portion of the block rewards and transaction fees. 
 ​​
 
-​​Lending green to Ethan will increase his stake and his probability of earning block rewards and fees. David, the lender, can ask for his tokens at any time. Ethan is happy to earn blue tokens more often and David is happy to have his green tokens working for him.
+​​Lending STG to Ethan will increase his stake and his probability of earning block rewards and fees. David, the lender, can ask for his tokens at any time. Ethan is happy to earn STG tokens more often and David is happy to have his STG tokens working for him.
+
+Ethan can have many friends like David but there’s no reason for David to place trust in Ethan. Stegos will implement *pooling* functionality to automate the process of lending and borrowing of STG, as well as paying out fees for the use of borrowed STG.
 ​​
 ### ​​Privacy for everyone
-​​At Stegos, privacy for everyone is our passion. However, even though the price of blue tokens will be low and stable, we realize that not everyone will be able to afford them. Because of this, Stegos will bootstrap the ecosystem by giving away blue tokens to different projects in exchange for integration with the Stegos Privacy Suite or for building brand-new privacy apps. Additionally, Stegos will establish a Privacy Foundation and seed it with a pre-mine of blue tokens. A fixed percentage of each block reward will be automatically transferred to the foundation, to be given away to those most in need of privacy.
+​Alice, Bob, Charlie and other users like them need STG to pay for their use of the Stegos Privacy Suite and other applications built on the Stegos Privacy Platform. ​​At Stegos, privacy for everyone is our passion. We realize that not everyone will be able to buy STG tokens or afford to buy them. 
+
+
+Stegos will distribute up to 10% ​​of each block reward among empty wallets. This will ensure that any user joining the ecosystem will be immediately able to use the Stegos Privacy Suite of applications.
+​​
+
+Stegos will also bootstrap the ecosystem by giving away STG tokens to other privacy projects in exchange for integration with the Stegos Privacy Suite or for building brand-new privacy apps.
 
 ## ​​The Financials
 ### ​​No ICO
 ​​Stegos will not hold an ICO or issue ERC20 tokens. The native tokens, STG and STX, will be available once the mainnet is launched. The STG token will be privately sold to high net-worth individuals and companies. When posted as collateral by nodes wishing to support the Stegos platform, the STG token gives the right to earn block rewards and fees in STX tokens. 100 billion STX tokens will be issued over 20 years.
 ​​
 ### ​​Funding
-​​Stegos will generate a total of 1 billion STG tokens. Up to 51.25% of STG may be privately sold to reach a maximum of of $30M (million). Stegos has already raised $15M (million) of this target in 2018. Once the mainnet is launched, STG tokens will be sold directly to the general public using the built-in DEX. 
+​​Stegos will generate a pre-mine of 1 billion STG tokens. Up to 51.25% of the STG pre-mine may be privately sold to reach a maximum of of $30M (million). Stegos has already raised $15M (million) of this target in 2018. Once the mainnet is launched, STG tokens will be sold directly to the general public using the built-in DEX. 
 
 ## ​​Technical Overview​​
 Following is a brief technical summary, with more detail available in our Technical Paper. 
