@@ -1,6 +1,6 @@
 ## 为隐私而生的Stegos
 
-访问[https://stegos.com](https://stegos.com)
+访问我们的[官网](https://stegos.com) 并加入我们的[电报社区](https://t.me/stegos4privacy)
 
 ## 内容
 
