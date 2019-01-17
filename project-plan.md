@@ -25,8 +25,8 @@ January, 1st — January, 14th
 | [x] ~~Consensus (CoSi over pBFT)~~                                       | [#47](https://github.com/stegos/stegos/issues/47)   |                                                                       | RT/DM    |
 | [x] ~~Validator Group Formation~~                                        | [Link](https://github.com/stegos/stegos/issues/38)  | Implement algorithm from https://twist.com/a/39362/ch/93753/t/633159/ | VM       |
 | [x] ~~Amazon Infrastructure~~                                        |                                                     |                                                                       | EC       |
-| [ ] Readable logs                                                    | [Link](https://github.com/stegos/stegos/issues/221) | Improve log output to for the end user and demo                       | RT       |
-| [ ] Screencast Demo for Marketing                                    |                                                     | Video that can be posted to Stegos Discord                            | RT       |
+| [x] Readable logs                                                    | [Link](https://github.com/stegos/stegos/issues/221) | Improve log output to for the end user and demo                       | RT       |
+| [x] Screencast Demo for Marketing                                    |                                                     | Video that can be posted to Stegos Discord                            | RT       |
 | [ ] Actualize Yellow Paper - fees, staking/unstaking, uncloaked UTXO |                                                     |                                                                       | *DM/VL*  |
 
 ----------
