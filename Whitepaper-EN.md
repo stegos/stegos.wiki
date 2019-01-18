@@ -281,10 +281,10 @@ Stegos will also bootstrap the ecosystem by giving away STG tokens to other priv
 ​​Stegos will not hold an ICO. STG, the native token, will be available once the mainnet is launched. The STG token will be privately sold to high net-worth individuals and companies. When posted as collateral by nodes wishing to support the Stegos platform, the STG token gives the right to earn block rewards and fees.
 ​​
 ### ​​Funding
-​​Stegos will generate a pre-mine of 1 billion STG tokens. Up to 51.25% of the STG pre-mine may be privately sold to reach a maximum of of $30M (million). Stegos has already raised $15M (million) of this target in 2018. Once the mainnet is launched, STG tokens will be sold directly to the general public using the built-in DEX. 
+​​Stegos will generate a pre-mine of 1 billion STG tokens. Up to 51.25% of the STG pre-mine may be privately sold to reach a maximum of $30M (million). Stegos has already raised $15M (million) of this target in 2018. Once the mainnet is launched, STG tokens will be sold directly to the general public using the built-in DEX. 
 
 ### Monetary policy
-STG tokens be mined over 25 years at a rate of 10% per year.
+STG tokens will be mined over 25 years at a rate of 10% per year.
 
 ## ​​Technical Overview​​
 Following is a brief technical summary, with more detail available in our Technical Paper. 
