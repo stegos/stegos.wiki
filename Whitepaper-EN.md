@@ -284,7 +284,7 @@ Stegos will also bootstrap the ecosystem by giving away STG tokens to other priv
 ​​Stegos will generate a pre-mine of 1 billion STG tokens. Up to 51.25% of the STG pre-mine may be privately sold to reach a maximum of $30M (million). Stegos has already raised $15M (million) of this target in 2018. Once the mainnet is launched, STG tokens will be sold directly to the general public using the built-in DEX. 
 
 ### Monetary policy
-STG token emission and block reward rate will start at 14% during the first 4 years and halve every 4 years after.
+STG token emission and block reward rate will start at 14% during the first 4 years and halve every 4 years therafter.
 
 ## ​​Technical Overview​​
 Following is a brief technical summary, with more detail available in our Technical Paper. 
