@@ -16,7 +16,7 @@ When nodes understand that no new block was produced by consensus for some time 
 ## Calculating winner
 
 1. node sort array TICKETS, and take LOWEST hash value;
-2. then node run [group formation](Validators-Group-Formation) algorithm with this hash as random seed value;
+2. then node run [group formation](https://github.com/stegos/wiki/Validators-Group-Formation.asciidoc) algorithm with this hash as random seed value;
 3. by result of this algorithm node understand new "candidates" of consensus group, if node detected that it's public key are part of "consensus group", node start [consensus state machine](rfc004-consensus).
 
 ## Checking that everyone on the same page
