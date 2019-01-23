@@ -16,8 +16,8 @@ When nodes understand that no new block was produced by consensus for some time 
 ## Calculating winner
 
 1. node sort array TICKETS, and take LOWEST hash value;
-2. then node run [group formation](https://github.com/stegos/stegos/wiki/validators-group) algorithm with this hash as random seed value;
-3. by result of this algorithm node understand new "candidates" of consensus group, if node detected that it's public key are part of "consensus group", node start [consensus state machine](https://github.com/stegos/stegos/wiki/rfc004-consensus).
+2. then node run [group formation](Validators-Group-Formation) algorithm with this hash as random seed value;
+3. by result of this algorithm node understand new "candidates" of consensus group, if node detected that it's public key are part of "consensus group", node start [consensus state machine](rfc004-consensus).
 
 ## Checking that everyone on the same page
 When node detect that it's a new leader "candidate", it should broadcast a new KeyBlock, and start CoSi on it.
@@ -25,4 +25,4 @@ Valid nodes should participate in consensus, if they found that ticket, that was
 
 If by result of VRF tickets mechanism, different nodes decide about different group "candidates", the network should choose between them, by using "fork resolution mechanism".
 
-If by result of VRF tickets mechanism, no one produce new KeyBlock for time `T` then node start new round of VRF tickets mechanism, it should increase `viewchange` counter `V` and start [Ticket propagation](https://github.com/stegos/stegos/wiki/RFC004-VRF-tickets-for-random#ticket-propagation)
+If by result of VRF tickets mechanism, no one produce new KeyBlock for time `T` then node start new round of VRF tickets mechanism, it should increase `viewchange` counter `V` and start [Ticket propagation](RFC004-VRF-tickets-for-random#ticket-propagation)
