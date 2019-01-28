@@ -76,17 +76,17 @@ January, 1st — January, 14th
 
 | **TASK** | **ISSUES** | **RESP** |
 | --- | --- | --- |
+| Fork resolution (research) | | ?? |
+| Slashing && Jackpot (research) | | VL, JR |
+| ValueShuffle: Diffie-Hellman | [#329](https://github.com/stegos/stegos/issues/329) | DM |
+| ValueShuffle: DiceMix | [#66](https://github.com/stegos/stegos/issues/66) | DM |
+| ValueShuffle: Super-trasaction formation and broadcast | [#328](https://github.com/stegos/stegos/issues/328) | DM |
 | Skeleton for Functional Tests | [Link](https://github.com/stegos/stegos/labels/functional%20testing) | ?? |
 | TX processing Functional Tests | | ?? |
 | Block processing Functional Tests  | | ?? |
 | Group Formation Functional Tests | | VM |
-| ValueShuffle: Diffie-Hellman | [#329](https://github.com/stegos/stegos/issues/329) | DM |
-| ValueShuffle: DiceMix | [#66](https://github.com/stegos/stegos/issues/66) | DM |
-| ValueShuffle: Super-trasaction formation and broadcast | [#328](https://github.com/stegos/stegos/issues/328) | DM |
 | Bootstrap a new node | [#61](https://github.com/stegos/stegos/issues/61) | RT |
 | Minimal Working Persistency | [#8](https://github.com/stegos/stegos/issues/8) | VM |
-| Fork resolution (research) | | ?? |
-| Slashing && Jackpot (research) | | VL, JR |
 | Node Discovery | ??? | EC |
 | Real Unicast Messaging | EC |
 | Fork resolution (implementation) | [#314](https://github.com/stegos/stegos/issues/314) | VM |
