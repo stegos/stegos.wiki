@@ -21,8 +21,8 @@ January, 1st — January, 14th
 
 | **TASK**                                                             | **GITHUB**                                          | **COMMENTS**                                                          | **RESP** |
 | -------------------------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------------------------- | -------- |
-| [x] ~~Research Staking/Unstaking/Slashing/Jackpot~~                      | [#277](https://github.com/stegos/stegos/issues/277) | *Design how staking/unstaking, slashing and Jackpot work*             | VL       |
-| [x] ~~Consensus (CoSi over pBFT)~~                                       | [#47](https://github.com/stegos/stegos/issues/47)   |                                                                       | RT/DM    |
+| -[x] ~~Research Staking/Unstaking/Slashing/Jackpot~~                      | [#277](https://github.com/stegos/stegos/issues/277) | *Design how staking/unstaking, slashing and Jackpot work*             | VL       |
+| -[x] ~~Consensus (CoSi over pBFT)~~                                       | [#47](https://github.com/stegos/stegos/issues/47)   |                                                                       | RT/DM    |
 | [x] ~~Validator Group Formation~~                                        | [Link](https://github.com/stegos/stegos/issues/38)  | Implement algorithm from https://twist.com/a/39362/ch/93753/t/633159/ | VM       |
 | [x] ~~Amazon Infrastructure~~                                        |                                                     |                                                                       | EC       |
 | [x] Readable logs                                                    | [Link](https://github.com/stegos/stegos/issues/221) | Improve log output to for the end user and demo                       | RT       |
@@ -43,26 +43,28 @@ January, 1st — January, 14th
 - Node Join/Bootstrap
 - Untraceable transactions via transaction pooling
 
-## TestNet Sprint 8
+## <a href="https://github.com/stegos/stegos/milestone/9">TestNet Sprint 8</a>
 
-January, 14th — January, 27th
+🔗 [Tracking](https://github.com/stegos/stegos/milestone/9)
 
-| **TASK**                                                      | **GITHUB**                                                                                                                                                                        | **COMMENTS**                                                          | **RESP** |
-| ------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | -------- |
-| [ ] ValueShuffle: Diffie-Hellman                              | [#329](https://github.com/stegos/stegos/issues/329)                                                                                                                               |                                                                       | DM       |
-| [ ] ValueShuffle: DiceMix                                     | [#66](https://github.com/stegos/stegos/issues/66)                                                                                                                                 |                                                                       | DM       |
-| [ ] Consensus & VGF Bug Fixing                                | [1](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Aconsensus) [2](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Agroup_formation) |                                                                       | VM       |
-| [ ] Staking and Unstaking                                     | [#53](https://github.com/stegos/stegos/issues/53)                                                                                                                                 |                                                                       | RT       |
-| [ ] Implement block reward                                    | [#330](https://github.com/stegos/stegos/issues/330)                                                                                                                               |                                                                       | RT       |
-| [ ] Blockchain Persistence                                    | [#8](https://github.com/stegos/stegos/issues/8)                                                                                                                                   |                                                                       | EC, RT   |
-| [ ] Update to the latest version of libp2p                    | [#322](https://github.com/stegos/stegos/issues/322)                                                                                                                               |                                                                       | EC       |
-| [ ] Implement Simulated Unicast Messaging                     | [#161](https://github.com/stegos/stegos/issues/161)                                                                                                                               |                                                                       | EC       |
-| [ ] Bootstrap a new node                                      | [#61](https://github.com/stegos/stegos/issues/61)                                                                                                                                 |                                                                       | RT       |
-| [ ] ValueShuffle: Transaction Pool Facilitator Election       | [#62](https://github.com/stegos/stegos/issues/62)                                                                                                                                 |                                                                       | VM       |
-| [ ] ValueShuffle: Transaction Pool Formation                  | [#63](https://github.com/stegos/stegos/issues/63)                                                                                                                                 |                                                                       | VM       |
-| [ ] Blockchain monetary balance validation                    | [#275](https://github.com/stegos/stegos/issues/275)                                                                                                                               | Implement algorithm from https://twist.com/a/39362/ch/95451/t/622814/ | RT, VL   |
-| [ ] Research fork resolution                                  |                                                                                                                                                                                   |                                                                       | VL       |
-| [ ] Research if we should use Boneh’s batcheable accumulators |                                                                                                                                                                                   |                                                                       | DM, VL   |
+🗓️ January, 14th — January, 28th
+
+| **TASK** | **ISSUES** | **RESP** |
+| --- | --- | --- |
+| 🔴 ValueShuffle: Diffie-Hellman | [#329](https://github.com/stegos/stegos/issues/329) | DM |
+| 🔴 ValueShuffle: DiceMix | [#66](https://github.com/stegos/stegos/issues/66) | DM |
+| ✅ <s>Consensus & VGF Bug Fixing</s> | [Issues 1](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Aconsensus) [Issues 2](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Agroup_formation) | VM |                                                                
+| ✅ <s>Staking and Unstaking</s> | [#53](https://github.com/stegos/stegos/issues/53) | RT |
+| ✅ <s>Implement block reward</s> | [#330](https://github.com/stegos/stegos/issues/330) | RT |
+| 🔴 Blockchain Persistence | [#8](https://github.com/stegos/stegos/issues/8) | EC, RT |
+| ✅ <s>Update to the latest version of libp2p</s> | [#322](https://github.com/stegos/stegos/issues/322) | EC|
+| ✅ <s>Implement Simulated Unicast Messaging</s> | [#161](https://github.com/stegos/stegos/issues/161) | EC|
+| 🔴 Bootstrap a new node | [#61](https://github.com/stegos/stegos/issues/61) |RT |
+| ✅ <s>ValueShuffle: Transaction Pool Facilitator Election</s> | [#62](https://github.com/stegos/stegos/issues/62) | VM |
+| ✅ <s>ValueShuffle: Transaction Pool Formation</s> | [#63](https://github.com/stegos/stegos/issues/63)| VM |
+| ✅ <s>Blockchain monetary balance validation</s> | [#275](https://github.com/stegos/stegos/issues/275)| RT, VL |
+| 🔴 Research fork resolution | | VL |
+| 🔴 Research if we should use Boneh’s batcheable accumulators | | DM, VL |
 
 ----------
 ## TestNet Sprint 9
