@@ -85,9 +85,10 @@ January, 1st — January, 14th
 | TX processing Functional Tests | | ?? |
 | Block processing Functional Tests  | | ?? |
 | Group Formation Functional Tests | | VM |
-| Bootstrap a new node | [#61](https://github.com/stegos/stegos/issues/61) | RT |
 | Minimal Working Persistency | [#8](https://github.com/stegos/stegos/issues/8) | VM |
-| Node Discovery | ??? | EC |
+| Bootstrap | [#61](https://github.com/stegos/stegos/issues/61) | RT |
+| Peer Store | [#380](https://github.com/stegos/stegos/issues/380) | EC |
+| Node Discovery | [#381](https://github.com/stegos/stegos/issues/381) | EC |
 | Real Unicast Messaging | EC |
 | Fork resolution (implementation) | [#314](https://github.com/stegos/stegos/issues/314) | VM |
 | Slashing (implementation) | [#51](https://github.com/stegos/stegos/issues/51) | ??? |
