@@ -88,7 +88,7 @@ January, 1st — January, 14th
 | Bootstrap | [#61](https://github.com/stegos/stegos/issues/61) | RT |
 | Peer Store | [#380](https://github.com/stegos/stegos/issues/380) | EC |
 | Node Discovery | [#381](https://github.com/stegos/stegos/issues/381) | EC |
-| Real Unicast Messaging | EC |
+| Real Unicast Messaging | [#161](https://github.com/stegos/stegos/issues/161) | EC |
 | Tracking Peer State | [#382](https://github.com/stegos/stegos/issues/382) | EC |
 
 ----------
