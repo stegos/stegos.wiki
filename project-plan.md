@@ -76,42 +76,50 @@ January, 1st — January, 14th
 
 | **TASK** | **ISSUES** | **RESP** |
 | --- | --- | --- |
-| Functional test with mocked network | [Link](https://github.com/stegos/stegos/labels/functional%20testing) | ?? |
+| Skeleton for Functional Tests | [Link](https://github.com/stegos/stegos/labels/functional%20testing) | ?? |
+| TX processing Functional Tests | | ?? |
+| Block processing Functional Tests  | | ?? |
+| Group Formation Functional Tests | | VM |
 | ValueShuffle: Diffie-Hellman | [#329](https://github.com/stegos/stegos/issues/329) | DM |
 | ValueShuffle: DiceMix | [#66](https://github.com/stegos/stegos/issues/66) | DM |
 | ValueShuffle: Super-trasaction formation and broadcast | [#328](https://github.com/stegos/stegos/issues/328) | DM |
 | Bootstrap a new node | [#61](https://github.com/stegos/stegos/issues/61) | RT |
-| Blockchain Persistence | [#8](https://github.com/stegos/stegos/issues/8) | VM |
-| Research fork resolution | | ?? |
-| Define slashing && jackpot semantics | | VL, JR |
+| Minimal Working Persistency | [#8](https://github.com/stegos/stegos/issues/8) | VM |
+| Fork resolution (research) | | ?? |
+| Slashing && Jackpot (research) | | VL, JR |
 | Node Discovery | ??? | EC |
 | Real Unicast Messaging | EC |
-| Implement fork resolution  | [#314](https://github.com/stegos/stegos/issues/314) | VM |
-| Slashing | [#51](https://github.com/stegos/stegos/issues/51) | ??? |
-| Jackpot  | [#54](https://github.com/stegos/stegos/issues/54) | ??? |
-| Improve REPL and Wallet | [Link](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) | ??? |
-
+| Fork resolution (implementation) | [#314](https://github.com/stegos/stegos/issues/314) | VM |
+| Slashing (implementation) | [#51](https://github.com/stegos/stegos/issues/51) | ??? |
+| Jackpot (implementation) | [#54](https://github.com/stegos/stegos/issues/54) | ??? |
 
 ----------
-## TestNet Sprint 10
 
-February, 25th—March, 11th
+## <a name="testnet10"></a> TestNet Sprint 10
 
-| **TASK**                                       | **GITHUB** | **RESP** |
+🗓️ February, 25th — March, 11th
+
+| **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| TX Pool Formation Functional Tests | | VM |
+| Consensus unit tests | | ?? |
+| Research how wallet can identify successful transaction | [#304](https://github.com/stegos/stegos/issues/304) | ??? |
+| Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | ??? |
 | Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
-| Bug Fixes                                  |            |              |          |
-| Integration testing via HTTP API + Metrics |            |              |          |
+| REPL and Wallet Enhancements | [Link](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) | ??? |
+| Integration testing via HTTP API + Metrics || ??? |
 
 ----------
-## TestNet Sprint 11
 
-March, 11th - March, 25th
+## <a name="testnet11"></a> TestNet Sprint 11
 
-| **EPIC** | **TASK**            | **GITHUB** | **COMMENTS** | **RESP** |
-| -------- | ------------------- | ---------- | ------------ | -------- |
-| Network  | [ ] DDoS protection |            |              | EC/RT    |
-| Runtime  | [ ] Stress Testing  |            |              | EC/RT    |
+🗓️ March, 11th - March, 25th
+
+| **TASK**                                       | **ISSUES** | **RESP** |
+| ---------------------------------------------- | ---------- | -------- |
+|  DDoS protection | | ??? |
+|  Stress Testing | | ??? |
+|  Deploy on Amazon | | ??? |
 
 ----------
 
