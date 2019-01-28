@@ -90,8 +90,6 @@ January, 1st — January, 14th
 | Node Discovery | [#381](https://github.com/stegos/stegos/issues/381) | EC |
 | Real Unicast Messaging | EC |
 | Tracking Peer State | [#382](https://github.com/stegos/stegos/issues/382) | EC |
-| Fork resolution (implementation) | [#314](https://github.com/stegos/stegos/issues/314) | VM |
-| Slashing (implementation) | [#51](https://github.com/stegos/stegos/issues/51) | ??? |
 
 ----------
 
@@ -103,6 +101,8 @@ January, 1st — January, 14th
 | ---------------------------------------------- | ---------- | -------- |
 | TX Pool Formation Functional Tests | | VM |
 | Consensus unit tests | | ?? |
+| Fork resolution (implementation) | [#314](https://github.com/stegos/stegos/issues/314) | VM |
+| Slashing (implementation) | [#51](https://github.com/stegos/stegos/issues/51) | ??? |
 | Research how wallet can identify successful transaction | [#304](https://github.com/stegos/stegos/issues/304) | ??? |
 | Data UTXO expiration  | | ??? |
 | Limit the maximum size of block | [#45](https://github.com/stegos/stegos/issues/45) | RT |
