@@ -43,11 +43,9 @@ January, 1st — January, 14th
 - Node Join/Bootstrap
 - Untraceable transactions via transaction pooling
 
-## <a href="https://github.com/stegos/stegos/milestone/9">TestNet Sprint 8</a>
+## <a name="testnet8"></a> TestNet Sprint 8
 
-<a name="testnet8"></a>
-
-🔗 [Tracking](https://github.com/stegos/stegos/milestone/9)
+🔗 [Issues](https://github.com/stegos/stegos/milestone/9)
 
 🗓️ January, 14th — January, 28th
 
