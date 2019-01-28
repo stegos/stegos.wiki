@@ -76,8 +76,8 @@ January, 1st — January, 14th
 
 | **TASK** | **ISSUES** | **RESP** |
 | --- | --- | --- |
-| Fork resolution (research) | | ?? |
-| Slashing && Jackpot (research) | | VL, JR |
+| Fork resolution (research) | | VL |
+| Slashing (research) | | VL, JR |
 | ValueShuffle: DiceMix | [#66](https://github.com/stegos/stegos/issues/66) | DM |
 | ValueShuffle: Super-trasaction formation and broadcast | [#328](https://github.com/stegos/stegos/issues/328) | DM |
 | Skeleton for Functional Tests | [Link](https://github.com/stegos/stegos/labels/functional%20testing) | ?? |
@@ -92,7 +92,6 @@ January, 1st — January, 14th
 | Tracking Peer State | [#382](https://github.com/stegos/stegos/issues/382) | EC |
 | Fork resolution (implementation) | [#314](https://github.com/stegos/stegos/issues/314) | VM |
 | Slashing (implementation) | [#51](https://github.com/stegos/stegos/issues/51) | ??? |
-| Jackpot (implementation) | [#54](https://github.com/stegos/stegos/issues/54) | ??? |
 
 ----------
 
