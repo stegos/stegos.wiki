@@ -67,30 +67,41 @@ January, 1st — January, 14th
 | 🔴 Research if we should use Boneh’s batcheable accumulators | | DM, VL |
 
 ----------
-## TestNet Sprint 9
 
-February, 10th — February, 25th
+## <a name="testnet9"></a> TestNet Sprint 9
 
-| **TASK**                                                                      | **GITHUB**                                                                                   | **COMMENTS** | **RESP** |        |
-| ----------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | ------------ | -------- | ------ |
-| [ ] ValueShuffle: Super-trasaction formation and broadcast                    | [#328](https://github.com/stegos/stegos/issues/328)                                          |              | DM       |        |
-| [ ] Implement Peer Store, ARP and Unicast Messaging                           |                                                                                              |              | EC       |        |
-| [ ] Implement fork resolution                                                 | [#314](https://github.com/stegos/stegos/issues/314)                                          |              |          |        |
-| [ ] Encrypt Keys on Disk                                                      |                                                                                              |              |          |        |
-| [ ] Slashing                                                                  |                                                                                              |              |          | VM     |
-| [ ] Jackpot                                                                   |                                                                                              |              |          |        |
-| [ ] Improve REPL and Wallet                                                   | [REPL Wallet](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) |              |          |        |
-| [ ] Functional tests with mocked network for Leader election, Group formation | [Link](https://github.com/stegos/stegos/labels/functional%20testing)                         |              | VM, EC   | VM, EC |
+🔗 [Issues](https://github.com/stegos/stegos/milestone/10)
+
+🗓️ February, 10th — February, 25th
+
+| **TASK** | **ISSUES** | **RESP** |
+| --- | --- | --- |
+| Functional test with mocked network | [Link](https://github.com/stegos/stegos/labels/functional%20testing) | ?? |
+| ValueShuffle: Diffie-Hellman | [#329](https://github.com/stegos/stegos/issues/329) | DM |
+| ValueShuffle: DiceMix | [#66](https://github.com/stegos/stegos/issues/66) | DM |
+| ValueShuffle: Super-trasaction formation and broadcast | [#328](https://github.com/stegos/stegos/issues/328) | DM |
+| Bootstrap a new node | [#61](https://github.com/stegos/stegos/issues/61) | RT |
+| Blockchain Persistence | [#8](https://github.com/stegos/stegos/issues/8) | VM |
+| Research fork resolution | | ?? |
+| Define slashing && jackpot semantics | | VL, JR |
+| Node Discovery | ??? | EC |
+| Real Unicast Messaging | EC |
+| Implement fork resolution  | [#314](https://github.com/stegos/stegos/issues/314) | VM |
+| Slashing | [#51](https://github.com/stegos/stegos/issues/51) | ??? |
+| Jackpot  | [#54](https://github.com/stegos/stegos/issues/54) | ??? |
+| Improve REPL and Wallet | [Link](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) | ??? |
+
 
 ----------
 ## TestNet Sprint 10
 
 February, 25th—March, 11th
 
-| **TASK**                                       | **GITHUB** | **COMMENTS** | **RESP** |
-| ---------------------------------------------- | ---------- | ------------ | -------- |
-| [ ] Bug Fixes                                  |            |              |          |
-| [ ] Integration testing via HTTP API + Metrics |            |              |          |
+| **TASK**                                       | **GITHUB** | **RESP** |
+| ---------------------------------------------- | ---------- | -------- |
+| Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
+| Bug Fixes                                  |            |              |          |
+| Integration testing via HTTP API + Metrics |            |              |          |
 
 ----------
 ## TestNet Sprint 11
