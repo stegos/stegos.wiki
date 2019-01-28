@@ -51,7 +51,7 @@ January, 1st — January, 14th
 
 | **TASK** | **ISSUES** | **RESP** |
 | --- | --- | --- |
-| 🔴 ValueShuffle: Diffie-Hellman | [#329](https://github.com/stegos/stegos/issues/329) | DM |
+| ✅ ValueShuffle: Diffie-Hellman | [#329](https://github.com/stegos/stegos/issues/329) | DM |
 | 🔴 ValueShuffle: DiceMix | [#66](https://github.com/stegos/stegos/issues/66) | DM |
 | ✅ <s>Consensus & VGF Bug Fixing</s> | [Issues 1](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Aconsensus) [Issues 2](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Agroup_formation) | VM |                                                                
 | ✅ <s>Staking and Unstaking</s> | [#53](https://github.com/stegos/stegos/issues/53) | RT |
@@ -78,7 +78,6 @@ January, 1st — January, 14th
 | --- | --- | --- |
 | Fork resolution (research) | | ?? |
 | Slashing && Jackpot (research) | | VL, JR |
-| ValueShuffle: Diffie-Hellman | [#329](https://github.com/stegos/stegos/issues/329) | DM |
 | ValueShuffle: DiceMix | [#66](https://github.com/stegos/stegos/issues/66) | DM |
 | ValueShuffle: Super-trasaction formation and broadcast | [#328](https://github.com/stegos/stegos/issues/328) | DM |
 | Skeleton for Functional Tests | [Link](https://github.com/stegos/stegos/labels/functional%20testing) | ?? |
