@@ -64,10 +64,10 @@ With _SafeData_ and our software development kit (SDK), developers can easily bu
 Inspired by WeChat and its use of mini-apps, we designed the TAC as a single mobile application with an integrated wallet that can run multiple privacy apps. Stegos privacy mini-apps can be developed using XML, CSS and JavaScript, technologies that all developers are already familiar with.
 
 ## Keeping data on the blockchain
-There are many applications that benefit from storing data on the blockchain but cannot do so since the data may be large and modified often. A blockchain video editor, for example, will create a copy of the video for every edit applied. A trading application or a decentralized exchange (DEX) needs to duplicate the order book every time it received a new quote or trade.
+There are many applications that benefit from storing data on the blockchain but cannot do so since the data may be modified often. A trading application or a decentralized exchange (DEX) need to duplicate the order book every time it received a new quote or trade. Micropayments, e.g. paying for streaming short bursts of video, are another example.
 
 
-Bitcoin and other blockchains develop [Layer 2 technologies like Lightning Network and state channels](https://www.coindesk.com/layer-2-blockchain-tech-even-bigger-deal-think) to avoid storing large amounts of data on the blockchain. There’s no need for such solutions with Stegos as data can be stored right on the blockchain. 
+Frequently modified data consumes large amounts of blockchain space, even though only the last copy of the data is needed. Bitcoin and other blockchains develop [Layer 2 technologies like Lightning Network and state channels](https://www.coindesk.com/layer-2-blockchain-tech-even-bigger-deal-think) to avoid storing frequently modified data on the blockchain. There’s no need for such solutions with Stegos. 
 
 
 We secure the data transactions by using the same Pedersen commitments and Bulletproofs as regular payment transactions. We also prune spent data just as we prune spent coins, thus keeping the Stegos blockchain small and nimble.
