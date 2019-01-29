@@ -6,3 +6,5 @@
 * [Technical paper](https://stegos.com/docs/yellowpaper.pdf)
 * [Technology Demo](https://youtu.be/wb4Q6wyezWM)
 * [Stegos Testnet Project Plan](project-plan)
+* Blog post drafts
+	* [Stegos: More trustless than ZCash, more scalable than Monero, more user-friendly than MimbleWimble](Why-Stegos-EN)
