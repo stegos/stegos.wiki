@@ -77,15 +77,17 @@ Proof-of-Stake (PoS) is a consensus algorithm, where the creator of the next blo
 
 
 Scalable bias-resistant distributed randomness is a critical com-
-ponent of Stegos. We employ _RandHound++_, our own, improved variant of [RandHound](https://eprint.iacr.org/2016/1067.pdf), a large-scale distributed
-protocol that provides publicly-verifiable, unpredictable, and unbiased randomness by implementing an efficient and decentralized randomness beacon. The protocol arranges participants into verifiably unbiased random secret-sharing groups, which repeatedly produce random output at predefined intervals.
+ponent of Stegos. We use it to select validator groups, elect the leader of each consensus round, among other things. Stegos randomness is based on [Verified Random Functions (VRF)](https://tools.ietf.org/id/draft-goldbe-vrf-00.html) and an improvement on [RandHerd](https://eprint.iacr.org/2016/1067.pdf), a distributed protocol that enables a potentially large collection of servers to form a distributed public randomness beacon, which proactively generates a regular series of public random outputs. 
 
+Our randomness protocol generates a distributed public randomness beacon from BLS signatures on block headers. VRFs are used to exclude the possibility of [stake grinding](https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQs#how-does-validator-selection-work-and-what-is-stake-grinding) by the leader of each consensus round.
 
 The Stegos consensus protocol is based on [Practical Byzantine Fault Tolerance (pBFT)](https://blockonomi.com/practical-byzantine-fault-tolerance/) but
 adds strong consistency, which enables all validators to agree on the validity of blocks without wasting computing cycles to resolve forks and inconsistencies. As soon as a transaction appears in the blockchain, it can be considered confirmed.
 
 
-We also adopt [Collective Signing (CoSi)](https://arxiv.org/pdf/1503.08768.pdf), a scalable witness cosigning protocol ensuring that every authoritative statement is validated and publicly logged by a diverse group of witnesses before any client will accept it. CoSi builds on existing cryptographic multi-signature methods, scaling them to support thousands of witnesses via signature aggregation over efficient communications. The default implementation of CoSi uses Schnorr signatures which we replace with BLS signatures for performance reasons.
+We also adopt [Collective Signing (CoSi)](https://arxiv.org/pdf/1503.08768.pdf), a scalable witness cosigning protocol ensuring that every authoritative statement is validated and publicly logged by a diverse group of witnesses before any client will accept it. CoSi builds on existing cryptographic multi-signature methods, scaling them to support thousands of witnesses via signature aggregation over efficient communications. 
+
+The default implementation of CoSi uses Schnorr signatures which we replace with BLS signatures for performance reasons. The original design of CoSi uses Schnorr signatures and tree-based communications. We replace this with BLS signatures and gossip-based communications for security and performance reasons.
 
 ## Conclusion
 With no heavy-duty PoW calculations to perform, anyone can earn coins by running a Stegos node on the smartphone in their pocket and helping validate Stegos transactions.
