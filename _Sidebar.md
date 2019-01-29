@@ -3,6 +3,8 @@
 
 * [Stegos TestNet Project Plan](project-plan)
 
+* Tech Reports
+  * [Sprints 8 and 9](report-sprint-8-9)
 * RFCs
   * [RFC001 Networking overview](rfc001-networking)
   * [RFC002 Networking control overview](rfc002-p2p)
