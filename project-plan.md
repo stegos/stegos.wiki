@@ -81,9 +81,9 @@ January, 1st — January, 14th
 | ValueShuffle: DiceMix | [#66](https://github.com/stegos/stegos/issues/66) | DM |
 | ValueShuffle: Super-trasaction formation and broadcast | [#328](https://github.com/stegos/stegos/issues/328) | DM |
 | Skeleton for Functional Tests | [Link](https://github.com/stegos/stegos/labels/functional%20testing) | ?? |
-| TX processing Functional Tests | | ?? |
-| Block processing Functional Tests  | | ?? |
-| Group Formation Functional Tests | | VM |
+| TX processing Functional Tests | [#394](https://github.com/stegos/stegos/issues/394) | RT |
+| Block processing Functional Tests  | [#391](https://github.com/stegos/stegos/issues/391) | RT |
+| Group Formation Functional Tests | ?? | VM |
 | Minimal Working Persistency | [#8](https://github.com/stegos/stegos/issues/8) | VM |
 | Bootstrap | [#61](https://github.com/stegos/stegos/issues/61) | RT |
 | Peer Store | [#380](https://github.com/stegos/stegos/issues/380) | EC |
