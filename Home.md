@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-* Blog (https://stegos.com/blog/)
+* [Official blog](https://stegos.com/blog/)
 * Whitepaper ([EN](Whitepaper-EN), [CN](Whitepaper-CN))
 * [Technical paper](https://stegos.com/docs/yellowpaper.pdf)
 * [Technology Demo](https://youtu.be/wb4Q6wyezWM)
