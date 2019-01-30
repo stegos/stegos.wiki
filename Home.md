@@ -2,6 +2,7 @@
 
 ## Table of Contents
 
+* Blog (https://stegos.com/blog/)
 * Whitepaper ([EN](Whitepaper-EN), [CN](Whitepaper-CN))
 * [Technical paper](https://stegos.com/docs/yellowpaper.pdf)
 * [Technology Demo](https://youtu.be/wb4Q6wyezWM)
@@ -9,4 +10,3 @@
 * Tech reports
   * [Sprint 8 and 9](report-sprint-8-9)
 * Blog post drafts
-  * [Stegos: More trustless than ZCash, more scalable than Monero, more user-friendly than MimbleWimble](Why-Stegos-EN)
