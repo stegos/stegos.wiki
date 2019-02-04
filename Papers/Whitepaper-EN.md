@@ -4,20 +4,23 @@ Visit [our website](https://stegos.com) and join [our Telegram community](https:
 
 * [Summary](#summary)
 * [Introduction](#introduction)
-  * [Stegos is Using Blockchain for the Greater Good](#stegos-is-using-blockchain-for-the-greater-good)
+  * [Stegos Is Using Blockchain For the Greater Good](#stegos-is-using-blockchain-for-the-greater-good)
 	* [Big Brother is Watching](#big-brother-is-watching)
 	* [Disruptive Change](#disruptive-change)
 	* [Why Blockchain?](#why-blockchain)
 	* [Private by Default](#private-by-default)
 * [Stegos Privacy Suite](#stegos-privacy-suite)
 	* [We All Deserve Privacy](#we-all-deserve-privacy)
-	* [Alice’s Story](#alices-story)
-	* [Bob’s Story](#bobs-story)
-	* [Charlie’s Story](#charlies-story)
+	* [Whistle, Alice’s Story](#whistle-alices-story)
+	* [Spotlight, Bob’s Story](#spotlight-bobs-story)
+	* [Vault, Charlie’s Story](#vault-charlies-story)
+* [A Channel Of Privacy](#a-channel-of-privacy)
 * [Investing in Privacy](#investing-in-privacy)
-	* [The Tale of a Token](#the-tale-of-a-token)
-	* [Mobile Staking and Validating](#mobile-staking-and-validating)
+	* [The Tale of a Token](#the-tale-of-two-tokens)
+	* [Passive Income](#passive-income)
+	* [Privacy For Everyone](#privacy-for-everyone)
 * ​​[The Financials](#the-financials)
+	* [​​No ICO](#no-ico)
 	* [Funding](#funding)
 	* [Monetary Policy](#monetary-policy)
 * ​​[Technical Overview](#technical-overview)
@@ -34,167 +37,257 @@ Visit [our website](https://stegos.com) and join [our Telegram community](https:
 * [Legal Disclaimer](#legal-disclaimer)
 
 ## Summary
-​​The Stegos Privacy Platform (Stegos) combines a unique blockchain and token design to implement the first completely private cryptocurrency that’s secure, efficient, and environmentally friendly. Stegos is fully scalable and prunable, ensuring the chain is always kept small without compromising trust. This makes Stegos the world’s first public blockchain to offer viable data storage and transmission, in addition to regular transactions. It also ensures that Stegos is compact enough to run on smartphones, meaning anyone can run Stegos from their pocket and earn tokens by staking.
+​​The Stegos Privacy Blockchain (Stegos) and tokens implement a completely private, confidential, and scalable cryptocurrency that’s secure, efficient, and friendly to the environment. 
 
-Other privacy tokens — such as Monero, Dash, ZCash, and Grin — are only practical for payments, and all display weaknesses in terms of privacy, anonymity, security, or usability. Stegos builds and improves upon these and other privacy coins and can be used to send both payments and data with complete confidentiality. The Stegos Privacy Platform can also be used to build applications that communicate anonymously, privately, and efficiently.
-Payment and data transactions in Stegos are unlinkable, untraceable, and completely confidential. Every Stegos transaction is directed to a new and unique address, making it impossible to identify the recipients. It’s also impossible to trace Stegos transaction histories, since individual transactions are first joined together to form a supertransaction before being submitted to blockchain validators. This is all done in a secure and privacy-preserving way, while crucially ensuring that Stegos’ STG coins remain fully fungible.
+Other privacy tokens — such as Monero, Dash, ZCash, and Grin — can only send anonymous and private payments. Stegos builds and improves upon other privacy coins and can be used to send both payments and data with complete confidentiality. The Stegos Privacy Platform can be used to build applications that community anonymously, privately and efficiently.
 
-All amounts in Stegos are hidden using cryptographic commitments and zero-knowledge proofs. Validator stakes and transaction fees are the only exception, since these must be visible for blockchain validation. 
-Stegos is a fast and highly scalable blockchain and, unlike other blockchains, it’s kept small. Details of spent STG and consumed data are safely removed from the blockchain using secure cryptographic pruning. This breakthrough lets Stegos run on billions of mobile devices, meaning Stegos is the first and only blockchain that can run and earn you money entirely in your pocket.
 
-The Stegos Privacy Platform is designed to support any kind of privacy-focused app, starting with the Stegos Privacy App, a multi-purpose app that makes it easy to send and receive confidential data in a way that’s completely secure and anonymous, before expunging that data from the blockchain.
+Transactions in Stegos are unlinkable, untraceable, and completely confidential. Stegos makes it impossible to identify recipients of a transaction because each transaction is directed to a new and unique address.
 
-Stegos is environmentally friendly and does not waste megawatts of electricity mining blocks. Instead, Stegos uses a bespoke proof-of-stake (PoS) consensus, building on advancements in distributed systems theory and cryptography. Each new Stegos block must be verified and confirmed by a group of validators, all of whom must put tokens in escrow as their stake. The value of the tokens staked directly effects the probability that a validator will win a block and earn the associated transaction fees. 
 
-In addition to standard block rewards, Stegos implements a unique jackpot feature. A portion of the rewards from each block are added to the jackpot, which continues to grow until a winner is randomly selected in an ongoing cryptographic lottery based on verifiable distributed randomness. The amount in the jackpot is then automatically transferred to the winner’s wallet, and the jackpot resets. Anyone who stakes Stegos can win the jackpot, with only a small minimum threshold for entering. This helps mitigate against centralization and ensures that Stegos offers incentives for every user, not just the wealthy.
+Stegos makes it impossible to trace transaction histories since many individual transactions are joined together to form a super-transaction. This is done in a secure and privacy-preserving way, before submitting the transaction to blockchain validators. Stegos coins are fully fungible!
 
-Everyone deserves privacy. The Stegos Privacy Platform doesn’t just keep your money and secrets safe. It rewards you for maintaining the network, even on your phone.   
 
+All amounts in Stegos are hidden using cryptographic commitments and zero-knowledge proofs. Validator stakes and transaction fees are the only exception, since these must be visible for blockchain validation.
+
+
+Stegos is a fast and highly scalable blockchain and, unlike other blockchains, it’s kept small. Spent coins and consumed data are safely removed from the blockchain using secure cryptographic pruning. This breakthrough lets Stegos run on billions of mobile devices, for a truly decentralized blockchain. Stegos is the first and only blockchain that can run in your pocket!
+
+
+Stegos uses transactional sharding to scale. Separate groups of Stegos validators keep the whole blockchain state but verify only a subset of incoming transactions, using cross-shard atomic commits to eliminate double-spending. This scalability approach lets Stegos process hundreds of thousands of transactions per second.
+
+
+Stegos is environmentally friendly and does not require megawatts of electricity to be spent mining blocks. Stegos uses PoS (proof of stake) consensus, building on advancements in distributed systems theory and cryptography. Each new Stegos block must be verified and confirmed by a group of validators, all of whom must put tokens in escrow as their stake.
+
+
+The value of the tokens staked has a direct effect on the probability of a validator to win a block and earn transaction fees. Stegos does not have block rewards, instead replacing them with the *Jackpot*.
+
+
+This feature is unique to Stegos, based on a familiar lottery concept. A portion of the fees from each block are added to the jackpot, along with any stake forfeited by a validator caught cheating.
+
+
+The jackpot is distributed every few thousand blocks when validators run a cryptographic lottery based on verifiable distributed randomness. The amount in the jackpot is then transferred to the winner. The longer a validator keeps their stake and participates in consensus, the higher their probability of winning the jackpot lottery!
 
 ## Introduction
-### Stegos is Using Blockchain for the Greater Good
-At Stegos, we understand that everyone has secrets. And those secrets should be safe and secure from hackers, corporations, and governments.
+### Stegos Is Using Blockchain For the Greater Good
+At Stegos we understand that you don’t want to feel embarrassed and powerless by being forced to reveal your secrets. You want your secrets to be safe and secure. 
 
-We are increasingly forced to give up our privacy — online, at the airport, and even on the street. 
+You have been forced to give up your privacy, at the airport, on the street, and online. This makes you feel angry, afraid, embarrassed, and exposed. It is wrong that your privacy has been taken from you so easily.
 
-We passionately believe in everyone’s fundamental right to privacy. We’ve put years of research into making key improvements to cutting-edge blockchain technology to make sure privacy is within everyone’s reach. Stegos lets everyone send and receive money and data completely anonymously and privately, as well as earn and win STG tokens for supporting the network. Best of all, it can all be done from your smartphone.
+We passionately believe in the fundamental right to privacy, and we know the anger and frustration you feel because we’ve felt it too. We’ve put many years of research into making key improvements to cutting-edge blockchain technology to keep your secrets safe from prying eyes.
 
 ### Big Brother is Watching
-Solid-state technology, smartphones, and the Internet of Things have made it easier than ever to carry large amounts of data with us wherever we go. We carry our lives in our pockets, on our phones and on our laptops. But under the guise of protecting us — from terrorism, from hackers, from our own alleged lack of responsibility — our privacy has been decimated. In airports, online, even on the street, we are being forced to reveal our private information with alarming frequency.
+Solid state technology, smartphones, and the Internet of Things have made it easier than ever to carry large amounts of data with you wherever you go. You carry your life and most intimate secrets with you in your pockets, on your phone and in your laptops. Under the guise of protecting you from terrorism, your privacy has been decimated. In airports, on the streets, and online, you are being forced to reveal your secrets against your will with alarming frequency. 
 
-This intrusion by Big Brother leaves many of us feeling exposed and powerless. Even worse, people are beginning to face much more chilling consequences such as the loss of their jobs, liberty, or even lives.
+This intrusion by Big Brother leaves you feeling embarrassed and powerless. Even worse, you may face much more chilling consequences such as the loss of your job, liberty, or life. 
 
-Privacy is a universal human right that we must all fight to preserve.
-  
+Privacy is a universal human right that we must fight to preserve.  
 
 ### Disruptive Change
-Traditional data sharing and storage technologies (online cloud storage, email, our laptops, etc.) have built-in security. But all these technologies can easily be compromised by discovering the password. Once the password is entered, the data is exposed for everyone to see, often permanently.
+Traditional data sharing and storage technologies (online cloud storage, email, our laptops, etc.) have built-in security. Where these technologies fall short is that they can be easily compromised with the simple typing of a password. Once the password is entered, your data is exposed for everyone to see, and refusing to reveal your password to security agents or border patrol is not always an option. 
 
-And in the modern online world, the integrity of our passwords is increasingly outside of our control. Companies fail to take their data responsibilities seriously, leaving themselves exposed to hackers. Refusing to reveal a password to security agents or border patrol is rarely an option.
-
-The Stegos team believes that blockchain is a far better way to keep your private information safe in the modern online world.
-
+The Stegos Privacy Project team believes that blockchain is a better way to keep your secrets safe.
 
 ### Why Blockchain?
-Stegos Privacy Blockchain is the best mechanism for securing secrets and communications because, unlike traditional email and online messaging services, it’s completely decentralized, cryptographically secure, and leaves no telltale clues in the open. It’s impossible to see who sends or receives information or establish how anyone is connecting to the Stegos Privacy Blockchain. No-one but the intended recipient of a communication or transaction can see what or how much was sent, and there’s nothing to link data or transactions to anyone’s real-life identities.
+Both email and online messaging have been used for whistleblowing and organizing political movements. The problem with these tools is they are centralized and they leave highly-visible clues about who you are and who you are talking to.
 
-With the Stegos Privacy Blockchain, there is no central place for Big Brother or other bad actors to tap into our secrets.
- 
+You can encrypt email or use end-to-end encryption with your favorite messaging application. However, using these methods makes it very easy for Big Brother to find out who you are talking to. By going to your email provider or messaging company Big Brother will know who you are and who you are exchanging secrets with. Once Big Brother knows this, they will directly monitor and record you, then force you to give up your secrets. 
+
+Stegos Privacy Blockchain is the best mechanism to secure your secrets and communications because unlike traditional email and online messaging services, it’s completely decentralized, cryptographically secure, and leaves no telltale clues in the open. It’s impossible to see who sends or receives the information, or establish how one is connecting to the Stegos Privacy Blockchain. No one but the recipient of your information can see what was sent and there’s nothing to link the information or communications to your real-life identity.
+
+With the Stegos Privacy Blockchain, there is no central place for Big Brother or other bad actors to tap your secrets. 
 
 ### Private by Default
-The original Bitcoin paper was seminal in its proposal for a mechanism to prevent double-spending of electronic cash, but it only included a very small section on privacy. It assumed that even though transaction amounts are public, it would be impossible to link those transactions to anyone’s real identities. This assumption has been proven wrong over the years by researchers, hackers, and blockchain analysis companies. Transaction analysis has become trivial with the help of software like ChainAnalysis, allowing anyone to quickly de-anonymize users of Bitcoin and other cryptocurrencies.
+The original Bitcoin paper was seminal in its proposal for a mechanism to prevent double-spending of electronic cash, but it only included a very small section on privacy. It also assumed that the public will see the amount that someone is sending to someone else but won’t be able to link the transaction to anyone. This assumption has been proven wrong over the years by researchers, hackers and blockchain analysis companies. Transaction analysis has become trivial lately with the addition of software like ChainAnalysis, giving anyone the ability to de-anonymize users of Bitcoin and other cryptocurrencies. 
 
-Most blockchains have followed in Bitcoin’s footsteps with a totally transparent design that includes visible addresses and amounts, including the balance of any wallet, how much money has been sent and received and the addresses of every sender and recipient. All this readily available information paints a large and highly visible target for hackers and Big Brother.
+Most blockchains have followed in Bitcoin’s footsteps with a totally transparent design that includes visible addresses and amounts, including the balance of any Bitcoin wallet, how much money has been sent and received and the addresses of the sender and recipient. All this readily available information paints a highly visible and potentially large target for hackers and Big Brother. 
 
-There’s a reason why your credit card spending isn’t published online, even with your name stripped. Your pseudo-anonymous payment history can be put together with other data collected from the Internet and you can still be identified, making you a target for unscrupulous marketers and scammers.
+There’s a reason why the history of your credit card and other spending is not published on the internet, even with your name stripped. Your pseudo-anonymous payment history can be put together with other data collected from the internet and you can still be identified, making you a target for unscrupulous marketers and scammers.
 
-We live in an era of unprecedented state surveillance and crackdowns on freedom of the press and even thought. It’s nobody’s business what you do with your money, whether paper or digital, and it’s nobody's business who you transact with on the blockchain. With the rise of privacy technologies like Bulletproofs and zk-SNARKs, there’s no excuse to perpetuate Bitcoin’s mistake. Blockchain should be private by default.
+We live in an era of unprecedented state surveillance and crackdowns on freedom of the press and even thought. It’s nobody’s business what you do with your money, whether paper or digital, and it’s nobody's business who you transact with on the blockchain. With available privacy technologies like Bulletproofs and zk-SNARKs, there’s no excuse to perpetuate Bitcoin’s mistake. Blockchain should be private by default.
 
-
-## Stegos Privacy App
+## Stegos Privacy Suite
 ### We All Deserve Privacy
-Everyone deserves privacy. But there are many people whose jobs and sometimes even lives depend on the ability to send and receive crucial information privately and with confidence. People like whistleblowers, activists, journalists, and businesspeople. These people are all vital elements of a free and safe society. 
+The whistleblower, the businessperson, the political activist, the journalist. These people are vital elements of a healthy, robust society.
 
-Whistleblowers expose lies and corruption in governments and corporations. Activists rally like-minded people to bring about positive change. Journalists uncover the truth and guard it. Businesspeople travel the world creating wealth and prosperity, all while protecting clients’ sensitive information.
+The whistleblower blows the lid off of lies and corruption in governments and corporations, causing the rest of society to sit up, take notice, and take action. The businessperson travels the world, creating wealth and prosperity, and protecting clients’ sensitive information. The political activist builds movements of like-minded people to bring about positive change for society as a whole. The journalist uncovers the truth and guards it. 
 
-All of these people have important secrets, secrets which benefit the whole of society when they’re kept safe. To protect these secrets and the people that carry them, the Stegos team is proud to introduce the Stegos Privacy App.
- 
+All of these people have important secrets. To protect these secrets and the people that carry them, the Stegos team would like to introduce the Stegos Privacy Suite of applications: Whistle, Spotlight, and Vault. 
 
-### Alice’s Story
-​​Alice is a whistleblower. She could be Edward Snowden, who told all of us about mass surveillance on a global scale. Or maybe Howard Wilkinson, who reported Danske Bank’s laundering of $235 billion of Russian money. The list of famous whistleblowers is long and storied. Alice has discovered illicit activity within her organization, activity that is illegal, unethical or just plain wrong. She wants to bring this activity to light by reporting it to lawyers or media outlets, but she has no way of doing this without serious negative consequences.
+### Whistle, Alice’s Story
+​​Alice is a whistleblower. She may be Daniel Ellsberg, who leaked the Pentagon Papers, or Edward Snowden, who told all of us about mass surveillance on a global scale. Maybe she is Howard Wilkinson, who reported Danske Bank’s laundering of $235 billion of Russian money or she may be Reality Leigh Winner. The list of famous whistleblowers is long and storied. Alice wants to blow the lid off of dirty deeds within her organization, activity that is illegal, unethical or just plain wrong. She wants to bring this activity to light by reporting it to lawyers or media outlets, 
+​​
 
-Alice’s employers have a huge incentive to keep her quiet and will go to great lengths to make sure that happens. They may fire Alice from her job, threaten her with lawsuits, or even throw her in jail. Persecution of whistleblowers is a major problem in many parts of the world, and Alice has a very real reason to be scared. 
+​​Those accused of wrongdoing have a huge incentive to keep Alice quiet and will go to great lengths to make it happen. They may fire Alice from her job, threaten her with lawsuits, or even throw her in jail. Persecution of whistleblowers has become a serious issue in many parts of the world, and Alice has a very real reason to be scared of sharing what she knows. 
+​​
 
-Stegos has put many years of research into making key improvements to cutting-edge blockchain technology to help Alice blow the whistle safely and securely. We’ve identified organizations and outlets such as The New York Times, The Guardian, and other influential media outlets that can help whistleblowers get their message out and we are working to connect our application with them. 
+​​Alice wants to blow the whistle and report wrongdoings anonymously and confidentially, but she doesn’t have a way of doing this without negative consequences. The lack of a method for sharing what Alice knows leaves her feeling frustrated, powerless, and afraid. Alice wants to take the moral and ethical high ground and she should be able to do that without fear of harm coming her way. 
+​​
 
-With the Stegos App, Alice can anonymously and securely share text, photos, audio, video, and documents with media outlets or lawyers.
+​​We respect Alice and others like her. We’ve seen how wrongdoers profit from dirty deeds, and we’ve felt the frustration of not being able to safely stop them.
+​​
+
+​​Stegos has put many years of research into making key improvements to cutting-edge blockchain technology to help Alice blow the whistle safely and securely. We’ve identified organizations and outlets that can help whistleblowers get their message out and we are working to connect our applications with them. 
+​​
+
+​​With the Stegos Whistle App, Alice shares, anonymously and securely, text, photos, audio, video, and documents with media outlets or lawyers. Everything shared by Alice is stored on the Stegos Privacy Blockchain and cannot be traced back to her. The data is automatically removed from the blockchain once it’s retrieved by a recipient or after an amount of time set by Alice.
+​​
 
 ​​To do this:  
 
-1. Alice downloads the Stegos App.
-2. Alice sees a list pre-loaded contacts such as The New York Times, The Guardian, and other influential media outlets.
-3. Alice then uses her smartphone to take pictures of her evidence that supports her concerns, and uploads those pictures, along with an explanation, directly to the outlets she has chosen to share with.
- 
-Everything shared by Alice is stored on the Stegos Privacy Blockchain and cannot be traced back to her. Thanks to Stegos’ unique pruning technology, the data is automatically deleted from the blockchain once it has been retrieved by the recipient or after an amount of time set by Alice. 
+1. ​​Alice downloads the Stegos Whistle App.
+2. Alice sees a list pre-loaded contacts such as the New York Times, The Guardian, and other influential media outlets. 
+3. Alice then uses her smartphone to take pictures of her evidence that supports her concerns, and uploads those pictures, along with an explanation, directly to the outlets that she has chosen to share with. 
+	​​
 
-Stegos gives Alice and those like her the confidence to speak up, making the world a better place for all of us. 
-
-### Bob’s Story
-​​Bob is a freelance journalist. He collaborates with talented colleagues on ground-breaking investigations that expose the truth and hold the powerful accountable. 
-
-Bob lives in a world where facts are denied and suppressed daily, while the media is flooded with bogus claims. Lies are everywhere and accountability has vanished. Press freedom is under constant attack.  
-
-And yet, Bob remains dedicated to his job. Bob needs private and confidential tools he can use to collaborate with his fellow journalists, tools that cannot be tapped by the corrupt powers which rule over his world. Unfortunately, those tools do not exist. Instead, Bob has to resort to using insecure methods like WhatsApp, Slack and Twitter. 
-
-At Stegos, we stand shoulder to shoulder with Bob and his colleagues. We want to help, and we can. 
-
-Bob can use the Stegos app to collaborate with his fellow journalists safe from prying eyes. Stegos lets Bob keep his scoop hidden until he’s ready to break it, by keeping it securely encrypted and distributed. The app hides any evidence of Bob’s contribution and participation in the reporting until he is ready to publish. Should anything happen to Bob, the app ensures that his collaborators have access to his research and that his work lives on. 
-
-To do this:
-1.	Bob downloads the Stegos App.
-2.	Bob invites his fellow journalists to download the app and instantly connect with him.
-3.	Bob stores his documents, securely encrypted in the app, and uses it to share them with his collaborators.
-4.	Bob proposes stories to research, and can then safely and securely communicate, strategize, and back up his story. 
-
-Bob can work on his story anonymously and confidentially, without fear of being identified or snooped on. He knows the important interviews and facts he has so painstakingly gathered will not be falsified or lost, and the identity of his sources will be protected. 
-
-Stegos gives Bob the tools he needs to help make our world safer and better.
+​​With the Whistle App, Alice is able to securely and anonymously blow the lid off the dirty deeds she sees in her organization. She rests assured that no harm will come her way because she used the Stegos Whistle App. 
 ​​
-### Charlie’s Story
-Charlie is a freelance consultant who spends a lot of his time traveling the world on business. His laptop is his livelihood, full of customer information, intellectual property, client lists, and future deals. Because Charlie is a one-man show, he doesn’t have access to the kind of security infrastructure which large companies use to protect this type of information. But Charlie still needs to keep his secrets safe. 
 
-When he’s travelling, security agencies and border officers are all eager to stop Charlie and force him to reveal his passwords so they can poke around inside his phone and laptop and copy anything they like. Charlie has to comply, or he won’t be able to pass the border or checkpoint and get to his next job. 
+​​Whistle is the app preferred by Alice, as well as other whistleblowers and journalists who often need to talk to confidential sources. These people can feel confident that they are safe when using the Whistle App, and the world is a better place because they spoke up. 
+​​
 
-Charlie is torn between his duty to keep his customers’ information safe and his obligation to abide by the laws of the countries he visits.
+​​A number of laws exist to protect Alice and other whistleblowers but that protection can only go so far. Without the Whistle App, Alice faces legal action, criminal charges, social stigma, and termination from her job.  Whistle gives Alice the freedom to know that her secrets are safe, and that she will not be fired from her job or go to jail for sharing her information, leaving behind her loved ones and children. 
+​​
 
-Charlie knows that the best way to protect confidential information is to not carry it with him at all. Existing technologies aren’t good enough. Cloud solutions such as Dropbox are centralized and insecure, and offline options such as FedEx are slow, expensive, and unreliable. Charlie needs a secure solution that will keep his information completely safe and inaccessible by anyone until he reaches his destination. 
+​​With Stegos Whistle, Alice holds the moral high ground and becomes the hero that she never knew she could be.
+​​
+### Spotlight, Bob’s Story
+​​Bob is a hard-nosed journalist who investigates the most important stories in the world. He collaborates with talented colleagues on ground-breaking investigations that expose the truth and hold the powerful accountable. Bob has broken scoop after scoop, unmasking the perpetrators of cross-border crime and corruption, as well as smuggling by organized crime syndicates and the dealings of private military cartels. He battles a constant flood of misinformation, and his work safeguards the truth.
+​​
 
-We passionately believe in the fundamental right to privacy and freedom of movement. This is why we have put many years of research into making key improvements to cutting-edge blockchain technology to keep Charlie’s secrets safe from prying eyes. 
+​​Bob lives in a world where facts are denied and suppressed daily, while the media is flooded with bogus claims. Lies are everywhere and accountability is absent. Press freedom is under constant attack in so many countries where democracy is unstable or does not exist at all.
+​​
 
-Charlie moves his confidential files to the Stegos app before his trip and retrieves the files once he reaches his destination. Charlie’s files live on the Stegos Privacy Blockchain, and there's nothing to him to them, even if he’s forced to unlock his phone or give up the password to his laptop. His files are automatically removed from the blockchain once he retrieves them. 
+​​Journalists like Bob face deadly threats from corrupt powers all around the world. Scores of journalists live in mortal fear in countries like Mexico, Russia, Syria, Iraq, Somalia and Pakistan. Hundreds more journalists have been jailed on bogus charges and intimidated in places Turkey, Egypt, Bahrain, Kazakhstan, Rwanda, Burundi and South Sudan. Recently, a reporter investigating political corruption was murdered by a car bomb in Malta.
+​​
 
-To do this:
+​​And yet, Bob remains dedicated to his job. He wants to uncover the truth, and while he cherishes his life and freedom, he also knows the risks he is facing. To make sure the story sees the light of day even if he loses his life, Bob needs private and confidential tools he can use to collaborate with his fellow journalists, tools that cannot be tapped by the corrupt powers ruling over his world. Unfortunately, those tools do not exist. Instead, Bob has to resort to using insecure methods like WhatsApp, Slack and Twitter.
+​​
 
-1. Charlie downloads the Stegos App.
-2. Charlie uploads his confidential files to the app, and these files are then encrypted and added to the Stegos Privacy Blockchain. 
-3. Charlie removes his confidential files from his laptop or phone and then proceeds across the border or checkpoint. 
-4. Once he arrives at his destination, Charlie uses the Stegos app to access all his information. Once Charlie has safely recovered his information, it is immediately pruned from the blockchain. 
+​​To outside observers, Bob may look like the bravest person in the world. In truth, Bob goes to great lengths to hide the pangs of fear and anxiety that often grip him. He has resigned himself to watching his back at all hours of day and night. Sadly, he knows that this probably won’t save him.
+​​
 
-With Stegos, Charlie can happily travel anywhere in the world knowing that his secrets are safe.
+​​Bob could have left his country a long time ago, but chooses to stay instead of going into exile. He knows that he's one story or interview away from losing his life or freedom, but he chooses to soldier on, because someone has to defend the truth and hold the corrupt accountable. Journalists like Bob are heroes who deserve our full support and all the help we can give them. At Stegos we stand shoulder to shoulder with Bob and his colleagues. We want to help and we can.
+​​
 
-​## ​​Investing in Privacy
-### ​​The Tale of a Token
-​​Dave is a savvy cryptocurrency investor. He reads whitepapers and digs into the technical papers. Dave wants to contribute to the development of the Stegos Privacy Platform and buy Stegos Privacy Coins in a private sale. 
-Dave also wants to make money via the Stegos network by becoming a validator. By running his own node and putting tokens in escrow, Dave will earn block rewards and transaction fees every time he is selected as the leader of a consensus round. 
+​​We’ve put many years of research into making key improvements to cutting-edge blockchain technology. We are building Stegos Spotlight to protect Bob and his work.
+​​
 
-The more tokens he stakes, the higher the chance Dave has of being selected as leader.
-STG is the Stegos privacy token. Dave, and other cryptocurrency investors like him, will receive STG after the private sale. Dave can buy more STG on a centralized exchange or the Stegos DEX. STG can be used for anonymous payments just like any other privacy token, such as Monero, Dash, ZCash or Grin.
+​​Bob uses Stegos Spotlight, the app that lets him collaborate with his fellow journalists safe from prying eyes. Spotlight lets Bob keep the scoop hidden, until he’s ready to break it, by keeping it securely encrypted and distributed. The app hides any evidence of Bob’s contribution and participation in the reporting until he is ready to publish his story. Should anything happen to Bob, Spotlight will ensure that his collaborators have access to his research and that his work lives on.
+​​
 
-However, unlike other privacy tokens, STG works just like a virtual mining rig: the more STG you accumulate, the higher your hash rate. The more STG that Dave puts into escrow, the higher the probability of him earning transaction fees.
+​​To do this:
+
+1. ​​Bob downloads the Spotlight app.
+2. Bob invites his fellow journalists to download the app and instantly connect with him.
+3. Bob stores his documents, securely encrypted in the app, and uses it to share them with his collaborators.
+4. Bob proposes stories to research, and can then safely and securely communicate, strategize, and back up his story.
+	​​
+
+​​Bob can work on his story anonymously and confidentially, without fear of being identified or snooped on. He knows the important interviews and facts he has so painstakingly gathered will not be falsified or lost, and the identity of his sources will be protected.
+​​
+
+​​Without Stegos Spotlight, Bob lived in fear of being stopped in the middle of his reporting, losing his work and not being able to break the most important story of his lifetime.
+​​
+
+​​With Spotlight, Bob sleeps peacefully, knowing that he uses a tool that will help him make our world safer and better, and that his legacy will live on even if he doesn’t.
+​​
+### Vault, Charlie’s Story
+​​Charlie spends much of his time traveling the world as a high-level business consultant. He has spent years working for large organizations, and has gained enough knowledge and experience to go into business for himself. Charlie’s laptop is his livelihood. All of his customer information, intellectual property, client lists, and future deals are on it. Because Charlie is a one-man show, he no longer has access to the security infrastructure of a large company that used to protect this type of information for him. Charlie wants to keep his secrets safe.
+​​
+
+​​In his travels, Charlie visits countries with security agencies, TSA agents, and border patrol officers that want to know what information he is carrying on his laptop. They are eager to stop Charlie at the border or at a checkpoint and force him to reveal the password to his laptop so that they can poke around inside and copy anything they like. Charlie must reveal his password, or he won’t be able to travel through the border or checkpoint and this would keep him from being able to do his job. 
+​​
+
+​​Charlie has a duty to keep his customer’s information safe as well as an obligation to abide by his country’s privacy protection laws when working and traveling with his customer’s information. 
 
 
-### ​​Mobile Staking and Validating
-​​Ethan is just a regular cryptocurrency enthusiast. He isn’t too familiar with the technical side of things, and doesn’t particularly read many white papers. Ethan isn’t a whistleblower or a journalist or a high-powered businessman, but he leads an active online life and would like to be able to send and receive money and data without worrying about security or hacks. Ethan believes in crypto and firmly believes everyone has the right to freedom and privacy, no matter where they live or how wealthy they are.
+​​Technologies like Dropbox are not secure, though, as it is too easy to unknowingly leave important files on the laptop that can be seen if he is forced to reveal his password. FedEx-ing thumb drives to his destination ahead of his trip, on the other hand, is both insecure and inconvenient. Charlie knows that the best way to protect confidential information is to not carry it with him at all and he needs a secure solution that will still allow him to access the information when he reaches his destination. 
+​​
 
-Ethan has heard about staking, and has looked into a few privacy coins, but he doesn’t have a lot of money to invest, so he’s unlikely to earn more than a pittance. Ethan does spend a lot of time online, but mostly on his phone, so he can’t easily run a node for any of those projects anyway. It just doesn’t seem worth the effort to get involved.
+​​Charlie is frustrated that there doesn’t seem to be a way to carry and access his confidential information without the risk of that information being seen by people who force him to reveal his password. He is afraid of violating both his privacy and his customer’s privacy by revealing his password or being denied entry into a country if he does not. Furthermore, Charlie may have sensitive personal information on his laptop that he does not want anyone to see and he would be embarrassed if he had to reveal it. 
+​​
 
-Stegos is different. Stegos can run on Ethan’s phone, so he can run a validator node from his pocket and do his bit in helping to make the world a more secure and private place. Ethan knows he still can’t compete with major investors like Ethan in terms of winning regular block rewards, but like every other user he’s got a chance to win the ever-growing jackpot and receive thousands of tokens as a reward for supporting universal privacy. 
+​​Charlie wants to move freely around the world, without being forced into secondary screenings and having random people rummaging through his most intimate secrets. He ought to feel free to travel while still being able to reliably store and access his secrets.
+​​
+
+​​We know the anger and frustration he feels because we’ve felt it too. We have had border guards rummage through our meticulously folded underwear without gloves. We have been forced to give up passwords to our social network accounts. We have had our laptops and smartphones taken away to be copied, and we hate the feeling of not being able to control who can see our most intimate secrets.
+​​
+
+​​We passionately believe in the fundamental right to privacy and freedom of movement. This is why we have put many years of research into making key improvements to cutting-edge blockchain technology to keep Charlie’s secrets safe from prying eyes. 
+​​
+
+​​Charlie moves his confidential files to the Stegos Vault before a trip and retrieves the files once he reaches his destination. Charlie’s vault lives on the Stegos Privacy Blockchain and there's nothing to link him to the information in the vault, even if he’s forced to unlock his phone or give up the password to his laptop. His files are automatically removed from the blockchain once he retrieves them.
+​​
+
+​​To do this:
+
+1. ​​Charlie downloads the Stegos Vault App.
+2. Then Charlie moves his confidential files to the Stegos Vault App. The vault app then returns to him a picture that is no different from any other picture in his library, except that it will act as the key to his Vault.
+3. Once Charlie has moved his files to Vault and received his picture-key, he will remove the app from his device so as not to attract undue attention if he is forced to reveal the password. Once he arrives at his destination Charlie will use the picture-key that Vault gave him, plus the password to his vault, to access his information once he re-installs the application.
+	​​
+
+​​Charlie can happily travel anywhere in the world knowing that his secrets are safe and secure in the Stegos Vault. Charlie does not need to worry about being embarrassed because he revealed his password, or being denied entry into a country because he didn’t. 
+​​
+
+​​Charlie will lose his business if he is not able to see his clients because he didn’t reveal his password. Without his business, Charlie will end up bankrupt, destitute, and penniless. Stegos Vault gives Charlie the ability to not only protect the information he holds but to also protect his livelihood. 
+​​
+
+​​By using Stegos Vault, Charlie has become a savvy world traveler who no longer needs to feel fear at a border or checkpoint.
+​​
+## ​​A Channel Of Privacy
+​​For the users in our previous stories, maintaining privacy was absolutely paramount. However, giving Alice the ability to safely deliver her message to the right media outlets was just as critical. After all, the goal of Whistle is to help Alice get her information to the people who can best publicize what Alice has uncovered.
+​​ 
+
+​​Stegos has identified a unique opportunity for media outlets to connect to whistleblowers who may not know they have a safe way to share what they have uncovered. Stegos Whistle creates a channel of privacy that connects media outlets with whistleblowers and journalists with confidential sources. Journalists can promote and distribute Whistle as the communication method to sources that wish to remain anonymous.
+​​ 
+
+​​Furthermore, public companies can use Whistle as a tool for employees to report dirty deeds. One rogue employee within a company can threaten the entire business. However, existing methods for reporting these rogue employees are not fully confidential. With Whistle, other employees will confidentially report accurate, real information about wrongdoings. The reporting employee will feel good about doing the right thing, and the business will be protecting itself from bad publicity, lawsuits, and loss of market share. 
+​​
+
+​​Each of these examples is an opportunity for growth, not only for the organizations that sign on with Stegos, but also for the Stegos Privacy Project and contributors. Wide use of Stegos technology stimulates viral growth of the Stegos Privacy Network and explosive demand for the Stegos Privacy Coin. 
+
+## ​​Investing in Privacy
+### ​​The tale of a token
+​​Ethan is a technical and savvy cryptocurrency investor who made a fortune by being an early Ethereum developer. He reads whitepapers and digs into the technical papers. Ethan wants to contribute to the development of the Stegos Privacy Platform and buy Stegos Privacy Coins in a private sale.
+​​
+
+​​Ethan also wants to try to make money with the Stegos network by becoming a validator. By running his own node and putting tokens in escrow (staking), Ethan will have a chance to earn block rewards and transaction fees every time he is selected as the leader of a consensus round. The more tokens Ethan stakes, the higher the chance of him being selected as the leader.
+
+STG is the ​​Stegos privacy token. Ethan, and other cryptocurrency investors like him, receive STG after the private sale. Ethan can buy more STG on a centralized exchange or the Stegos DEX. STG can be used for payment just like any other privacy token, e.g. Monero, Dash, ZCash or Grin. 
+
+
+Unlike other privacy tokens, STG works just like a *virtual mining rig*: the more STG you accumulate, the higher your *hash rate*. The more STG that Ethan puts into escrow (stakes), the higher the probability of him winning block rewards and collecting transaction fees those blocks.
+
+### ​​Passive income
+​​David is a friend of Ethan’s. He is also a savvy cryptocurrency investor and digs into whitepapers. David is not comfortable running a node or being a validator, but he wants to put the STG tokens he bought from the Stegos private sale to work. More importantly, David trusts Ethan and his technical skills so he is willing to lend his STG to Ethan in exchange for a portion of the block rewards and transaction fees. 
+​​
+
+​​Lending STG to Ethan will increase his stake and his probability of earning block rewards and fees. David, the lender, can ask for his tokens at any time. Ethan is happy to earn STG tokens more often and David is happy to have his STG tokens working for him.
+
+Ethan can have many friends like David but there’s no reason for David to place trust in Ethan. Stegos will implement *pooling* functionality to automate the process of lending and borrowing of STG, as well as paying out fees for the use of borrowed STG.
+​​
+### ​​Privacy for everyone
+​Alice, Bob, Charlie and other users like them need STG to pay for their use of the Stegos Privacy Suite and other applications built on the Stegos Privacy Platform. ​​At Stegos, privacy for everyone is our passion. We realize that not everyone will be able to buy STG tokens or afford to buy them. 
+
+
+Stegos will distribute up to 10% ​​of each block reward among empty wallets. This will ensure that any user joining the ecosystem will be immediately able to use the Stegos Privacy Suite of applications.
+​​
+
+Stegos will also bootstrap the ecosystem by giving away STG tokens to other privacy projects in exchange for integration with the Stegos Privacy Suite or for building brand-new privacy apps.
 
 ## ​​The Financials
 ### ​Tokens
-Stegos is powered by the STG token, which will be available once the mainnet is launched. When posted as collateral by nodes wishing to support the Stegos platform, the STG token gives the right to earn fees and block rewards, and provides a chance of winning the regularly distributed jackpot.
+​​STG, the native token, will be available once the mainnet is launched. The STG token will be privately sold to high net-worth individuals and companies. When posted as collateral by nodes wishing to support the Stegos platform, the STG token gives the right to earn block rewards and fees.
 ​​
 ### ​​Funding
-Stegos will generate a pre-mine of 1 billion STG tokens. Up to 51.25% of the STG pre-mine may be privately sold to high net-worth individuals and companies to reach a maximum of $30 million. Stegos has already raised $15 million of this target in 2018. 
-
-Once the mainnet is launched, STG tokens will be sold directly to the general public using the built-in DEX.
-
+​​Stegos will generate a pre-mine of 1 billion STG tokens. Up to 51.25% of the STG pre-mine may be privately sold to reach a maximum of $30M (million). Stegos has already raised $15M (million) of this target in 2018. Once the mainnet is launched, STG tokens will be sold directly to the general public using the built-in DEX. 
 
 ### Monetary policy
-STG token emission will start at 14% during the first 4 years and halve every 4 years thereafter.
+STG token emission and block reward rate will start at 14% during the first 4 years and halve every 4 years therafter.
 
 ## ​​Technical Overview​​
-The following is a brief technical summary of the cutting-edge technology which underpins the Stegos Privacy Platform. More details are available in our Technical Paper.  
+Following is a brief technical summary, with more detail available in our Technical Paper. 
 ​​
 ### ​​UTXO and Proof-of-Stake
 ​​Stegos uses the UTXO, or unspent transaction outputs model, and PoS (proof of stake) consensus. PoS allows Stegos to achieve a higher throughput over proof-of-work (PoW) systems, at significantly lower energy costs. Stegos is environmentally friendly and does not require megawatts of electricity to be spent on mining blocks. 
