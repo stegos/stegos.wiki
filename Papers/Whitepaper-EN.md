@@ -11,8 +11,6 @@ Visit [our website](https://stegos.com) and join [our Telegram community](https:
 	* [Private by Default](#private-by-default)
 * [Stegos Vault](#stegos-vault)
 	* [We All Deserve Privacy](#we-all-deserve-privacy)
-	* [Alice’s Story](#alices-story)
-	* [Bob’s Story](#bobs-story)
 	* [Charlie’s Story](#charlies-story)
 * [Investing in Privacy](#investing-in-privacy)
 	* [The Tale of a Token](#the-tale-of-a-token)
