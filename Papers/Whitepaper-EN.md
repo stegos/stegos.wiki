@@ -211,13 +211,13 @@ Stegos is a fast and highly scalable blockchain that, unlike other blockchains, 
 ## ​​Comparison with other privacy coins
 
 ### The competition
-|        | Unlinkability | Untraceability | Confidentiality | Pruning | Sharding | Interactivity | Consensus | Trusted Setup | Data & Apps |
+|        | Unlinkability | Untraceability | Confidentiality | Pruning | Sharding | Non-Interactivity | Consensus | Trusted Setup | Data & Apps |
 | ------ | ------------- | -------------- | --------------- | ------- | -------- | ------------- | --------- | ------------- | ---- |
-| Monero | Yes | Yes | Yes | No  | No  | No  | PoW     | No  | No  |
-| Zcash  | Yes | Yes | Yes | No  | No  | No  | PoW     | Yes | No  |
-| Dash   | No  | Yes | No  | No  | No  | No  | PoW/PoS | No  | No  |
-| Grin   | Yes | No  | Yes | Yes | No  | Yes | PoW     | No  | No  |
-| Stegos | Yes | Yes | Yes | Yes | Yes | No  | PoS     | No  | Yes |
+| Monero | Yes | Yes | Yes | No  | No  | Yes  | PoW     | No  | No  |
+| Zcash  | Yes | Yes | Yes | No  | No  | Yes  | PoW     | Yes | No  |
+| Dash   | No  | Yes | No  | No  | No  | Yes  | PoW/PoS | No  | No  |
+| Grin   | Yes | No  | Yes | Yes | No  | No | PoW     | No  | No  |
+| Stegos | Yes | Yes | Yes | Yes | Yes | Yes  | PoS     | No  | Yes |
 
 * __Unlinkability__: For any two outgoing transactions, it is impossible to prove they were sent to the same person.
 * __Untraceability__: For each incoming transaction, all possible senders are equiprobable. There is no way to trace coins from inputs to outputs, which makes the cryptocurrency fungible. All coins are equivalent and there are no tainted coins.
