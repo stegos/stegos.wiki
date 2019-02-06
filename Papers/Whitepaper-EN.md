@@ -211,7 +211,7 @@ Stegos is a fast and highly scalable blockchain that, unlike other blockchains, 
 ## ​​Comparison with other privacy coins
 
 ### The competition
-|        | Unlinkability | Untraceability | Confidentiality | Pruning | Sharding | Non-Interactivity | Consensus | Trusted Setup | Data & Apps |
+|        | Unlinkable | Untraceable | Confidential | Prunable | Shardable | Non-Interactive | Consensus | Trusted Setup | Data & Apps |
 | ------ | ------------- | -------------- | --------------- | ------- | -------- | ------------- | --------- | ------------- | ---- |
 | Monero | Yes | Yes | Yes | No  | No  | Yes  | PoW     | No  | No  |
 | Zcash  | Yes | Yes | Yes | No  | No  | Yes  | PoW     | Yes | No  |
@@ -219,11 +219,11 @@ Stegos is a fast and highly scalable blockchain that, unlike other blockchains, 
 | Grin   | Yes | No  | Yes | Yes | No  | No | PoW     | No  | No  |
 | Stegos | Yes | Yes | Yes | Yes | Yes | Yes  | PoS     | No  | Yes |
 
-* __Unlinkability__: For any two outgoing transactions, it is impossible to prove they were sent to the same person.
-* __Untraceability__: For each incoming transaction, all possible senders are equiprobable. There is no way to trace coins from inputs to outputs, which makes the cryptocurrency fungible. All coins are equivalent and there are no tainted coins.
-* __Confidentiality__: Identifying blockchain data (e.g., transaction details, including amounts) cannot be obtained and analyzed by unauthorized third parties.
-* __Pruning__: Spent coins can be pruned from the blockchain and the blockchain can be compacted.
-* __Sharding__: Transaction verification can be distributed between participants or groups of participants.
+* __Unlinkable__: For any two outgoing transactions, it is impossible to prove they were sent to the same person.
+* __Untraceable__: For each incoming transaction, all possible senders are equiprobable. There is no way to trace coins from inputs to outputs, which makes the cryptocurrency fungible. All coins are equivalent and there are no tainted coins.
+* __Confidential__: Identifying blockchain data (e.g., transaction details, including amounts) cannot be obtained and analyzed by unauthorized third parties.
+* __Prunable__: Spent coins can be pruned from the blockchain and the blockchain can be compacted.
+* __Shardable__: Transaction verification can be distributed between participants or groups of participants.
 * __Non-Interactive__: Senders and recipients of transactions do not need to interact off-chain before posting a transaction to the blockchain.
 * __Consensus__: Type of consensus protocol.
 * __Trusted Setup__: Blockchain participants need to trust someone to generate some initial parameters and then destroy those parameters.
