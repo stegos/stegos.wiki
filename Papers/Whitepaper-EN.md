@@ -173,16 +173,16 @@ STG token emission will start at 14% during the first 4 years and halve every 4 
 The following is a brief technical summary of the cutting-edge technology which underpins the Stegos Privacy Platform. More details are available in our Technical Paper.  
 ​​
 ### ​​UTXO and Proof-of-Stake
-​​Stegos uses the UTXO, or unspent transaction outputs model, and PoS (proof of stake) consensus. PoS allows Stegos to achieve a higher throughput over proof-of-work (PoW) systems, at significantly lower energy costs. Stegos is environmentally friendly and does not require megawatts of electricity to be spent on mining blocks. 
+​​Stegos uses the unspent transaction outputs (UTXO) model and proof-of-stake (PoS) consensus. PoS allows Stegos to achieve a higher throughput over proof-of-work (PoW) systems, at significantly lower energy costs. Stegos is environmentally friendly and does not require megawatts of electricity to be spent on mining blocks. 
 ​​
 
 ​​UTXO was first introduced by Bitcoin and, unlike the Ethereum account-based model, aggregates spent and unspent coins, available across multiple wallets, into a single balance. Not only does UTXO offer simplicity, it also drastically increases Stegos' scaling capability, by enabling transactions to be processed independently and in parallel.
 ​​
 
-​​Each new Stegos block must be verified and confirmed by a group of validators, all of which must put tokens in escrow as their stake. The amount of tokens staked directly affects the probability that a validator will win a block and earn block rewards and transaction fees. 
+​​Each new Stegos block must be verified and confirmed by a group of validators, all of which must put post tokens as bonds. The amount of tokens staked in this way directly affects the probability that a validator will win a block and earn block rewards and transaction fees. 
 ​​
 ### ​​Transactions and Non-Interactive Zero-Knowledge Proofs
-​​Transactions in Stegos are unlinkable, untraceable, and completely confidential. Stegos makes it impossible to identify recipients of a transaction because each transaction is directed to a new and unique addresses. 
+​​Transactions in Stegos are unlinkable, untraceable, and completely confidential. Stegos makes it impossible to identify recipients of a transaction because each transaction is directed to a new and unique stealth address. 
 ​​
 
 ​​Stegos makes it impossible to trace the history of transactions since many individual transactions are joined together to form a super-transaction. This is done in a secure and privacy-preserving way before submitting the transaction to blockchain validators. Stegos Privacy Coins are fully fungible.
@@ -191,13 +191,13 @@ The following is a brief technical summary of the cutting-edge technology which 
 ​​Zero-knowledge proofs are the Stegos privacy pillar. Stegos uses zero-knowledge proofs to ensure transaction amounts, among other things, are not visible in the public ledger. For example, although blockchain addresses are represented by random strings, it is currently possible for mapping software to crawl Bitcoin’s ledger for spent and unspent (UTXO) coins, to identify the transactions of a single private key and determine a holder’s total wealth in Bitcoin.
 ​​
 ​​
-While non-interactive zero-knowledge proofs do not prevent such transaction graph analyses, they prevent the tracing party from seeing the amounts being transferred. All amounts in Stegos are hidden using cryptographic commitments (Pedersen commitments) and zero-knowledge range proofs (Bulletproofs). Validator stakes and transaction fees are the only exception since these must be visible for blockchain validation.
+While non-interactive zero-knowledge proofs do not prevent such transaction graph analyses, they prevent the tracing party from seeing the amounts being transferred. All amounts in Stegos are hidden using cryptographic commitments (Pedersen commitments) and zero-knowledge range proofs (Bulletproofs). Validator stakes and transaction fees are the only exception since these must be visible for blockchain validation to work.
 ​​
 ### ​​Pooled transactions
 ​​Stegos implements a peer-to-peer transaction mixing mechanism based on ValueShuffle. This mechanism combines stealth addresses to protect recipient anonymity, Pedersen commitments and Bulletproofs to cloak transaction values, as well as CoinJoin to make transactions untraceable. We also employ DiceMix (which relies on dining cryptographers networks or DC-nets) to ensure sender anonymity and make it impossible for an attacker to associate a message with its sender. 
 ​​
 ### ​​Scalability and Compaction
-​​Many projects claim to be able to process a million transactions per second (TPS), but none of them explain how they will maintain all the accumulated data. Bitcoin provides for 7-10 TPS and the Bitcoin blockchain is expected to grow past 170 terabytes by the end of 2018. If we assume that Bitcoin suddenly supports 16,000 TPS, the Bitcoin blockchain will grow by 350 gigabytes every day, or 127 terabytes every year. This amount of data is completely unsustainable unless the blockchain is centralized on a few supercomputers, something that’s contrary to blockchain’s decentralization ethos.
+​​Many projects claim to be able to process a million transactions per second (TPS), but none of them explain how they will maintain all the accumulated data. Bitcoin only provides for 7-10 TPS and the Bitcoin blockchain is expected to grow past 170 terabytes by the end of 2018. If we assume that Bitcoin suddenly supports 16,000 TPS, the Bitcoin blockchain will grow by 350 gigabytes every day, or 127 terabytes every year. This amount of data is completely unsustainable unless the blockchain is centralized on a few supercomputers, which runs contrary to blockchain’s decentralization ethos.
 ​​
 ​​
 Stegos is a fast and highly scalable blockchain that, unlike other blockchains, is kept small. Spent coins and consumed data are safely removed from the blockchain using secure cryptographic pruning. This breakthrough enables Stegos to run on billions of mobile devices, for a truly decentralized blockchain. Stegos is the first and only blockchain that can run in your pocket.
@@ -219,12 +219,12 @@ Stegos is a fast and highly scalable blockchain that, unlike other blockchains, 
 | Grin   | Yes | No  | Yes | Yes | No  | Yes | PoW     | No  | No  |
 | Stegos | Yes | Yes | Yes | Yes | Yes | No  | PoS     | No  | Yes |
 
-* __Unlinkability__: For any two outgoing transactions it is impossible to prove they were sent to the same person.
-* __Untraceability__: For each incoming transaction all possible senders are equiprobable. There is no way to trace coins from inputs to outputs, which makes the cryptocurrency fungible. All coins are equal in this case and there are no tainted coins.
-* __Confidentiality__: Protection from analyzing blockchain data (e.g. transaction details, including amounts) by unauthorized third parties.
+* __Unlinkability__: For any two outgoing transactions, it is impossible to prove they were sent to the same person.
+* __Untraceability__: For each incoming transaction, all possible senders are equiprobable. There is no way to trace coins from inputs to outputs, which makes the cryptocurrency fungible. All coins are equivalent and there are no tainted coins.
+* __Confidentiality__: Identifying blockchain data (e.g., transaction details, including amounts) cannot be obtained and analyzed by unauthorized third parties.
 * __Pruning__: Spent coins can be pruned from the blockchain and the blockchain can be compacted.
 * __Sharding__: Transaction verification can be distributed between participants or groups of participants.
-* __Interactivity__: Senders and recipients of transactions must interact with each other off-chain before posting a transaction to the blockchain.
+* __Non-Interactive__: Senders and recipients of transactions do not need to interact off-chain before posting a transaction to the blockchain.
 * __Consensus__: Type of consensus protocol.
 * __Trusted Setup__: Blockchain participants need to trust someone to generate some initial parameters and then destroy those parameters.
 * __Private Data & Apps__: Users can exchange data privately and anonymously and build applications that do so.
@@ -234,7 +234,7 @@ Stegos is a fast and highly scalable blockchain that, unlike other blockchains, 
 MimbleWimble is a blockchain format and protocol that provides extremely good scalability, privacy and fungibility by relying on strong cryptographic primitives.
 
 
-Stegos started life by implementing MimbleWimble. Unfortunately, the receiver of the payment needs to be online for the security features of MimbleWimble to work. Current implementations of MimbleWimble such as Grin and Beam also require you to communicate out of band, potentially compromising security. Both these restrictions are unacceptable reductions in privacy, so our current design removes them.
+Stegos started life by implementing MimbleWimble. Unfortunately, the receiver of the payment needs to be online for the security features of MimbleWimble to work. Current implementations of MimbleWimble such as Grin and Beam fail the non-interactive requirement by requiring users to communicate out of band, potentially compromising security. Both these restrictions are unacceptable reductions in privacy, so our current design removes them.
 
 
 Untraceability, preventing adversaries from tracing coins from inputs to outputs, is what makes cryptocurrency fungible, meaning all coins are equal and there are no tainted coins. Unfortunately, MimbleWimble (Grin and Beam) only partially support untraceability by removing transaction boundaries when composing and sealing a block. It’s still possible to implant a node on the MimbleWimble network and record all transactions related to a block, thus enabling adversaries to track funds and taint coins. 
@@ -255,7 +255,7 @@ Stegos implements full untraceability using a DiceMix-based protocol that mixes 
 | Q4/2019   | Working applications: Whistle, Vault, Spotlight |
 
 ## ​​Team 
-​​It isn’t just experience in blockchain that the team brings to the table. With backgrounds in finance, aerospace, and cryptography, the team has a breadth of experience in applying technology to some of the most sensitive challenges facing society. 
+​​The Stegos team doesn't just bring blockchain experience to the table (although we have plenty of that, too). With backgrounds in finance, aerospace, and cryptography, the team has a breadth of experience in applying technology to some of the most sensitive challenges facing society. 
 ​​
 ### ​​Joel Reymont CEO, The Buck Stops With Me!
 ​​Joel is a seasoned hacker and blockchain pioneer. He started his career on Wall Street and brings twenty-five years of diverse software engineering and management experience to Stegos. Joel was previously Chief Technology Officer at a Top 100 cryptocurrency and blockchain company, where he earned a reputation within the community for his formidable ability to get things done. Joel has acted as Director of Prime Brokerage Technology at Deutsche Bank, has run offshore development teams, and has built many scalable and fault-tolerant systems over the years. He now smashes technological boundaries and ventures deep into the unexplored frontiers of crypto to bring unique opportunities to Stegos contributors.
