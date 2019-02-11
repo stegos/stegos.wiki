@@ -106,7 +106,9 @@ January, 1st — January, 14th
 | Tests && Bugfixes for TX processing | [#394](https://github.com/stegos/stegos/issues/394) | RT |
 | Tests && Bugfixes for Block processing | [#391](https://github.com/stegos/stegos/issues/391) | RT |
 | Tests && Bugfixes for Consensus  | | ?? |
-| Tests && Bugfixes for Group Formation | ?? | VM |
+| Tests && Bugfixes for VRF | ?? | VM |
+| Tests && Bugfixes for Bootstrap | ?? | VM |
+| Tests && Bugfixes for Persistency | ?? | VM |
 | REPL and Wallet Enhancements | [Link](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) | RT |
 | Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | RT |
 | Limit the maximum size of block | [#45](https://github.com/stegos/stegos/issues/45) | RT |
