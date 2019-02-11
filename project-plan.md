@@ -1,47 +1,30 @@
 # Stegos Testnet Project Plan
 
-----------
-# MVP
-
-*In-memory PoS blockchain prototype, no transaction pooling, persistence and new node bootstrap*
-
-**Milestone Features**
-
-- ~~Creating and sending simple confidential transactions using node’s REPL~~
-- ~~Validators group formation~~
-- ~~Validators group leader elections~~
-- ~~Verification of transactions~~ ~~and blocks~~
-- ~~Sealing transactions into a block~~ ~~using pBFT and Collective Signing~~
-- ~~Processing of incoming sealed blocks~~
-- ~~(in-memory) Blockchain pruning~~
-----------
 ## MVP Sprint 7: MVP Finalization
 
 January, 1st — January, 14th
 
 | **TASK**                                                             | **GITHUB**                                          | **COMMENTS**                                                          | **RESP** |
 | -------------------------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------------------------- | -------- |
-| -[x] ~~Research Staking/Unstaking/Slashing/Jackpot~~                      | [#277](https://github.com/stegos/stegos/issues/277) | *Design how staking/unstaking, slashing and Jackpot work*             | VL       |
-| -[x] ~~Consensus (CoSi over pBFT)~~                                       | [#47](https://github.com/stegos/stegos/issues/47)   |                                                                       | RT/DM    |
-| [x] ~~Validator Group Formation~~                                        | [Link](https://github.com/stegos/stegos/issues/38)  | Implement algorithm from https://twist.com/a/39362/ch/93753/t/633159/ | VM       |
-| [x] ~~Amazon Infrastructure~~                                        |                                                     |                                                                       | EC       |
-| [x] Readable logs                                                    | [Link](https://github.com/stegos/stegos/issues/221) | Improve log output to for the end user and demo                       | RT       |
-| [x] Screencast Demo for Marketing                                    |                                                     | Video that can be posted to Stegos Discord                            | RT       |
-| [ ] Actualize Yellow Paper - fees, staking/unstaking, uncloaked UTXO |                                                     |                                                                       | *DM/VL*  |
+| ✅ Research Staking/Unstaking/Slashing/Jackpot                      | [#277](https://github.com/stegos/stegos/issues/277) | *Design how staking/unstaking, slashing and Jackpot work*             | VL       |
+| ✅ Consensus (CoSi over pBFT)                                       | [#47](https://github.com/stegos/stegos/issues/47)   |                                                                       | RT/DM    |
+| ✅ Validator Group Formation                                        | [Link](https://github.com/stegos/stegos/issues/38)  | Implement algorithm from https://twist.com/a/39362/ch/93753/t/633159/ | VM       |
+| ✅ Amazon Infrastructure                                        |                                                     |                                                                       | EC       |
+| ✅ Readable logs                                                    | [Link](https://github.com/stegos/stegos/issues/221) | Improve log output to for the end user and demo                       | RT       |
+| ✅ Screencast Demo for Marketing                                    |                                                     | Video that can be posted to Stegos Discord                            | RT       |
+| 🔴 Actualize Yellow Paper - fees, staking/unstaking, uncloaked UTXO |                                                     |                                                                       | *DM/VL*  |
 
-----------
-# Milestone 2: Testnet-1
+**MVP-1 Relelased**:
 
-*Private, confidential and scalable blockchain with PoS consensus (ready for testing)*
+*In-memory PoS blockchain prototype, no transaction pooling, persistence and new node bootstrap*
 
-**Milestone Features**
-
-- Blockchain Persistency
-- Safe storage and retrieval of keys
-- Essential PoS transactions: Stake/Unstake/Slash
-- Jackpot Lottery
-- Node Join/Bootstrap
-- Untraceable transactions via transaction pooling
+- ✅ Creating and sending simple confidential transactions using node’s REPL
+- ✅ Validators group formation
+- ✅ Validators group leader elections
+- ✅ Verification of transaction and blocks
+- ✅ Sealing transactions into a block using pBFT and Collective Signing
+- ✅ Processing of incoming sealed blocks
+- ✅ (in-memory) Blockchain pruning
 
 ## <a name="testnet8"></a> TestNet Sprint 8
 
@@ -53,16 +36,16 @@ January, 1st — January, 14th
 | --- | --- | --- |
 | ✅ ValueShuffle: Diffie-Hellman | [#329](https://github.com/stegos/stegos/issues/329) | DM |
 | 🔴 ValueShuffle: DiceMix | [#66](https://github.com/stegos/stegos/issues/66) | DM |
-| ✅ <s>Consensus & VGF Bug Fixing</s> | [Issues 1](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Aconsensus) [Issues 2](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Agroup_formation) | VM |                                                                
-| ✅ <s>Staking and Unstaking</s> | [#53](https://github.com/stegos/stegos/issues/53) | RT |
-| ✅ <s>Implement block reward</s> | [#330](https://github.com/stegos/stegos/issues/330) | RT |
+| ✅ Consensus & VGF Bug Fixing | [Issues 1](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Aconsensus) [Issues 2](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Agroup_formation) | VM |                                                                
+| ✅ Staking and Unstaking | [#53](https://github.com/stegos/stegos/issues/53) | RT |
+| ✅ Implement block reward | [#330](https://github.com/stegos/stegos/issues/330) | RT |
 | 🔴 Blockchain Persistence | [#8](https://github.com/stegos/stegos/issues/8) | EC, RT |
-| ✅ <s>Update to the latest version of libp2p</s> | [#322](https://github.com/stegos/stegos/issues/322) | EC|
-| ✅ <s>Implement Simulated Unicast Messaging</s> | [#161](https://github.com/stegos/stegos/issues/161) | EC|
+| ✅ Update to the latest version of libp2p | [#322](https://github.com/stegos/stegos/issues/322) | EC|
+| ✅ Implement Simulated Unicast Messaging | [#161](https://github.com/stegos/stegos/issues/161) | EC|
 | 🔴 Bootstrap a new node | [#61](https://github.com/stegos/stegos/issues/61) |RT |
-| ✅ <s>ValueShuffle: Transaction Pool Facilitator Election</s> | [#62](https://github.com/stegos/stegos/issues/62) | VM |
-| ✅ <s>ValueShuffle: Transaction Pool Formation</s> | [#63](https://github.com/stegos/stegos/issues/63)| VM |
-| ✅ <s>Blockchain monetary balance validation</s> | [#275](https://github.com/stegos/stegos/issues/275)| RT, VL |
+| ✅ ValueShuffle: Transaction Pool Facilitator Election | [#62](https://github.com/stegos/stegos/issues/62) | VM |
+| ✅ ValueShuffle: Transaction Pool Formation | [#63](https://github.com/stegos/stegos/issues/63)| VM |
+| ✅ Blockchain monetary balance validation | [#275](https://github.com/stegos/stegos/issues/275)| RT, VL |
 | 🔴 Research fork resolution | | VL |
 | 🔴 Research if we should use Boneh’s batcheable accumulators | | DM, VL |
 
@@ -121,6 +104,15 @@ January, 1st — January, 14th
 | Fix docker image | [#432](https://github.com/stegos/stegos/issues/432) | EC |
 | Publish static binaries (Linux and macOS) || EC |
 
+**Testnet-1 To Be Released**:
+
+**Milestone Features**
+
+- ✅ Blockchain Persistence
+- ✅ Staking/Unstaking
+- ✅ Node Join/Bootstrap
+- ✅ QA && Stabilization
+
 ----------
 
 ## <a name="testnet11"></a> TestNet Sprint 11
@@ -139,5 +131,12 @@ January, 1st — January, 14th
 | Research how wallet can identify successful transaction | [#304](https://github.com/stegos/stegos/issues/304) 
 | Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
 | Integration testing via HTTP API + Metrics || ??? |
+
+TODO:
+
+- 🔴 Safe storage and retrieval of keys => Testnet-2
+- 🔴 Slashing => Testnet-2
+- 🔴 Jackpot Lottery => Testnet-2
+- 🔴 Untraceable transactions via transaction pooling
 
 ----------
