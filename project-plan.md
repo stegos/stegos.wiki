@@ -109,7 +109,6 @@ January, 1st — January, 14th
 | ??? |
 | Limit the maximum size of block | [#45](https://github.com/stegos/stegos/issues/45) | RT |
 | Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | ??? |
-| Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
 | REPL and Wallet Enhancements | [Link](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) | ??? |
 | Integration testing via HTTP API + Metrics || ??? |
 
@@ -128,6 +127,7 @@ January, 1st — January, 14th
 |  Deploy on Amazon | | ??? |
 | Tracking Peer State | [#382](https://github.com/stegos/stegos/issues/382) | EC |
 | Research how wallet can identify successful transaction | [#304](https://github.com/stegos/stegos/issues/304) 
+| Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
 
 ----------
 
