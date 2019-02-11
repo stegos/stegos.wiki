@@ -101,7 +101,7 @@ January, 1st — January, 14th
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
 | Finalize bootstrap implementation | ?? | VM |
-| Finalize unicast implementation | ?? | EC |
+| Finalize unicast implementation | [#427] | EC |
 | Export applications metrics | [#16](https://github.com/stegos/stegos/issues/16) | ??? |
 | Tests && Bugfixes for TX processing | [#394](https://github.com/stegos/stegos/issues/394) | RT |
 | Tests && Bugfixes for Block processing | [#391](https://github.com/stegos/stegos/issues/391) | RT |
