@@ -100,8 +100,6 @@ January, 1st — January, 14th
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| REPL and Wallet Enhancements | [Link](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) | ??? |
-| Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | ??? |
 | Finalize bootstrap implementation | ?? | VM |
 | Finalize unicast implementation | ?? | EC |
 | Export applications metrics | [#16](https://github.com/stegos/stegos/issues/16) | ??? |
@@ -109,6 +107,8 @@ January, 1st — January, 14th
 | Tests && Bugfixes for Block processing | [#391](https://github.com/stegos/stegos/issues/391) | RT |
 | Tests && Bugfixes for Consensus  | | ?? |
 | Tests && Bugfixes for Group Formation | ?? | VM |
+| REPL and Wallet Enhancements | [Link](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) | RT |
+| Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | RT |
 | Limit the maximum size of block | [#45](https://github.com/stegos/stegos/issues/45) | RT |
 | Metrics collection and processing (Logstash, Prometheus, Grafana) || EC |
 | Logs collection and processing (ElasticSearch, Filebeat, Kibana, etc.) || EC |
