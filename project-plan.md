@@ -116,7 +116,7 @@ January, 1st — January, 14th
 | Metrics collection and processing (Logstash, Prometheus, Grafana) || EC |
 | Logs collection and processing (ElasticSearch, Filebeat, Kibana, etc.) || EC |
 | Deploy TestNet on Amazon || EC |
-| Hardcore bootstrap nodes in the binary || ??? |
+| Hardcode bootstrap nodes in the binary || ??? |
 | Update README.md || ??? |
 | Fix docker image || EC |
 | Publish static binaries (Linux and macOS) || EC |
