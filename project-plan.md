@@ -1,6 +1,29 @@
 # Stegos Testnet Project Plan
 
-## MVP Sprint 7: MVP Finalization
+**<a href="#mvp">MVP</a>**:
+
+- <a href="#sprint7">Sprint 7</a>
+
+**<a href="#testnet1">TestNet-1</a>**:
+
+* <a href="#sprint8">Sprint 8</a>
+* <a href="#sprint9">Sprint 9</a>
+* <a href="#sprint10">Sprint 10</a> (current)
+* <a href="#sprint11">Sprint 11</a> (upcoming)
+
+# ✅ <a name="mvp"></a>MVP
+
+*In-memory PoS blockchain prototype, no transaction pooling, persistence and new node bootstrap*
+
+- ✅ Creating and sending simple confidential transactions using node’s REPL
+- ✅ Validators group formation
+- ✅ Validators group leader elections
+- ✅ Verification of transaction and blocks
+- ✅ Sealing transactions into a block using pBFT and Collective Signing
+- ✅ Processing of incoming sealed blocks
+- ✅ (in-memory) Blockchain pruning
+
+## <a name="sprint7"></a>  MVP Sprint 7: MVP Finalization
 
 January, 1st — January, 14th
 
@@ -14,19 +37,16 @@ January, 1st — January, 14th
 | ✅ Screencast Demo for Marketing                                    |                                                     | Video that can be posted to Stegos Discord                            | RT       |
 | 🔴 Actualize Yellow Paper - fees, staking/unstaking, uncloaked UTXO |                                                     |                                                                       | *DM/VL*  |
 
-**MVP-1 Relelased**:
+## TestNet-1
 
-*In-memory PoS blockchain prototype, no transaction pooling, persistence and new node bootstrap*
+**Milestone Features:**
 
-- ✅ Creating and sending simple confidential transactions using node’s REPL
-- ✅ Validators group formation
-- ✅ Validators group leader elections
-- ✅ Verification of transaction and blocks
-- ✅ Sealing transactions into a block using pBFT and Collective Signing
-- ✅ Processing of incoming sealed blocks
-- ✅ (in-memory) Blockchain pruning
+- ✅ Blockchain Persistence
+- ✅ Staking/Unstaking
+- ✅ Node Join/Bootstrap
+- 🔴 QA && Stabilization
 
-## <a name="testnet8"></a> TestNet Sprint 8
+## <a name="sprint8"></a> TestNet-1 Sprint 8
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/9)
 
@@ -51,7 +71,7 @@ January, 1st — January, 14th
 
 ----------
 
-## <a name="testnet9"></a> TestNet Sprint 9
+## <a name="sprint9"></a> TestNet-1 Sprint 9
 
 🗓️ January, 29th — February, 8th
 
@@ -77,7 +97,7 @@ January, 1st — January, 14th
 
 ----------
 
-## <a name="testnet10"></a> TestNet Sprint 10
+## <a name="sprint10"></a> TestNet-1 Sprint 10
 
 🗓️ February, 11th — February, 22th
 
@@ -104,18 +124,14 @@ January, 1st — January, 14th
 | Fix docker image | [#432](https://github.com/stegos/stegos/issues/432) | EC |
 | Publish static binaries (Linux and macOS) || EC |
 
-**Testnet-1 To Be Released**:
-
-**Milestone Features**
-
-- ✅ Blockchain Persistence
-- ✅ Staking/Unstaking
-- ✅ Node Join/Bootstrap
-- ✅ QA && Stabilization
-
 ----------
 
 ## <a name="testnet11"></a> TestNet Sprint 11
+
+- 🔴 Safe storage and retrieval of keys => Testnet-2
+- 🔴 Slashing => Testnet-2
+- 🔴 Jackpot Lottery => Testnet-2
+- 🔴 Untraceable transactions via transaction pooling
 
 🗓️ February, 25th — March, 05th
 
@@ -131,12 +147,5 @@ January, 1st — January, 14th
 | Research how wallet can identify successful transaction | [#304](https://github.com/stegos/stegos/issues/304) 
 | Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
 | Integration testing via HTTP API + Metrics || ??? |
-
-TODO:
-
-- 🔴 Safe storage and retrieval of keys => Testnet-2
-- 🔴 Slashing => Testnet-2
-- 🔴 Jackpot Lottery => Testnet-2
-- 🔴 Untraceable transactions via transaction pooling
 
 ----------
