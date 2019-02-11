@@ -100,15 +100,13 @@ January, 1st — January, 14th
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| TX Pool Formation Functional Tests | | VM |
 | Consensus unit tests | | ?? |
+| Persist wallet state | | ?? |
 | Skeleton for Functional Tests | [Link](https://github.com/stegos/stegos/labels/functional%20testing) | ?? |
 | TX processing Functional Tests | [#394](https://github.com/stegos/stegos/issues/394) | RT |
 | Block processing Functional Tests  | [#391](https://github.com/stegos/stegos/issues/391) | RT |
 | Group Formation Functional Tests | ?? | VM |
-| Slashing (implementation) | [#51](https://github.com/stegos/stegos/issues/51) | ??? |
-| Tracking Peer State | [#382](https://github.com/stegos/stegos/issues/382) | EC |
-| Research how wallet can identify successful transaction | [#304](https://github.com/stegos/stegos/issues/304) | ??? |
+| ??? |
 | Limit the maximum size of block | [#45](https://github.com/stegos/stegos/issues/45) | RT |
 | Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | ??? |
 | Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
@@ -123,9 +121,13 @@ January, 1st — January, 14th
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| TX Pool Formation Functional Tests | | VM |
+| Slashing (implementation) | [#51](https://github.com/stegos/stegos/issues/51) | ??? |
 |  DDoS protection | | ??? |
 |  Stress Testing | | ??? |
 |  Deploy on Amazon | | ??? |
+| Tracking Peer State | [#382](https://github.com/stegos/stegos/issues/382) | EC |
+| Research how wallet can identify successful transaction | [#304](https://github.com/stegos/stegos/issues/304) 
 
 ----------
 
