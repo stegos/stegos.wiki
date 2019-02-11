@@ -100,13 +100,10 @@ January, 1st — January, 14th
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Consensus unit tests | | ?? |
-| Persist wallet state | | ?? |
-| Skeleton for Functional Tests | [Link](https://github.com/stegos/stegos/labels/functional%20testing) | ?? |
-| TX processing Functional Tests | [#394](https://github.com/stegos/stegos/issues/394) | RT |
-| Block processing Functional Tests  | [#391](https://github.com/stegos/stegos/issues/391) | RT |
-| Group Formation Functional Tests | ?? | VM |
-| ??? |
+| Tests && Bugfixes for TX processing | [#394](https://github.com/stegos/stegos/issues/394) | RT |
+| Tests && Bugfixes for Block processing | [#391](https://github.com/stegos/stegos/issues/391) | RT |
+| Tests && Bugfixes for Consensus  | | ?? |
+| Tests && Bugfixes for Group Formation | ?? | VM |
 | Limit the maximum size of block | [#45](https://github.com/stegos/stegos/issues/45) | RT |
 | Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | ??? |
 | REPL and Wallet Enhancements | [Link](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) | ??? |
