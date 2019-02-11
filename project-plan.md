@@ -108,21 +108,24 @@ January, 1st — January, 14th
 | Export applications metrics | [#16](https://github.com/stegos/stegos/issues/16) | ??? |
 | Tests && Bugfixes for TX processing | [#394](https://github.com/stegos/stegos/issues/394) | RT |
 | Tests && Bugfixes for Block processing | [#391](https://github.com/stegos/stegos/issues/391) | RT |
-| Tests && Bugfixes for Consensus  | | ?? |
+| Tests && Bugfixes for Consensus  | | VM |
 | Tests && Bugfixes for VRF | ?? | VM |
 | Tests && Bugfixes for Bootstrap | ?? | VM |
 | Tests && Bugfixes for Persistency | ?? | VM |
-| Run Clippy && Cargo Audit | | ??? |
+| Run Clippy && Cargo Audit | | VM |
 | REPL and Wallet Enhancements | [Link](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) | RT |
 | Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | RT |
 | Limit the maximum size of block | [#45](https://github.com/stegos/stegos/issues/45) | RT |
 | Metrics collection and processing (Logstash, Prometheus, Grafana) || EC |
 | Logs collection and processing (ElasticSearch, Filebeat, Kibana, etc.) || EC |
 | Deploy TestNet on Amazon || EC |
-| Hardcode bootstrap nodes in the binary || ??? |
-| Update README.md || ??? |
+| Hardcode bootstrap nodes in the binary || RT/EC |
+| Update README.md || RT/EC |
 | Fix docker image | [#432](https://github.com/stegos/stegos/issues/432) | EC |
 | Publish static binaries (Linux and macOS) || EC |
+|----------|--------|--------|
+| ValueShuffle - PoC || DM |
+
 
 ----------
 
