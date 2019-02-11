@@ -101,6 +101,8 @@ January, 1st — January, 14th
 
 🗓️ February, 11th — February, 22th
 
+🔗 [Issues](https://github.com/stegos/stegos/milestone/11)
+
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
 | Finalize bootstrap implementation | ?? | VM |
@@ -134,6 +136,8 @@ January, 1st — January, 14th
 - 🔴 Untraceable transactions via transaction pooling
 
 🗓️ February, 25th — March, 05th
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/12)
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
