@@ -70,9 +70,9 @@ January, 1st — January, 14th
 
 ## <a name="testnet9"></a> TestNet Sprint 9
 
-🔗 [Issues](https://github.com/stegos/stegos/milestone/10)
+🗓️ January, 29th — February, 8th
 
-🗓️ February, 10th — February, 25th
+🔗 [Issues](https://github.com/stegos/stegos/milestone/10)
 
 | **TASK** | **ISSUES** | **RESP** |
 | --- | --- | --- |
@@ -96,7 +96,7 @@ January, 1st — January, 14th
 
 ## <a name="testnet10"></a> TestNet Sprint 10
 
-🗓️ February, 25th — March, 11th
+🗓️ February, 11th — February, 22th
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
@@ -119,7 +119,7 @@ January, 1st — January, 14th
 
 ## <a name="testnet11"></a> TestNet Sprint 11
 
-🗓️ March, 11th - March, 25th
+🗓️ February, 25th — March, 05th
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
