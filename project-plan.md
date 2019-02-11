@@ -112,7 +112,7 @@ January, 1st — January, 14th
 | Logs collection and processing (ElasticSearch, Filebeat, Kibana, etc.) || EC |
 | Deploy TestNet on Amazon || EC |
 | Hardcore bootstrap nodes in the binary || ??? |
-| Publish docker image || ??? |
+| Fix docker image || ??? |
 | Publish static binaries (Linux and macOS) || ??? |
 
 ----------
