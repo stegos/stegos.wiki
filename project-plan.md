@@ -37,7 +37,7 @@ January, 1st — January, 14th
 | ✅ Screencast Demo for Marketing                                    |                                                     | Video that can be posted to Stegos Discord                            | RT       |
 | 🔴 Actualize Yellow Paper - fees, staking/unstaking, uncloaked UTXO |                                                     |                                                                       | *DM/VL*  |
 
-# <a name="testnet1"></a> TestNet-1
+# ⏳ <a name="testnet1"></a> TestNet-1
 
 **Milestone Features:**
 
