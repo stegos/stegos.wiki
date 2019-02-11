@@ -107,11 +107,9 @@ January, 1st — January, 14th
 | Finalize unicast implementation | [#427](https://github.com/stegos/stegos/issues/427) | EC |
 | Tests && Bugfixes for TX processing | [#394](https://github.com/stegos/stegos/issues/394) | RT |
 | Tests && Bugfixes for Block processing | [#391](https://github.com/stegos/stegos/issues/391) | RT |
-| Tests && Bugfixes for Consensus  | | VM |
-| Tests && Bugfixes for VRF | ?? | VM |
-| Tests && Bugfixes for Bootstrap | ?? | VM |
-| Tests && Bugfixes for Persistency | ?? | VM |
-| Run Clippy && Cargo Audit | | VM |
+| Tests && Bugfixes for Consensus && VRF  | [#444](https://github.com/stegos/stegos/issues/444) | VM |
+| Tests && Bugfixes for Bootstrap && Persistency | [#447](https://github.com/stegos/stegos/issues/447) | VM |
+| Run Clippy && Cargo Audit | [#227](https://github.com/stegos/stegos/issues/227) [#355](https://github.com/stegos/stegos/issues/335)  | VM |
 | REPL and Wallet Enhancements | [Link](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) | RT |
 | Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | RT |
 | Limit the maximum size of block | [#45](https://github.com/stegos/stegos/issues/45) | RT |
@@ -119,12 +117,12 @@ January, 1st — January, 14th
 | Metrics collection and processing (Logstash, Prometheus, Grafana) || EC |
 | Logs collection and processing (ElasticSearch, Filebeat, Kibana, etc.) || EC |
 | Deploy TestNet on Amazon || EC |
-| Hardcode bootstrap nodes in the binary || RT/EC |
-| Update README.md || RT/EC |
+| Hardcode bootstrap nodes in the binary | [#449](https://github.com/stegos/stegos/issues/449) | RT/EC |
+| Update README.md | [#338](https://github.com/stegos/stegos/issues/448) | RT/EC |
 | Fix docker image | [#432](https://github.com/stegos/stegos/issues/432) | EC |
 | Publish static binaries (Linux and macOS) || EC |
 |----------|--------|--------|
-| ValueShuffle - PoC || DM |
+| ValueShuffle - PoC | [#205](https://github.com/stegos/stegos/issues/205) | DM |
 
 
 ----------
