@@ -76,21 +76,21 @@ January, 1st — January, 14th
 
 | **TASK** | **ISSUES** | **RESP** |
 | --- | --- | --- |
-| Fork resolution (research) | | VL |
+| ✅ Fork resolution (research) | | VL |
 | Slashing (research) | | VL |
-| ValueShuffle: DiceMix | [#66](https://github.com/stegos/stegos/issues/66) | DM |
-| ValueShuffle: Super-trasaction formation and broadcast | [#328](https://github.com/stegos/stegos/issues/328) | DM |
-| Remove Data UTXO | [#392](https://github.com/stegos/stegos/issues/392) | RT |
-| Skeleton for Functional Tests | [Link](https://github.com/stegos/stegos/labels/functional%20testing) | ?? |
-| TX processing Functional Tests | [#394](https://github.com/stegos/stegos/issues/394) | RT |
-| Block processing Functional Tests  | [#391](https://github.com/stegos/stegos/issues/391) | RT |
-| Group Formation Functional Tests | ?? | VM |
-| Minimal Working Persistency | [#8](https://github.com/stegos/stegos/issues/8) | VM |
-| Bootstrap | [#61](https://github.com/stegos/stegos/issues/61) | RT |
-| Peer Store | [#380](https://github.com/stegos/stegos/issues/380) | EC |
-| Node Discovery | [#381](https://github.com/stegos/stegos/issues/381) | EC |
-| Real Unicast Messaging | [#161](https://github.com/stegos/stegos/issues/161) | EC |
-| Tracking Peer State | [#382](https://github.com/stegos/stegos/issues/382) | EC |
+| ✅ ValueShuffle: DiceMix | [#66](https://github.com/stegos/stegos/issues/66) | DM |
+| ✅ ValueShuffle: Super-trasaction formation and broadcast | [#328](https://github.com/stegos/stegos/issues/328) | DM |
+| ✅ Remove Data UTXO | [#392](https://github.com/stegos/stegos/issues/392) | RT |
+| 🔴 Skeleton for Functional Tests | [Link](https://github.com/stegos/stegos/labels/functional%20testing) | ?? |
+| 🔴 TX processing Functional Tests | [#394](https://github.com/stegos/stegos/issues/394) | RT |
+| 🔴 Block processing Functional Tests  | [#391](https://github.com/stegos/stegos/issues/391) | RT |
+| 🔴 Group Formation Functional Tests | ?? | VM |
+| ✅ Minimal Working Persistency | [#8](https://github.com/stegos/stegos/issues/8) | VM |
+| ✅ Bootstrap | [#61](https://github.com/stegos/stegos/issues/61) | RT |
+| ✅ Peer Store | [#380](https://github.com/stegos/stegos/issues/380) | EC |
+| ✅ Node Discovery | [#381](https://github.com/stegos/stegos/issues/381) | EC |
+| ✅ Real Unicast Messaging | [#161](https://github.com/stegos/stegos/issues/161) | EC |
+| 🔴 Tracking Peer State | [#382](https://github.com/stegos/stegos/issues/382) | EC |
 
 ----------
 
@@ -102,10 +102,13 @@ January, 1st — January, 14th
 | ---------------------------------------------- | ---------- | -------- |
 | TX Pool Formation Functional Tests | | VM |
 | Consensus unit tests | | ?? |
-| Fork resolution (implementation) | [#314](https://github.com/stegos/stegos/issues/314) | VM |
+| Skeleton for Functional Tests | [Link](https://github.com/stegos/stegos/labels/functional%20testing) | ?? |
+| TX processing Functional Tests | [#394](https://github.com/stegos/stegos/issues/394) | RT |
+| Block processing Functional Tests  | [#391](https://github.com/stegos/stegos/issues/391) | RT |
+| Group Formation Functional Tests | ?? | VM |
 | Slashing (implementation) | [#51](https://github.com/stegos/stegos/issues/51) | ??? |
+| Tracking Peer State | [#382](https://github.com/stegos/stegos/issues/382) | EC |
 | Research how wallet can identify successful transaction | [#304](https://github.com/stegos/stegos/issues/304) | ??? |
-| Data UTXO expiration  | | ??? |
 | Limit the maximum size of block | [#45](https://github.com/stegos/stegos/issues/45) | RT |
 | Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | ??? |
 | Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
