@@ -105,7 +105,6 @@ January, 1st — January, 14th
 | ---------------------------------------------- | ---------- | -------- |
 | Finalize bootstrap implementation | ?? | VM |
 | Finalize unicast implementation | [#427](https://github.com/stegos/stegos/issues/427) | EC |
-| Export applications metrics | [#16](https://github.com/stegos/stegos/issues/16) | ??? |
 | Tests && Bugfixes for TX processing | [#394](https://github.com/stegos/stegos/issues/394) | RT |
 | Tests && Bugfixes for Block processing | [#391](https://github.com/stegos/stegos/issues/391) | RT |
 | Tests && Bugfixes for Consensus  | | VM |
@@ -116,6 +115,7 @@ January, 1st — January, 14th
 | REPL and Wallet Enhancements | [Link](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) | RT |
 | Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | RT |
 | Limit the maximum size of block | [#45](https://github.com/stegos/stegos/issues/45) | RT |
+| Export applications metrics | [#16](https://github.com/stegos/stegos/issues/16) | ??? |
 | Metrics collection and processing (Logstash, Prometheus, Grafana) || EC |
 | Logs collection and processing (ElasticSearch, Filebeat, Kibana, etc.) || EC |
 | Deploy TestNet on Amazon || EC |
