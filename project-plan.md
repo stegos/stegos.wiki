@@ -118,7 +118,7 @@ January, 1st — January, 14th
 | Deploy TestNet on Amazon || EC |
 | Hardcode bootstrap nodes in the binary || ??? |
 | Update README.md || ??? |
-| Fix docker image || EC |
+| Fix docker image | [#427](https://github.com/stegos/stegos/issues/427) | EC |
 | Publish static binaries (Linux and macOS) || EC |
 
 ----------
