@@ -82,7 +82,7 @@ January, 1st — January, 14th
 | ✅ Fork resolution (research) | | VL |
 | Slashing (research) | | VL |
 | ✅ ValueShuffle: DiceMix | [#66](https://github.com/stegos/stegos/issues/66) | DM |
-| ✅ ValueShuffle: Super-trasaction formation and broadcast | [#328](https://github.com/stegos/stegos/issues/328) | DM |
+| 🔴 ValueShuffle: Super-trasaction formation and broadcast | [#328](https://github.com/stegos/stegos/issues/328) | DM |
 | ✅ Remove Data UTXO | [#392](https://github.com/stegos/stegos/issues/392) | RT |
 | 🔴 Skeleton for Functional Tests | [Link](https://github.com/stegos/stegos/labels/functional%20testing) | ?? |
 | 🔴 TX processing Functional Tests | [#394](https://github.com/stegos/stegos/issues/394) | RT |
@@ -123,7 +123,6 @@ January, 1st — January, 14th
 | Publish static binaries (Linux and macOS) || EC |
 |----------|--------|--------|
 | ValueShuffle - PoC | [#205](https://github.com/stegos/stegos/issues/205) | DM |
-
 
 ----------
 
