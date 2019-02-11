@@ -107,9 +107,13 @@ January, 1st — January, 14th
 | Limit the maximum size of block | [#45](https://github.com/stegos/stegos/issues/45) | RT |
 | Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | ??? |
 | REPL and Wallet Enhancements | [Link](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) | ??? |
-| Add basic metrics | [#16](https://github.com/stegos/stegos/issues/16) | ??? |
-| Publish static binaries for Linux and macOS || ??? |
-| Deploy TestNet to Amazon || EC |
+| Export applications metrics | [#16](https://github.com/stegos/stegos/issues/16) | ??? |
+| Metrics collection and processing (Logstash, Prometheus, Grafana) || EC |
+| Logs collection and processing (ElasticSearch, Filebeat, Kibana, etc.) || EC |
+| Deploy TestNet on Amazon || EC |
+| Hardcore bootstrap nodes in the binary || ??? |
+| Publish docker image || ??? |
+| Publish static binaries (Linux and macOS) || ??? |
 
 ----------
 
