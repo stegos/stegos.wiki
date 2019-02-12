@@ -1,6 +1,6 @@
 # Tech report, 2019-01-19
 
-During **the Sprint 8** (Dec,31st - Jan,13th), the Stegos development team has released the blockchain prototype (MVP). The MVP release containts the following base features:
+During **the Sprint 7** (Dec,31st - Jan,13th), the Stegos development team has released the blockchain prototype (MVP). The MVP release containts the following base features:
 
 - Nodes can select a group of validators among them
 - Nodes can elect a leader of the consensus
@@ -12,7 +12,7 @@ During **the Sprint 8** (Dec,31st - Jan,13th), the Stegos development team has r
 
 There is no disk persistance in the MVP release, as well as new nodes cannot connect and bootstrap from the living nodes. The screencast of MVP in action can be seen [here]( https://www.youtube.com/channel/UC0eunQJw-SMxqVYgkDMTCIA).
 
-During **the last sprint** (Sprint 9, Jan, 14th - Jan, 27th) our developer started working on delivering the testnet-1 release. As a result of that sprint the following features have been added to the Stegos node:
+During **the last sprint** (Sprint 8, Jan, 14th - Jan, 27th) our developer started working on delivering the testnet-1 release. As a result of that sprint the following features have been added to the Stegos node:
 
  - Diffie-Hellman key exchange for ValueShuffle
  - DiceMix protocol for ValueShuffle (needs more thorough test coverage)
@@ -25,7 +25,7 @@ During **the last sprint** (Sprint 9, Jan, 14th - Jan, 27th) our developer start
  - Unicast Messaging (simulated) has been re-introduced on top of new floodsub version
  - Gloab blockchain monetary balance validation
 
-Plans for **the current sprint** (Sprint 10, Jan, 28th - Feb, 10th) are the following:
+Plans for **the current sprint** (Sprint 9, Jan, 28th - Feb, 10th) are the following:
 
  - Research more deeply topics of fork resolution and slashing
  - Finalize DiceMix
