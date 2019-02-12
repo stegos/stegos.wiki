@@ -9,20 +9,20 @@ The following tasks were completed in **Sprint 9** (January, 29th — February, 
  - Core: The special Data UTXO type has been removed and data functionality has been rolled into the payment UTXO.
  - ValueShuffle: **DiceMix**
  - ValueShuffle: **Composing the super-transaction**. More unit tests are needed. 
- - Networking: **Peer Store**. Based on Kademlia DHT.
- - Networking: **Node Discovery**, including node authentication
- - Networking: Unicast Messaging (*non-simulated*)
+ - Networking: **Global Network Peer Store**. Based on Kademlia DHT.
+ - Networking: **Node Discovery**. Including node authentication.
+ - Networking: Unicast Messaging.
 
-The next sprint will be dedicated to thorough testing and bug fixing and will result the launch of the very first Stegos **testnet**!
+Our next sprint will be dedicated to thorough testing, bug fixing and launching the very first Stegos **testnet**!
 
-Tasks for the **Sprint 10** (February, 11th — February, 22th) are:
+Tasks for **Sprint 10** (February, 11th — February, 22th):
 
- - Testing: meticulous testing and bug fixing for transaction processing, block processing, initial randomness (VRFs), consensus, persistence and bootstrap
- - Core: Node CLI enhancements
- - Core: Orphan transactions processing
- - Core: Limiting the maximum size of a block
- - ValueShuffle: **first working implementation**
- - DevOps: Metrics and logs collection and processing (Logstash, Prometheus, Grafana, ElasticSearch, Filebeat, Kibana, etc.)
- - DevOps: **TestNet deployment on AWS**
+ - Testing: Meticulous testing and bug fixing applied to transaction processing, block processing, initial randomness (VRFs), consensus, persistence and bootstrapping.
+ - Core: Node CLI enhancements.
+ - Core: Orphan transactions processing.
+ - Core: Limiting the maximum size of a block.
+ - ValueShuffle: **First working implementation**
+ - DevOps: Collecting and processing metrics and logs (Logstash, Prometheus, Grafana, ElasticSearch, Filebeat, Kibana, etc).
+ - DevOps: **TestNet deployment on AWS**.
  
- We are going to freeze merging new features early on in the second week of the Sprint 10, in order to release the testnet binary and launch tesnet nodes on AWS by Thursday, February 21st. So it may happens that ValueShuffle transaction mixer will not be ready by that time and we will release it two weeks later, mid-March.
+We are planning to freeze new features early in the second week of the Sprint 10 to release the testnet binaries and launch the tesnet by Thursday, February 21st. 
