@@ -1,2 +1,2 @@
-- [Networking](Networking)
+- [Networking](Stegos-network-layer)
 - ...

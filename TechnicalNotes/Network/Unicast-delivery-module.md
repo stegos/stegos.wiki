@@ -1,5 +1,3 @@
-# Unicast delivery protocol.
-
 Delivery module implements `NetworkBehaviour` libp2p trait.
 It consisis of 3 layers:
 
