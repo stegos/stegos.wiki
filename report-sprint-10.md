@@ -1,15 +1,15 @@
 # Tech report, 2019-02-11
 
-During past two weeks our development team has been working hard in order to finalize all major features of upcoming testnet release.
+During the last two weeks our development team has been working hard to finalize major features of the upcoming testnet release.
 
-The following tasks were done in **Sprint 9** (January, 29th — February, 8th):
+The following tasks were completed in **Sprint 9** (January, 29th — February, 8th):
 
- - Core: **Blockchain persistency**, now blocks are stored on disk, currenty without pruning
- - Core: **Node bootstrap**, a new node can connect to arbitrary Stegos nodes and download all neccessary blocks
- - Core: A dedicated Data UTXO type has been removed and data-bearing UTXOs made unintelligible from payment UTXOs
+ - Core: **Blockchain persistency**. Blocks are stored on disk now but no transaction pruning is applied.
+ - Core: **Node bootstrap**. A new node can connect to any Stegos nodes to download the blockchain.
+ - Core: The special Data UTXO type has been removed and data functionality has been rolled into the payment UTXO.
  - ValueShuffle: **DiceMix**
- - ValueShuffle: **Super-transaction formation** (though needs some more unit tests) 
- - Networking: **Peer Store**, based on Kademlia DHT
+ - ValueShuffle: **Composing the super-transaction**. More unit tests are needed. 
+ - Networking: **Peer Store**. Based on Kademlia DHT.
  - Networking: **Node Discovery**, including node authentication
  - Networking: Unicast Messaging (*non-simulated*)
 
