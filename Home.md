@@ -8,6 +8,6 @@
 * [Technology Demo](https://youtu.be/wb4Q6wyezWM)
 * [Stegos Testnet Project Plan](project-plan)
 * Tech reports
-  * [Sprint 10](report-sprint-10)
-  * [Sprint 8 and 9](report-sprint-8-9)
+  * [Sprint 9](report-sprint-10)
+  * [Sprint 7 and 8](report-sprint-8-9)
 * Blog post drafts
