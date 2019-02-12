@@ -1,4 +1,4 @@
 # Stegos technical notes
 
-- [Networking](Networking.md)
+- [Networking](Networking)
 - ...
