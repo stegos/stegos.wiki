@@ -35,4 +35,4 @@ chmod a+x stegos
 ./stegos
 ```
 
-Right after the start the node will print a lot of `INFO` messages with debugging information regarding bootstrapping your node. Press `Enter` to get `stegos>` prompt. To get help enter `help` command at the prompt. To get support or collect testnet tokens, feel free to join our group on Telegram: https://t.me/stegos4privacy. 
+Right after the start the node will print a lot of `INFO` messages with debugging information regarding bootstrapping your node. Press `Enter` to get `stegos>` prompt. To get help enter `help` command at the prompt. 
