@@ -105,26 +105,28 @@ January, 1st — January, 14th
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Finalize bootstrap implementation | ?? | VM |
-| Finalize unicast implementation | [#427](https://github.com/stegos/stegos/issues/427) | EC |
-| Tests && Bugfixes for TX processing | [#394](https://github.com/stegos/stegos/issues/394) | RT |
-| Tests && Bugfixes for Block processing | [#391](https://github.com/stegos/stegos/issues/391) | RT |
-| Tests && Bugfixes for Consensus && VRF  | [#444](https://github.com/stegos/stegos/issues/444) | VM |
+| ✅ Finalize bootstrap implementation | ?? | VM |
+| 🔴 Finalize unicast implementation | [#427](https://github.com/stegos/stegos/issues/427) | EC |
+| ✅ Tests && Bugfixes for TX processing | [#394](https://github.com/stegos/stegos/issues/394) | RT |
+| 🔴 Tests && Bugfixes for Block processing | [#391](https://github.com/stegos/stegos/issues/391) | RT |
+| ✅ Tests && Bugfixes for VRF | [#444](https://github.com/stegos/stegos/issues/444) | VM |
+| 🔴 Tests && Bugfixes for Consensus | [#273](https://github.com/stegos/stegos/issues/273) | VM |
 | Tests && Bugfixes for Bootstrap && Persistency | [#447](https://github.com/stegos/stegos/issues/447) | VM |
-| Run Clippy && Cargo Audit | [#227](https://github.com/stegos/stegos/issues/227) [#355](https://github.com/stegos/stegos/issues/335)  | VM |
-| REPL and Wallet Enhancements | [Link](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) | RT |
-| Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | RT |
-| Limit the maximum size of block | [#45](https://github.com/stegos/stegos/issues/45) | RT |
-| Export applications metrics | [#16](https://github.com/stegos/stegos/issues/16) | ??? |
-| Metrics collection and processing (Logstash, Prometheus, Grafana) || EC |
-| Logs collection and processing (ElasticSearch, Filebeat, Kibana, etc.) || EC |
-| Deploy TestNet on Amazon || EC |
-| Hardcode bootstrap nodes in the binary | [#449](https://github.com/stegos/stegos/issues/449) | RT/EC |
-| Update README.md | [#338](https://github.com/stegos/stegos/issues/448) | RT/EC |
-| Fix docker image | [#432](https://github.com/stegos/stegos/issues/432) | EC |
-| Publish static binaries (Linux and macOS) || EC |
+| ✅ Add Cargo Audit | [#227](https://github.com/stegos/stegos/issues/227)  | VM |
+| 🔴 Add Clippy | [#355](https://github.com/stegos/stegos/issues/355)  | VM |
+| ✅ REPL and Wallet Enhancements | [Link](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) | RT |
+| 🔴 Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | RT |
+| 🔴 Limit the maximum size of block | [#45](https://github.com/stegos/stegos/issues/45) | RT |
+| 🔴 Export applications metrics | [#16](https://github.com/stegos/stegos/issues/16) | ??? |
+| ✅ Metrics collection and processing (Logstash, Prometheus, Grafana) || EC |
+| ✅ Logs collection and processing (ElasticSearch, Filebeat, Kibana, etc.) || EC |
+| ✅ Deploy TestNet on Amazon || EC |
+| ✅ Hardcode bootstrap nodes in the binary | [#449](https://github.com/stegos/stegos/issues/449) | RT/EC |
+| ✅ Update README.md | [#338](https://github.com/stegos/stegos/issues/448) | RT/EC |
+| ✅ Fix docker image | [#432](https://github.com/stegos/stegos/issues/432) | EC |
+| ✅ Publish static binaries (Linux and macOS) || EC |
 |----------|--------|--------|
-| ValueShuffle - PoC | [#205](https://github.com/stegos/stegos/issues/205) | DM |
+| 🔴 ValueShuffle - PoC | [#205](https://github.com/stegos/stegos/issues/205) | DM |
 
 ----------
 
