@@ -5,6 +5,8 @@
 * [Official blog](https://stegos.com/blog/)
 * Whitepaper ([EN](Whitepaper-EN), [CN](Whitepaper-CN))
 * [Technical paper](https://stegos.com/docs/yellowpaper.pdf)
+* Release Notes
+  * [Testnet 1](testnet-1-release-notes)
 * [Technology Demo](https://youtu.be/wb4Q6wyezWM)
 * [Stegos Testnet Project Plan](project-plan)
 * Tech reports
