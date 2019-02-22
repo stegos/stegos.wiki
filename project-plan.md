@@ -8,8 +8,9 @@
 
 * <a href="#sprint8">Sprint 8</a>
 * <a href="#sprint9">Sprint 9</a>
-* <a href="#sprint10">Sprint 10</a> (current)
-* <a href="#sprint11">Sprint 11</a> (upcoming)
+* <a href="#sprint10">Sprint 10</a> 
+* <a href="#sprint11">Sprint 11</a> (current)
+* <a href="#sprint12">Sprint 12</a> (upcomin)
 
 # ✅ <a name="mvp"></a>MVP
 
@@ -111,7 +112,7 @@ January, 1st — January, 14th
 | 🔴 Tests && Bugfixes for Block processing | [#391](https://github.com/stegos/stegos/issues/391) | RT |
 | ✅ Tests && Bugfixes for VRF | [#444](https://github.com/stegos/stegos/issues/444) | VM |
 | 🔴 Tests && Bugfixes for Consensus | [#273](https://github.com/stegos/stegos/issues/273) | VM |
-| Tests && Bugfixes for Bootstrap && Persistency | [#447](https://github.com/stegos/stegos/issues/447) | VM |
+| 🔴 Tests && Bugfixes for Bootstrap && Persistency | [#447](https://github.com/stegos/stegos/issues/447) | VM |
 | ✅ Add Cargo Audit | [#227](https://github.com/stegos/stegos/issues/227)  | VM |
 | 🔴 Add Clippy | [#355](https://github.com/stegos/stegos/issues/355)  | VM |
 | ✅ REPL and Wallet Enhancements | [Link](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Awallet) | RT |
@@ -137,21 +138,37 @@ January, 1st — January, 14th
 - 🔴 Jackpot Lottery => Testnet-2
 - 🔴 Untraceable transactions via transaction pooling
 
-🗓️ February, 25th — March, 05th
+🗓️ February, 25th — March, 07th
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/12)
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Fast startup from the disk | | VM |
-| TX Pool Formation Functional Tests | | VM |
+| Real unicast | [#427](https://github.com/stegos/stegos/issues/427) | EC |
+| ValueShuffle PoC | [#205](https://github.com/stegos/stegos/issues/205) | DM/RT |
+| Real persistency | [#427](https://github.com/stegos/stegos/issues/427) | VM |
+|----------|--------|--------|
+| Export applications metrics | [#16](https://github.com/stegos/stegos/issues/16) | ??? |
+| Limit the maximum size of block | [#45](https://github.com/stegos/stegos/issues/45) | RT |
+| Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | RT |
+| Tests && Bugfixes for Block processing | [#391](https://github.com/stegos/stegos/issues/391) | RT |
+| Add Clippy | [#355](https://github.com/stegos/stegos/issues/355)  | VM |
+----------
+
+## <a name="testnet11"></a> TestNet Sprint 13
+
+🗓️ March, 11th - March, 22th
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/13)
+
+| **TASK**                                       | **ISSUES** | **RESP** |
+| ---------------------------------------------- | ---------- | -------- |
 | Slashing (implementation) | [#51](https://github.com/stegos/stegos/issues/51) | ??? |
 |  DDoS protection | | ??? |
 |  Stress Testing | | ??? |
-|  Deploy on Amazon | | ??? |
-| Tracking Peer State | [#382](https://github.com/stegos/stegos/issues/382) | EC |
 | Research how wallet can identify successful transaction | [#304](https://github.com/stegos/stegos/issues/304) 
 | Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
 | Integration testing via HTTP API + Metrics || ??? |
+| ---------------------------------------------- | ---------- | -------- |
 
 ----------
