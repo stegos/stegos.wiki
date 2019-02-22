@@ -10,7 +10,7 @@
 * <a href="#sprint9">Sprint 9</a>
 * <a href="#sprint10">Sprint 10</a> 
 * <a href="#sprint11">Sprint 11</a> (current)
-* <a href="#sprint12">Sprint 12</a> (upcomin)
+* <a href="#sprint12">Sprint 12</a> (upcoming)
 
 # ✅ <a name="mvp"></a>MVP
 
@@ -131,12 +131,7 @@ January, 1st — January, 14th
 
 ----------
 
-## <a name="testnet11"></a> TestNet Sprint 11
-
-- 🔴 Safe storage and retrieval of keys => Testnet-2
-- 🔴 Slashing => Testnet-2
-- 🔴 Jackpot Lottery => Testnet-2
-- 🔴 Untraceable transactions via transaction pooling
+## <a name="testnet12"></a> TestNet Sprint 11
 
 🗓️ February, 25th — March, 07th
 
@@ -153,9 +148,12 @@ January, 1st — January, 14th
 | Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | RT |
 | Tests && Bugfixes for Block processing | [#391](https://github.com/stegos/stegos/issues/391) | RT |
 | Add Clippy | [#355](https://github.com/stegos/stegos/issues/355)  | VM |
+|----------|--------|--------|
+| Research Slashing | ??? | ??? |
+| Research Jackpot | ??? | ??? |
 ----------
 
-## <a name="testnet11"></a> TestNet Sprint 13
+## <a name="testnet13"></a> TestNet Sprint 13
 
 🗓️ March, 11th - March, 22th
 
@@ -163,9 +161,11 @@ January, 1st — January, 14th
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| ValueShuffle Tests && BugFixes | TBD | DM |
 | Slashing (implementation) | [#51](https://github.com/stegos/stegos/issues/51) | ??? |
-|  DDoS protection | | ??? |
-|  Stress Testing | | ??? |
+| Safe storage and retrieval of keys | [#384](https://github.com/stegos/stegos/issues/384) | RT |
+| DDoS protection | | ??? |
+| Stress Testing | | ??? |
 | Research how wallet can identify successful transaction | [#304](https://github.com/stegos/stegos/issues/304) 
 | Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
 | Integration testing via HTTP API + Metrics || ??? |
