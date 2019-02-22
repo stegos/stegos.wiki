@@ -131,7 +131,7 @@ January, 1st — January, 14th
 
 ----------
 
-## <a name="testnet12"></a> TestNet Sprint 11
+## <a name="sprint11"></a> TestNet Sprint 11
 
 🗓️ February, 25th — March, 07th
 
@@ -153,7 +153,7 @@ January, 1st — January, 14th
 | Research Jackpot | ??? | ??? |
 ----------
 
-## <a name="testnet13"></a> TestNet Sprint 13
+## <a name="sprint12"></a> TestNet Sprint 12
 
 🗓️ March, 11th - March, 22th
 
