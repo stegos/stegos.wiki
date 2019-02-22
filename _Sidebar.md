@@ -1,6 +1,9 @@
 [Home](Home)
 ---
 
+* Release Notes
+  * [Testnet 1](testnet-1-release-notes)
+
 * [Stegos TestNet Project Plan](project-plan)
 
 * Tech Reports
