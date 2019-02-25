@@ -139,15 +139,14 @@ January, 1st — January, 14th
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Real unicast | [#427](https://github.com/stegos/stegos/issues/427) | EC |
+| Fix loader | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+label%3Abootstrap+milestone%3A%22TestNet+Sprint-11%22) | VM, RT |
+| Fix VRF | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+label%3Avrf+milestone%3A%22TestNet+Sprint-11%22) | VM |
+| Monitoring Metrics | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=label%3Amonitoring+milestone%3A%22TestNet+Sprint-11%22) | EC, RT |
+| Improve Logging | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=label%3Alogging+milestone%3A%22TestNet+Sprint-11%22) | RT |
+| Improve REPL | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+label%3Aconsole+milestone%3A%22TestNet+Sprint-11%22) | RT |
+| Static Binaries | [#508](https://github.com/stegos/stegos/issues/508) | RT |
 | ValueShuffle PoC | [#205](https://github.com/stegos/stegos/issues/205) | DM/RT |
-| Real persistency | [#427](https://github.com/stegos/stegos/issues/427) | VM |
-|----------|--------|--------|
-| Export applications metrics | [#16](https://github.com/stegos/stegos/issues/16) | ??? |
-| Limit the maximum size of block | [#45](https://github.com/stegos/stegos/issues/45) | RT |
-| Multiple transactions in a row | [#304](https://github.com/stegos/stegos/issues/304) | RT |
-| Tests && Bugfixes for Block processing | [#391](https://github.com/stegos/stegos/issues/391) | RT |
-| Add Clippy | [#355](https://github.com/stegos/stegos/issues/355)  | VM |
+| Remove blocks from memory | [#545](https://github.com/stegos/stegos/issues/545) | VM |
 |----------|--------|--------|
 | Research Slashing | ??? | ??? |
 | Research Jackpot | ??? | ??? |
