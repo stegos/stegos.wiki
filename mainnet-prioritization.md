@@ -1,6 +1,11 @@
-Prioritization of Mainnet features.
+Prioritization of Mainnet features for the initial release.
 
-## Must Have
+- <a href="#must">Must Have</a>
+- <a href="#should">Should Have</a>
+- <a href="#could">Could Have</a>
+- <a href="#wont">Won't Have</a>
+
+## <a name="must"></a>Must Have
 
 Features which are critical for the release. Blocks the release.
 
@@ -14,7 +19,9 @@ Features which are critical for the release. Blocks the release.
 | Genesis Generator from CSV | Needed for initial distribution for stakes | ??? |
 | Hard-forking mechanism | We need a way to upgrade the network. | ??? |
 
-## Should Have
+Total: xxx man/weeks.
+
+## <a name="should"></a>Should Have
 
 Features which are important for the release but not necessary and don't block the release
 
@@ -23,10 +30,16 @@ Features which are important for the release but not necessary and don't block t
 | Passphrase for secret keys | Needed for security. | ??? |
 | Stress Testing | ??? | ??? |
 
-## Could Have
+Total: xxx man/weeks.
+
+## <a name="could"></a>Could Have
 
 Feature which are desirable but not necessary and don't block the release. Usually things which can improve user experience or customer satisfaction for little development cost.
 
-## Won't have
+Total: 0 man/weeks.
+
+## <a name="wont"></a>Won't have
 
 Features which are excluded from the initial release.
+
+Total: 0 man/weeks.
