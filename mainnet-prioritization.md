@@ -1,4 +1,4 @@
-Mainnet prioritization.
+Prioritization of Mainnet features.
 
 ## Must Have
 
@@ -6,17 +6,22 @@ Features which are critical for the release. Blocks the release.
 
 | **EPIC** | **WHY IT IS IMPORTANT** | **ESTIMATION**, man/days |
 | ---------|-------------------------|--------------------------|
+| ValueShuffle | Flagship feature of the product. | ??? |
+| New Group Formation and Leader Election Algorithm |  ??? | ??? |
 | Real persistency | Currently blockchain is stored both on disk and in memory. Therefore, we are limited to 8-16GB of blockchain data on the single host | ??? |
-| Rework Group Formation Algorithm |  ??? | ??? |
 | HTTP API / WebSockets | Needed for Wallet GUI. | ??? |
 | Wallet GUI |  | ??? |
 | Genesis Generator from CSV | Needed for initial distribution for stakes | ??? |
-| ValueShuffle | Core Feature. | ??? |
-| ---------|-------------------------|--------------------------|
+| Hard-forking mechanism | We need a way to upgrade the network. | ??? |
 
 ## Should Have
 
 Features which are important for the release but not necessary and don't block the release
+
+| **EPIC** | **WHY IT IS IMPORTANT** | **ESTIMATION**, man/days |
+| ---------|-------------------------|--------------------------|
+| Passphrase for secret keys | Needed for security. | ??? |
+| Stress Testing | ??? | ??? |
 
 ## Could Have
 
