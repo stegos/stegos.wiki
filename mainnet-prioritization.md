@@ -12,7 +12,9 @@ Features which are critical for the release. Blocks the release.
 | **EPIC** | **WHY IT IS IMPORTANT** | **ESTIMATION**, man/days |
 | ---------|-------------------------|--------------------------|
 | ValueShuffle | Flagship feature of the product. | ??? |
-| New Group Formation and Leader Election Algorithm |  ??? | ??? |
+| New validator group formation  | ??? | 21 |
+| Determine realistic epoch length | ??? | ??? |
+| Insensitive for validators | ??? | ??? |
 | Real persistency | Currently blockchain is stored both on disk and in memory. Therefore, we are limited to 8-16GB of blockchain data on the single host | ??? |
 | HTTP API / WebSockets | Needed for Wallet GUI. | ??? |
 | Wallet GUI |  | ??? |
