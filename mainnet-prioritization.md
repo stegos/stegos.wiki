@@ -18,6 +18,7 @@ Features which are critical for the release. Blocks the release.
 | Incentives for validators | ??? | ??? |
 | Token Distribution | How we can prove in a court that we have sent tokens to investors? | ??? |
 | Genesis Generator from CSV | Needed for initial distribution for stakes. | ??? |
+| Slashing | | ??? |
 | Real persistency | Currently blockchain is stored both on disk and in memory. Therefore, we are limited to 8-16GB of blockchain data on the single host | ??? |
 | HTTP API / WebSockets | Needed for Wallet GUI. | ??? |
 | Wallet GUI |  | ??? |
