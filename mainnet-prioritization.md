@@ -12,13 +12,15 @@ Features which are critical for the release. Blocks the release.
 | **EPIC** | **WHY IT IS IMPORTANT** | **ESTIMATION**, man/days |
 | ---------|-------------------------|--------------------------|
 | ValueShuffle | Flagship feature of the product. | ??? |
-| New validator group formation  | ??? | 21 |
+| New group formation algorithm | ??? | 21 |
+| New leader election algorithm | ??? | ??? |
 | Determine realistic epoch length | ??? | ??? |
 | Insensitive for validators | ??? | ??? |
+| Token Distribution | How can we proof in a court that we sent tokens to investors? | ??? |
+| Genesis Generator from CSV | Needed for initial distribution for stakes. | ??? |
 | Real persistency | Currently blockchain is stored both on disk and in memory. Therefore, we are limited to 8-16GB of blockchain data on the single host | ??? |
 | HTTP API / WebSockets | Needed for Wallet GUI. | ??? |
 | Wallet GUI |  | ??? |
-| Genesis Generator from CSV | Needed for initial distribution for stakes | ??? |
 | Hard-forking mechanism | We need a way to upgrade the network. | ??? |
 
 Total: xxx man/weeks.
