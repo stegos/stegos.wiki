@@ -12,7 +12,7 @@ Features which are critical for the release. Blocks the release.
 | **EPIC** | **WHY IT IS IMPORTANT** | **ESTIMATION**, man/days |
 | ---------|-------------------------|--------------------------|
 | ValueShuffle | Flagship feature of the product. | ??? |
-| New group formation algorithm | ??? | 21 |
+| New group formation algorithm | ??? | ??? |
 | New leader election algorithm | ??? | ??? |
 | Determine realistic epoch length | ??? | ??? |
 | Incentives for validators | ??? | ??? |
