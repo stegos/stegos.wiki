@@ -16,7 +16,7 @@ Features which are critical for the release. Blocks the release.
 | New leader election algorithm | ??? | ??? |
 | Determine realistic epoch length | ??? | ??? |
 | Incentives for validators | ??? | ??? |
-| Token Distribution | How can we proof in a court that we sent tokens to investors? | ??? |
+| Token Distribution | How we can prove in a court that we have sent tokens to investors? | ??? |
 | Genesis Generator from CSV | Needed for initial distribution for stakes. | ??? |
 | Real persistency | Currently blockchain is stored both on disk and in memory. Therefore, we are limited to 8-16GB of blockchain data on the single host | ??? |
 | HTTP API / WebSockets | Needed for Wallet GUI. | ??? |
