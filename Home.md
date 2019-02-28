@@ -8,7 +8,7 @@
 * Release Notes
   * [Testnet 1](testnet-1-release-notes)
 * [Technology Demo](https://youtu.be/wb4Q6wyezWM)
-* [Stegos Testnet Project Plan](project-plan)
+* [Stegos Project Plan](project-plan)
 * Tech reports
   * [Sprint 9](report-sprint-10)
   * [Sprint 7 and 8](report-sprint-8-9)
