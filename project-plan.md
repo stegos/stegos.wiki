@@ -240,42 +240,14 @@
 
 ----------
 
-## <a name="sprint17"></a> Sprint 17 - v0.8 - TestNet 8
+## <a name="sprint17"></a> Sprint 17 - v1.0 - Mainnet 1
 
 <a href="#plan">Back to the top</a>
 
 🗓️ 2019-05-20 - 2019-05-31
 
-🏷️ v0.8 - Testnet 8
+🏷️ v1.0 - Mainnet 1
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/18)
-
-**To Be Planned**.
-
-----------
-
-## <a name="sprint18"></a> Sprint 18 - v0.9 - TestNet 9
-
-<a href="#plan">Back to the top</a>
-
-🗓️ 2019-06-03 - 2019-06-14
-
-🏷️ v0.9 - Testnet 9
-
-🔗 [Issues](https://github.com/stegos/stegos/milestone/19)
-
-**To Be Planned**.
-
-----------
-
-## <a name="sprint19"></a> Sprint 19 - v1.0 - MainNet 1
-
-<a href="#plan">Back to the top</a>
-
-🗓️ 2019-06-17 - 2019-06-28 	
-
-🏷️ v1.0 - MainNet 1
-
-🔗 [Issues](https://github.com/stegos/stegos/milestone/19)
 
 **To Be Planned**.
