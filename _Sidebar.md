@@ -4,7 +4,7 @@
 * Release Notes
   * [Testnet 1](testnet-1-release-notes)
 
-* [Stegos TestNet Project Plan](project-plan)
+* [Stegos Project Plan](project-plan)
 
 * Tech Reports
   * [Sprint 9](report-sprint-10)
