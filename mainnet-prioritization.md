@@ -27,7 +27,7 @@ Features which are critical for the release. Blocks the release.
 | Kademlia DHT-based routing and RaptorQ erasure codes | To make network robust | ??? |
 | DDoS protection via PoW-style riddle solving on network connect | Protection against DDoS | ??? |
 | Passphrase for secret keys | Needed for security. | ??? |
-| Stress Testing | ??? | ??? |
+| Stress Testing | The mainnet must be well-tested | ??? |
 | Hard-forking mechanism | We need a way to upgrade the network | ??? |
 | External independent code audit | Probably will be required by exchanges | ??? |
 
