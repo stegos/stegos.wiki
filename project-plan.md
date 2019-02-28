@@ -12,9 +12,7 @@
 | **[Sprint #14](#sprint14)**  | 2019-04-08 - 2019-04-19 | v0.5 - Testnet 5 |
 | **[Sprint #15](#sprint15)**  | 2019-04-22 - 2019-05-03 | v0.6 - Testnet 6 |
 | **[Sprint #16](#sprint16)**  | 2019-05-06 - 2019-05-17 | v0.7 - Testnet 7 |
-| **[Sprint #17](#sprint17)**  | 2019-05-20 - 2019-05-31 | v0.8 - Testnet 8 |
-| **[Sprint #18](#sprint18)**  | 2019-06-03 - 2019-06-14 | v0.9 - Testnet 9 |
-| **[Sprint #19](#sprint19)**  | 2019-06-17 - 2019-06-28 | v1.0 - Mainnet 1 |
+| **[Sprint #17](#sprint17)**  | 2019-05-20 - 2019-05-31 | v1.0 - Mainnet 1 |
 
 ## <a name="sprint7"></a> Sprint #7 - MVP
 
