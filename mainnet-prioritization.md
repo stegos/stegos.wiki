@@ -12,8 +12,8 @@ Features which are critical for the release. Blocks the release.
 | **EPIC** | **WHY IT IS IMPORTANT** | **ESTIMATION**, man/days |
 | ---------|-------------------------|--------------------------|
 | ValueShuffle | Flagship feature of the product. | ??? |
-| New group formation algorithm | ??? | ??? |
-| New leader election algorithm | ??? | ??? |
+| New group formation algorithm | No sharding means that one group of validators will verify blocks, we have to limit the size of this group | ??? |
+| New leader election algorithm | Because of the new group formation algortithm, we probably will need new algorithm for leader election | ??? |
 | Determine realistic epoch length | ??? | ??? |
 | Incentives for validators | ??? | ??? |
 | Token Distribution | How we can prove in a court that we have sent tokens to investors? | ??? |
