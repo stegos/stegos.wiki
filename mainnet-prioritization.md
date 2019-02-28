@@ -15,7 +15,7 @@ Features which are critical for the release. Blocks the release.
 | New group formation algorithm | No sharding means that one group of validators will verify blocks, we have to limit the size of this group | ??? |
 | New leader election algorithm | Because of the new group formation algortithm, we probably will need new algorithm for leader elections | ??? |
 | Determine realistic epoch length | Short epochs are bad because of reconfiguration takes time, long epoch are bad if only the leader gets rewarded | ??? |
-| Incentives for validators | If epoch length is long then we have incentivize valiators | ??? |
+| Incentives for validators | If epoch length is long then we have incentivize validators | ??? |
 | Token Distribution | How we can prove in a court that we have sent tokens to investors? | ??? |
 | Genesis Generator from CSV | Needed for initial distribution for tokens | ??? |
 | Slashing | Having no slashing means irresponsible validators and leaders | ??? |
@@ -24,6 +24,7 @@ Features which are critical for the release. Blocks the release.
 | Wallet GUI | Needed for marketing | ??? |
 | Hard-forking mechanism | We need a way to upgrade the network | ??? |
 | Exchange integration | We need to establish the trade of our tokens on crypto-exchanges | ??? | 
+| External independent code audit | Probably will be required by exchanges | ??? |
 
 Total: xxx man/weeks.
 
