@@ -11,13 +11,13 @@ Features which are critical for the release. Blocks the release.
 
 | **EPIC** | **WHY IT IS IMPORTANT** | **ESTIMATION**, man/days |
 | ---------|-------------------------|--------------------------|
-| ValueShuffle | Flagship feature of the product. | ??? |
+| ValueShuffle | Flagship feature of the product | ??? |
 | New group formation algorithm | No sharding means that one group of validators will verify blocks, we have to limit the size of this group | ??? |
 | New leader election algorithm | Because of the new group formation algortithm, we probably will need new algorithm for leader elections | ??? |
 | Determine realistic epoch length | Short epochs are bad because of reconfiguration takes time, long epoch are bad if only the leader gets rewarded | ??? |
 | Incentives for validators | If epoch length is long then we have incentivize valiators | ??? |
 | Token Distribution | How we can prove in a court that we have sent tokens to investors? | ??? |
-| Genesis Generator from CSV | Needed for initial distribution for stakes | ??? |
+| Genesis Generator from CSV | Needed for initial distribution for tokens | ??? |
 | Slashing | Having no slashing means irresponsible validators and leaders | ??? |
 | Real persistency | Currently blockchain is stored both on disk and in memory. Therefore, we are limited to 8-16GB of blockchain data on the single host | ??? |
 | HTTP API / WebSockets | Needed for Wallet GUI. | ??? |
