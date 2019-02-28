@@ -27,6 +27,7 @@ Features which are critical for the release. Blocks the release.
 | External independent code audit | Probably will be required by exchanges | ??? |
 | NAT Traversal | Needed for users behind firewalls and NATs | ??? |
 | Kademlia DHT-based routing and RaptorQ erasure codes | To make network robust | ??? |
+| DDoS protection via PoW-style riddle solving on network connect | Protection against DDoS | ??? |
 
 Total: xxx man/weeks.
 
