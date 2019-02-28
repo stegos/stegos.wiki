@@ -97,7 +97,7 @@
 
 ----------
 
-## <a name="sprint10"></a> Sprint 10 - v0.1 - TestNet 1
+## <a name="sprint10"></a> Sprint 10 - v0.1 - Testnet 1
 
 <a href="#plan">Back to the top</a>
 
@@ -134,7 +134,7 @@
 
 ----------
 
-## <a name="sprint11"></a> Sprint 11 - v0.2 - TestNet 2
+## <a name="sprint11"></a> Sprint 11 - v0.2 - Testnet 2
 
 <a href="#plan">Back to the top</a>
 
@@ -200,7 +200,7 @@
 
 ----------
 
-## <a name="sprint14"></a> Sprint 14 - v0.5 - TestNet 5
+## <a name="sprint14"></a> Sprint 14 - v0.5 - Testnet 5
 
 🗓️ 2019-04-08 - 2019-04-19
 
@@ -212,7 +212,7 @@
 
 ----------
 
-## <a name="sprint15"></a> Sprint 15 - v0.6 - TestNet 6
+## <a name="sprint15"></a> Sprint 15 - v0.6 - Testnet 6
 
 <a href="#plan">Back to the top</a>
 
@@ -226,7 +226,7 @@
 
 ----------
 
-## <a name="sprint16"></a> Sprint 16 - v0.7 - TestNet 7
+## <a name="sprint16"></a> Sprint 16 - v0.7 - Testnet 7
 
 <a href="#plan">Back to the top</a>
 
