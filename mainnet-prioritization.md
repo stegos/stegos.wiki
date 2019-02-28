@@ -23,6 +23,7 @@ Features which are critical for the release. Blocks the release.
 | HTTP API / WebSockets | Needed for Wallet GUI. | ??? |
 | Wallet GUI | Needed for marketing | ??? |
 | Hard-forking mechanism | We need a way to upgrade the network | ??? |
+| Exchange integration | We need to establish the trade of our tokens on crypto-exchanges | ??? | 
 
 Total: xxx man/weeks.
 
