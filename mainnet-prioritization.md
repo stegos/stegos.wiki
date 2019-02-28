@@ -26,6 +26,8 @@ Features which are critical for the release. Blocks the release.
 | NAT Traversal | Needed for users behind firewalls and NATs | ??? |
 | Kademlia DHT-based routing and RaptorQ erasure codes | To make network robust | ??? |
 | DDoS protection via PoW-style riddle solving on network connect | Protection against DDoS | ??? |
+| Passphrase for secret keys | Needed for security. | ??? |
+| Stress Testing | ??? | ??? |
 | Hard-forking mechanism | We need a way to upgrade the network | ??? |
 | External independent code audit | Probably will be required by exchanges | ??? |
 
@@ -37,8 +39,7 @@ Features which are important for the release but not necessary and don't block t
 
 | **EPIC** | **WHY IT IS IMPORTANT** | **ESTIMATION**, man/days |
 | ---------|-------------------------|--------------------------|
-| Passphrase for secret keys | Needed for security. | ??? |
-| Stress Testing | ??? | ??? |
+
 
 Total: xxx man/weeks.
 
