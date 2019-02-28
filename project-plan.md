@@ -1,4 +1,4 @@
-# Stegos Project Plan
+# <a name="plan"></a>Stegos Project Plan
 
 | 📝 **Sprint**      | 🗓️ **DATES** | 🏷️ **RELEASE** |
 | --------------- | ----------| ------------|
@@ -18,7 +18,11 @@
 
 ## <a name="sprint7"></a> Sprint #7 - MVP
 
-January, 1st — January, 14th
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-01-01 - 2019-01-11
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/8)
 
 *In-memory PoS blockchain prototype, no transaction pooling, persistence and new node bootstrap*
 
@@ -42,9 +46,11 @@ January, 1st — January, 14th
 
 ## <a name="sprint8"></a> Sprint 8
 
+<a href="#plan">Back to the top</a>
+
 🔗 [Issues](https://github.com/stegos/stegos/milestone/9)
 
-🗓️ January, 14th — January, 28th
+🗓️ 2019-01-14 - 2019-01-25
 
 | **TASK** | **ISSUES** | **RESP** |
 | --- | --- | --- |
@@ -67,7 +73,9 @@ January, 1st — January, 14th
 
 ## <a name="sprint9"></a> Sprint 9
 
-🗓️ January, 29th — February, 8th
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-01-28 - 2019-02-08
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/10)
 
@@ -91,9 +99,14 @@ January, 1st — January, 14th
 
 ----------
 
-## <a name="sprint10"></a> Sprint 10 - TestNet 0 
+## <a name="sprint10"></a> Sprint 10 - v0.1 - TestNet 1
 
-🗓️ February, 11th — February, 22th
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-02-11 - 2019-02-22
+
+🏷️ [v0.1 - Testnet 1](https://github.com/stegos/stegos/releases/tag/v0.1)
+
 🔗 [Issues](https://github.com/stegos/stegos/milestone/11)
 
 | **TASK**                                       | **ISSUES** | **RESP** |
@@ -123,32 +136,43 @@ January, 1st — January, 14th
 
 ----------
 
-## <a name="sprint11"></a> TestNet Sprint 11
+## <a name="sprint11"></a> Sprint 11 - v0.2 - TestNet 2
 
-🗓️ February, 25th — March, 07th
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-02-25 - 2019-03-08
+
+🏷️ v0.2 - Testnet 2
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/12)
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Fix loader | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+label%3Abootstrap+milestone%3A%22TestNet+Sprint-11%22) | VM, RT |
-| Fix VRF | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+label%3Avrf+milestone%3A%22TestNet+Sprint-11%22) | VM |
-| Monitoring Metrics | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=label%3Amonitoring+milestone%3A%22TestNet+Sprint-11%22) | EC, RT |
-| Improve Logging | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=label%3Alogging+milestone%3A%22TestNet+Sprint-11%22) | RT |
-| Improve REPL | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+label%3Aconsole+milestone%3A%22TestNet+Sprint-11%22) | RT |
-| Static Binaries | [#508](https://github.com/stegos/stegos/issues/508) | RT |
-| ValueShuffle PoC | [#205](https://github.com/stegos/stegos/issues/205) | DM/RT |
-| Remove blocks from memory | [#545](https://github.com/stegos/stegos/issues/545) | VM |
-|----------|--------|--------|
-| Research Slashing | ??? | ??? |
-| Research Jackpot | ??? | ??? |
+| Fix chain loader | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+label%3Abootstrap+milestone%3A%22TestNet+Sprint-11%22) | VM, RT |
+| Fix VGF && leader election | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+label%3Avrf+milestone%3A%22TestNet+Sprint-11%22) | VM |
+| Add monitoring metrics | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=label%3Amonitoring+milestone%3A%22TestNet+Sprint-11%22) | EC, RT |
+| Improve debug logging  | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=label%3Alogging+milestone%3A%22TestNet+Sprint-11%22) | RT |
+| Value Shuffle PoC | [#205](https://github.com/stegos/stegos/issues/205) | DM/RT |
+| Link binaries statically | [#508](https://github.com/stegos/stegos/issues/508) | RT |
+| Add debug commands to REPL | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+label%3Aconsole+milestone%3A%22TestNet+Sprint-11%22) | RT |
+| Remove blocks from the memory | [#545](https://github.com/stegos/stegos/issues/545) | VM |
+| Fix memory leaks | [#534](https://github.com/stegos/stegos/issues/534) | VM |
+| Prepare a new demo video |  | RT |
+| Research slashing |  | VL |
+
 ----------
 
-## <a name="sprint12"></a> TestNet Sprint 12
+## <a name="sprint12"></a> Sprint 12 - v0.3 - TestNet 3
 
-🗓️ March, 11th - March, 22th
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-02-25 - 2019-03-08
+
+🏷️ v0.3 - Testnet 3
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/13)
+
+**To Be Planned**.
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
@@ -163,3 +187,97 @@ January, 1st — January, 14th
 | ---------------------------------------------- | ---------- | -------- |
 
 ----------
+
+## <a name="sprint13"></a> Sprint 13 - v0.4 - TestNet 4
+
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-03-25 - 2019-04-05
+
+🏷️ v0.4 - Testnet 4
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/14)
+
+**To Be Planned**.
+
+----------
+
+## <a name="sprint14"></a> Sprint 14 - v0.5 - TestNet 5
+
+🗓️ 2019-04-08 - 2019-04-19
+
+🏷️ v0.5 - Testnet 5
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/15)
+
+**To Be Planned**.
+
+----------
+
+## <a name="sprint15"></a> Sprint 15 - v0.6 - TestNet 6
+
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-04-22 - 2019-05-03
+
+🏷️ v0.6 - Testnet 6
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/16)
+
+**To Be Planned**.
+
+----------
+
+## <a name="sprint16"></a> Sprint 16 - v0.7 - TestNet 7
+
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-05-06 - 2019-05-17
+
+🏷️ v0.7 - Testnet 7
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/17)
+
+**To Be Planned**.
+
+----------
+
+## <a name="sprint17"></a> Sprint 17 - v0.8 - TestNet 8
+
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-05-20 - 2019-05-31
+
+🏷️ v0.8 - Testnet 8
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/18)
+
+**To Be Planned**.
+
+----------
+
+## <a name="sprint18"></a> Sprint 18 - v0.9 - TestNet 9
+
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-06-03 - 2019-06-14
+
+🏷️ v0.9 - Testnet 9
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/19)
+
+**To Be Planned**.
+
+----------
+
+## <a name="sprint19"></a> Sprint 19 - v1.0 - MainNet 1
+
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-06-17 - 2019-06-28 	
+
+🏷️ v1.0 - MainNet 1
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/19)
+
+**To Be Planned**.
