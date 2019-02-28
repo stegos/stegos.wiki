@@ -25,6 +25,7 @@ Features which are critical for the release. Blocks the release.
 | Hard-forking mechanism | We need a way to upgrade the network | ??? |
 | Exchange integration | We need to establish the trade of our tokens on crypto-exchanges | ??? | 
 | External independent code audit | Probably will be required by exchanges | ??? |
+| NAT Traversal | Needed for users behind firewalls and NATs | ??? |
 
 Total: xxx man/weeks.
 
