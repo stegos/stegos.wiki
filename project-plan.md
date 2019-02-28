@@ -1,18 +1,24 @@
-# Stegos Testnet Project Plan
+# Stegos Project Plan
 
-**<a href="#mvp">MVP</a>**:
+| 📝 **Sprint**      | 🗓️ **DATES** | 🏷️ **RELEASE** |
+| --------------- | ----------| ------------|
+| **[Sprint #7](#sprint7)**  | 2019-01-01 - 2019-01-11 | v0.0 - MVP |
+| **[Sprint #8](#sprint8)**  | 2019-01-14 - 2019-01-25 | - |
+| **[Sprint #9](#sprint9)**  | 2019-01-28 - 2019-02-08 | - |    
+| **[Sprint #10](#sprint10)**  | 2019-02-11 - 2019-02-22 | [v0.1 - Testnet 1](https://github.com/stegos/stegos/releases/tag/v0.1) |
+| **[Sprint #11](#sprint11)**  | 2019-02-25 - 2019-03-08 | v0.2 - Testnet 2 | 
+| **[Sprint #12](#sprint12)**  | 2019-03-11 - 2019-03-22 | v0.3 - Testnet 3 |
+| **[Sprint #13](#sprint13)**  | 2019-03-25 - 2019-04-05 | v0.4 - Testnet 4 |
+| **[Sprint #14](#sprint14)**  | 2019-04-08 - 2019-04-19 | v0.5 - Testnet 5 |
+| **[Sprint #15](#sprint15)**  | 2019-04-22 - 2019-05-03 | v0.6 - Testnet 6 |
+| **[Sprint #16](#sprint16)**  | 2019-05-06 - 2019-05-17 | v0.7 - Testnet 7 |
+| **[Sprint #17](#sprint17)**  | 2019-05-20 - 2019-05-31 | v0.8 - Testnet 8 |
+| **[Sprint #18](#sprint18)**  | 2019-06-03 - 2019-06-14 | v0.9 - Testnet 9 |
+| **[Sprint #19](#sprint19)**  | 2019-06-17 - 2019-06-28 | v1.0 - Mainnet 1 |
 
-- <a href="#sprint7">Sprint 7</a>
+## <a name="sprint7"></a> Sprint #7 - MVP
 
-**<a href="#testnet1">TestNet-1</a>**:
-
-* <a href="#sprint8">Sprint 8</a>
-* <a href="#sprint9">Sprint 9</a>
-* <a href="#sprint10">Sprint 10</a> 
-* <a href="#sprint11">Sprint 11</a> (current)
-* <a href="#sprint12">Sprint 12</a> (upcoming)
-
-# ✅ <a name="mvp"></a>MVP
+January, 1st — January, 14th
 
 *In-memory PoS blockchain prototype, no transaction pooling, persistence and new node bootstrap*
 
@@ -24,10 +30,6 @@
 - ✅ Processing of incoming sealed blocks
 - ✅ (in-memory) Blockchain pruning
 
-## <a name="sprint7"></a>  MVP Sprint 7: MVP Finalization
-
-January, 1st — January, 14th
-
 | **TASK**                                                             | **GITHUB**                                          | **COMMENTS**                                                          | **RESP** |
 | -------------------------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------------------------- | -------- |
 | ✅ Research Staking/Unstaking/Slashing/Jackpot                      | [#277](https://github.com/stegos/stegos/issues/277) | *Design how staking/unstaking, slashing and Jackpot work*             | VL       |
@@ -38,16 +40,7 @@ January, 1st — January, 14th
 | ✅ Screencast Demo for Marketing                                    |                                                     | Video that can be posted to Stegos Discord                            | RT       |
 | 🔴 Actualize Yellow Paper - fees, staking/unstaking, uncloaked UTXO |                                                     |                                                                       | *DM/VL*  |
 
-# ⏳ <a name="testnet1"></a> TestNet-1
-
-**Milestone Features:**
-
-- ✅ Blockchain Persistence
-- ✅ Staking/Unstaking
-- ✅ Node Join/Bootstrap
-- 🔴 QA && Stabilization
-
-## <a name="sprint8"></a> TestNet-1 Sprint 8
+## <a name="sprint8"></a> Sprint 8
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/9)
 
@@ -72,7 +65,7 @@ January, 1st — January, 14th
 
 ----------
 
-## <a name="sprint9"></a> TestNet-1 Sprint 9
+## <a name="sprint9"></a> Sprint 9
 
 🗓️ January, 29th — February, 8th
 
@@ -98,10 +91,9 @@ January, 1st — January, 14th
 
 ----------
 
-## <a name="sprint10"></a> TestNet-1 Sprint 10
+## <a name="sprint10"></a> Sprint 10 - TestNet 0 
 
 🗓️ February, 11th — February, 22th
-
 🔗 [Issues](https://github.com/stegos/stegos/milestone/11)
 
 | **TASK**                                       | **ISSUES** | **RESP** |
