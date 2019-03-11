@@ -150,7 +150,7 @@
 | ✅ Fix VGF && leader election | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+label%3Avrf+milestone%3A"Sprint+11+-+Testnet+2") | VM |
 | ✅ Add monitoring metrics | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=label%3Amonitoring+milestone%3A"Sprint+11+-+Testnet+2") | EC, RT |
 | ✅/🔴 Improve debug logging  | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=label%3Alogging+milestone%3A"Sprint+11+-+Testnet+2") | RT |
-| 🔴 Value Shuffle PoC | [#205](https://github.com/stegos/stegos/issues/205) | DM/RT |
+| ✅ Value Shuffle PoC | [#205](https://github.com/stegos/stegos/issues/205) | DM/RT |
 | ✅ Link binaries statically | [#508](https://github.com/stegos/stegos/issues/508) | RT |
 | ✅ Add debug commands to REPL | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+label%3Aconsole+milestone%3A"Sprint+11+-+Testnet+2") | RT |
 | ✅ Remove blocks from the memory | [#545](https://github.com/stegos/stegos/issues/545) | VM |
