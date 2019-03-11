@@ -3,7 +3,7 @@
 
 * Release Notes
   * [Testnet 1](testnet-1-release-notes)
-  * [Testnet-2](testnet-2-release-notes)
+  * [Testnet 2](testnet-2-release-notes)
 * [Stegos Project Plan](project-plan)
 
 * Tech Reports
