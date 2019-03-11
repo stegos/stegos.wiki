@@ -174,6 +174,7 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| Investigate out-of-sync nodes on devnet |  | VM |
 | ValueShuffle Stabilization | [issues](https://github.com/stegos/stegos/issues?q=is%3Aopen+is%3Aissue+label%3A%22value+shuffle%22+milestone%3A%22Sprint+12+-+Testnet+3%22) | DM |
 | New Randomness Algorithm | [issues](https://github.com/stegos/stegos/issues?q=is%3Aopen+is%3Aissue+label%3Arandhound) | VM |
 | New Group Formation Algorithm | [issues](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+12+-+Testnet+3%22+label%3A%22group+formation%22+) | VM |
