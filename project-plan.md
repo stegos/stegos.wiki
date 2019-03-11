@@ -6,7 +6,7 @@
 | **[Sprint #8](#sprint8)**  | 2019-01-14 - 2019-01-25 | - |
 | **[Sprint #9](#sprint9)**  | 2019-01-28 - 2019-02-08 | - |    
 | **[Sprint #10](#sprint10)**  | 2019-02-11 - 2019-02-22 | [v0.1 - Testnet 1](https://github.com/stegos/stegos/releases/tag/v0.1) |
-| **[Sprint #11](#sprint11)**  | 2019-02-25 - 2019-03-08 | v0.2 - Testnet 2 | 
+| **[Sprint #11](#sprint11)**  | 2019-02-25 - 2019-03-08 | [v0.2 - Testnet 2](https://github.com/stegos/stegos/releases/tag/v0.2) | 
 | **[Sprint #12](#sprint12)**  | 2019-03-11 - 2019-03-22 | v0.3 - Testnet 3 |
 | **[Sprint #13](#sprint13)**  | 2019-03-25 - 2019-04-05 | v0.4 - Testnet 4 |
 | **[Sprint #14](#sprint14)**  | 2019-04-08 - 2019-04-19 | v0.5 - Testnet 5 |
@@ -140,7 +140,7 @@
 
 🗓️ 2019-02-25 - 2019-03-08
 
-🏷️ v0.2 - Testnet 2
+🏷️ [v0.2 - Testnet 2](https://github.com/stegos/stegos/releases/tag/v0.2)
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/12)
 
@@ -174,17 +174,16 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| ValueShuffle Tests && BugFixes | TBD | DM |
-| Slashing (implementation) | [#51](https://github.com/stegos/stegos/issues/51) | ??? |
-| Safe storage and retrieval of keys | [#384](https://github.com/stegos/stegos/issues/384) | RT |
-| DDoS protection | | ??? |
-| Stress Testing | | ??? |
-| Research how wallet can identify successful transaction | [#304](https://github.com/stegos/stegos/issues/304) 
-| Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
-| Integration testing via HTTP API + Metrics || ??? |
-| ---------------------------------------------- | ---------- | -------- |
-
-----------
+| ValueShuffle Stabilization | [issues](https://github.com/stegos/stegos/issues?q=is%3Aopen+is%3Aissue+label%3A%22value+shuffle%22+milestone%3A%22Sprint+12+-+Testnet+3%22) | DM |
+| New Group Formation Algorithm | [issues](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+12+-+Testnet+3%22+label%3A%22group+formation%22+) | VM |
+| New Leader Election Algorithm | [issues](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Aelection+milestone%3A%22Sprint+12+-+Testnet+3%22) | VM |
+| Fix memory leaks | [issues](https://github.com/stegos/stegos/issues/534) | ?? |
+| Update to libp2p 0.4 | [issues](https://github.com/stegos/stegos/issues/573) | EC |
+| Real Unicast | [issues](https://github.com/stegos/stegos/issues/427) | EC |
+| Prepare a new demo video |  | RT |
+| Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
+| Limit the maximum size of block | [issues](https://github.com/stegos/stegos/issues/45) | RT |
+| Multiple transaction in a row | [issues](https://github.com/stegos/stegos/issues/304) | ?? |
 
 ## <a name="sprint13"></a> Sprint 13 - v0.4 - TestNet 4
 
@@ -197,6 +196,16 @@
 🔗 [Issues](https://github.com/stegos/stegos/milestone/14)
 
 **To Be Planned**.
+
+| **TASK**                                       | **ISSUES** | **RESP** |
+| ---------------------------------------------- | ---------- | -------- |
+| Safe storage and retrieval of keys | [#384](https://github.com/stegos/stegos/issues/384) | RT |
+| DDoS protection | | ??? |
+| Stress Testing | | ??? |
+| Research how wallet can identify successful transaction | [#304](https://github.com/stegos/stegos/issues/304) 
+| Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
+| Integration testing via HTTP API + Metrics || ??? |
+| ---------------------------------------------- | ---------- | -------- |
 
 ----------
 
