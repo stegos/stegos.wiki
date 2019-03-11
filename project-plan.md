@@ -170,8 +170,6 @@
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/13)
 
-**To Be Planned**.
-
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
 | Investigate out-of-sync nodes on devnet |  | VM |
