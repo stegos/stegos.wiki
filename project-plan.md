@@ -182,10 +182,13 @@
 | View Change Protocol |  | RT |
 | Update to libp2p 0.4 | [issues](https://github.com/stegos/stegos/issues/573) | EC |
 | Fix memory leaks | [issues](https://github.com/stegos/stegos/issues/534) | VM/RT |
+| Research Uncloaked UTXO | | DM |
 | Unicast messages encryption | | EC |
 | DHT-based routing | | EC |
 | Real Unicast | [issues](https://github.com/stegos/stegos/issues/427) | EC |
 | Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
+| Research Token Distribution | | ?? |
+| Research Stress Testing | | ?? |
 
 ## <a name="sprint13"></a> Sprint 13 - v0.4 - TestNet 4
 
