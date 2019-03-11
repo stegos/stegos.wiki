@@ -4,6 +4,7 @@ Stegos creates cutting-edge technology that keeps your secrets safe from prying 
 
 This is the second testnet release of the Stegos blockchain. Changes since [TestNet-1](https://github.com/stegos/stegos/releases/tag/v0.1):
 
+- First release that contains working transaction pooling facility (ValueShuffle).
 - Removed a copy of blockchain database from RAM to enable blockchain's size to be bigger than RAM size. <sup>[issues](https://github.com/stegos/stegos/issues/545)</sup>
 - Fixed bugs and improved stability of validator group formation algorithm. <sup>[issues](https://github.com/stegos/stegos/issues?q=label%3Avrf+milestone%3A%22Sprint+11+-+Testnet+2%22+is%3Aclosed)</sup>
 - Improved node's catch up with the network (node bootstrapping).<sup>[issues](https://github.com/stegos/stegos/issues?q=label%3Abootstrap+milestone%3A%22Sprint+11+-+Testnet+2%22+is%3Aclosed)</sup>
