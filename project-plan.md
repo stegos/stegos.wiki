@@ -156,7 +156,7 @@
 | ✅ Remove blocks from the memory | [#545](https://github.com/stegos/stegos/issues/545) | VM |
 | 🔴 Fix memory leaks | [#534](https://github.com/stegos/stegos/issues/534) | VM |
 | 🔴 Prepare a new demo video |  | RT |
-| 🔴 <s>Research slashing</s> |  | VL |
+| ✅ Research slashing |  | VL |
 
 ----------
 
