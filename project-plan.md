@@ -175,17 +175,16 @@
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
 | ValueShuffle Stabilization | [issues](https://github.com/stegos/stegos/issues?q=is%3Aopen+is%3Aissue+label%3A%22value+shuffle%22+milestone%3A%22Sprint+12+-+Testnet+3%22) | DM |
+| New Randomness Algorithm | [issues](https://github.com/stegos/stegos/issues?q=is%3Aopen+is%3Aissue+label%3Arandhound) | VM |
 | New Group Formation Algorithm | [issues](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+12+-+Testnet+3%22+label%3A%22group+formation%22+) | VM |
 | New Leader Election Algorithm | [issues](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Aelection+milestone%3A%22Sprint+12+-+Testnet+3%22) | VM |
+| View Changes Protocol |  | RT |
 | Fix memory leaks | [issues](https://github.com/stegos/stegos/issues/534) | ?? |
 | Update to libp2p 0.4 | [issues](https://github.com/stegos/stegos/issues/573) | EC |
 | Unicast messages encryption | | EC |
 | DHT-based routing | | EC |
 | Real Unicast | [issues](https://github.com/stegos/stegos/issues/427) | EC |
-| Prepare a new demo video |  | RT |
 | Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
-| Limit the maximum size of block | [issues](https://github.com/stegos/stegos/issues/45) | RT |
-| Multiple transaction in a row | [issues](https://github.com/stegos/stegos/issues/304) | ?? |
 
 ## <a name="sprint13"></a> Sprint 13 - v0.4 - TestNet 4
 
