@@ -4,15 +4,15 @@ Stegos creates cutting-edge technology that keeps your secrets safe from prying 
 
 This is the second testnet release of the Stegos blockchain. Changes since [TestNet-1](https://github.com/stegos/stegos/releases/tag/v0.1):
 
-- First release that contains working transaction pooling facility (ValueShuffle).
-- Removed a copy of blockchain database from RAM to enable blockchain's size to be bigger than RAM size. <sup>[issues](https://github.com/stegos/stegos/issues/545)</sup>
-- Fixed bugs and improved stability of validator group formation algorithm. <sup>[issues](https://github.com/stegos/stegos/issues?q=label%3Avrf+milestone%3A%22Sprint+11+-+Testnet+2%22+is%3Aclosed)</sup>
-- Improved node's catch up with the network (node bootstrapping).<sup>[issues](https://github.com/stegos/stegos/issues?q=label%3Abootstrap+milestone%3A%22Sprint+11+-+Testnet+2%22+is%3Aclosed)</sup>
-- Statically linked node binaries are working now on any linux distro. <sup>[issues](https://github.com/stegos/stegos/issues/508)</sup>
-- Added `show escrow` and `show election` commands to the CLI. <sup>[issues](https://github.com/stegos/stegos/issues?q=label%3Aconsole+milestone%3A%22Sprint+11+-+Testnet+2%22+is%3Aclosed)</sup>
+- A working implementation of ValueShuffle transaction pooling.
+- Blockchain can now be larger than RAM. <sup>[issues](https://github.com/stegos/stegos/issues/545)</sup>.
+- Fixed bugs and improved stability of validator group formation. <sup>[issues](https://github.com/stegos/stegos/issues?q=label%3Avrf+milestone%3A%22Sprint+11+-+Testnet+2%22+is%3Aclosed)</sup>
+- Improved node bootstrapping. <sup>[issues](https://github.com/stegos/stegos/issues?q=label%3Abootstrap+milestone%3A%22Sprint+11+-+Testnet+2%22+is%3Aclosed)</sup>
+- Statically linked binaries that working on any Linux distribution. <sup>[issues](https://github.com/stegos/stegos/issues/508)</sup>
+- Added `show escrow` (stake) and `show election` commands to the CLI. <sup>[issues](https://github.com/stegos/stegos/issues?q=label%3Aconsole+milestone%3A%22Sprint+11+-+Testnet+2%22+is%3Aclosed)</sup>
 - Added Prometheus monitoring metrics. <sup>[issues](https://github.com/stegos/stegos/issues?q=label%3Amonitoring+milestone%3A%22Sprint+11+-+Testnet+2%22+is%3Aclosed)</sup>
-- Decreases locking time of stakes from 30 days to 15 minutes (for easier testing). <sup>[issues](https://github.com/stegos/stegos/issues/547)</sup>
-- Other minor bug fixes and stability improvements. <sup>[issues](https://github.com/stegos/stegos/milestone/12?closed=1)</sup>
+- Decrease stake lock time from 30 days to 15 minutes for easier testing. <sup>[issues](https://github.com/stegos/stegos/issues/547)</sup>
+- Minor bug fixes and stability improvements. <sup>[issues](https://github.com/stegos/stegos/milestone/12?closed=1)</sup>
 
 See [the full list of resolved issues on Github](https://github.com/stegos/stegos/milestone/12?closed=1).
 
@@ -38,7 +38,7 @@ chmod a+x stegos
 
 Right after the start the node will print a lot of `INFO` messages with debugging information regarding bootstrapping your node. Press `Enter` to get `stegos>` prompt. To get help enter `help` command at the prompt. 
 
-Please note this release contains breaking changes since [TestNet-1](https://github.com/stegos/stegos/releases/tag/v0.1). Please reset your blockchain database after upgrade of your have some old data from TestNet 1:
+Please note this release contains breaking changes since [TestNet-1](https://github.com/stegos/stegos/releases/tag/v0.1). Please reset your blockchain database after installing the new binaries:
 
 ```
 rm -rf database/
