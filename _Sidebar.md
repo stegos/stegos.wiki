@@ -11,6 +11,4 @@
   * [Sprint 9](report-sprint-10)
   * [Sprints 7 and 8](report-sprint-8-9)
 
-* [RFCs](rfcs)
-
 * [Stegos Technical Notes](Stegos-Technical-Notes)
