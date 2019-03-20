@@ -10,5 +10,3 @@
 * Tech Reports
   * [Sprint 9](report-sprint-10)
   * [Sprints 7 and 8](report-sprint-8-9)
-
-* [Stegos Technical Notes](Stegos-Technical-Notes)
