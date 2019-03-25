@@ -218,12 +218,12 @@
 | DHT-based routing | | EC |
 | Real Unicast | [issues](https://github.com/stegos/stegos/issues/427) | EC |
 | Unicast Messages Encryption | | EC |
-| Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
 | HTTP API for Wallet | | RT |
 | Implement Value Shuffle Bots | | RT |
 | Rollback of Monetary Transactions in Wallet | | RT |
 | Multiple Transactions In row | | RT |
 | Research Stress Testing | | RT |
+| Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
 
 ----------
 
@@ -237,12 +237,9 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Investigate packet loss in libp2p              | [issue](https://github.com/stegos/stegos/issues/665) | EC |
-| Unicast messages encryption | | EC |
 | Safe storage and retrieval of keys | [#384](https://github.com/stegos/stegos/issues/384) | RT |
-| DDoS protection | | ??? |
+| Integrage HashCashn | | ??? |
 | Stress Testing | | ??? |
-| Research how wallet can identify successful transaction | [#304](https://github.com/stegos/stegos/issues/304) 
 | Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
 | Integration testing via HTTP API + Metrics || ??? |
 | ---------------------------------------------- | ---------- | -------- |
