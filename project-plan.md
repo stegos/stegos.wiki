@@ -211,17 +211,17 @@
 | ---------------------------------------------- | ---------- | -------- |
 | Investigate packet loss in libp2p  | [issue](https://github.com/stegos/stegos/issues/665) | EC |
 | View Changes for Micro Blocks  | [issue](https://github.com/stegos/stegos/issues/654) | VM |
-| View Changes for Key Blocks               | [issue](https://github.com/stegos/stegos/issues/666) | VM |
+| View Changes for Key Blocks | [issue](https://github.com/stegos/stegos/issues/666) | VM |
 | Determine Epoch Length && Block Time | [issue](https://github.com/stegos/stegos/issues/667) | RT/EC |
-| Implement HashCash Algorithm | [issue](https://github.com/stegos/stegos/issues/668) | DM |
-| Implement RaptorQ Encoder/Decoder | | DM |
+| HashCash Algorithm | [issue](https://github.com/stegos/stegos/issues/668) | DM |
+| RaptorQ Encoder/Decoder | | DM |
 | DHT-based routing | | EC |
 | Real Unicast | [issues](https://github.com/stegos/stegos/issues/427) | EC |
-| Unicast Messages Encryption | | EC |
-| HTTP API for Wallet | | RT |
-| Implement Value Shuffle Bots | | RT |
+| Unicast Messages Encryption | [issue](https://github.com/stegos/stegos/issues/671) | EC |
+| HTTP API for Wallet | [issue](https://github.com/stegos/stegos/issues/46) | RT |
+| Value Shuffle Bots |  | RT |
 | Rollback of Monetary Transactions in Wallet | | RT |
-| Multiple Transactions In row | | RT |
+| Multiple Transactions In Row | [issue](https://github.com/stegos/stegos/issues/304) | RT |
 | Research Stress Testing | | RT |
 | Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
 
