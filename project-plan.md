@@ -164,7 +164,7 @@
 
 <a href="#plan">Back to the top</a>
 
-🗓️ 2019-02-25 - 2019-03-08
+🗓️ 2019-03-11 - 2019-03-22
 
 🏷️ v0.3 - Testnet 3
 
@@ -172,22 +172,29 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Investigate out-of-sync nodes on devnet |  | VM |
-| ValueShuffle Stabilization | [issues](https://github.com/stegos/stegos/issues?q=is%3Aopen+is%3Aissue+label%3A%22value+shuffle%22+milestone%3A%22Sprint+12+-+Testnet+3%22) | DM |
+| ✅ Investigate out-of-sync nodes on devnet     |            | VM |
+| ✅ ValueShuffle Stabilization | [issues](https://github.com/stegos/stegos/issues?q=is%3Aopen+is%3Aissue+label%3A%22value+shuffle%22+milestone%3A%22Sprint+12+-+Testnet+3%22) | DM |
 | ✅ New Randomness Algorithm | [issues](https://github.com/stegos/stegos/issues?q=is%3Aopen+is%3Aissue+label%3Arandhound) | VM |
 | ✅ New Group Formation Algorithm | [issues](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+12+-+Testnet+3%22+label%3A%22group+formation%22+) | VM |
 | ✅ New Leader Election Algorithm | [issues](https://github.com/stegos/stegos/issues?q=is%3Aissue+is%3Aopen+label%3Aelection+milestone%3A%22Sprint+12+-+Testnet+3%22) | VM |
-| View Change Protocol |  | VM |
-| ✅ Rollback of Monetary Blocks | https://github.com/stegos/stegos/issues/629 | RT |
-| ✅ Update to libp2p 0.4 | [issues](https://github.com/stegos/stegos/issues/573) | EC |
-| Fix memory leaks | [issues](https://github.com/stegos/stegos/issues/534) | VM/RT |
-| ✅ Research Uncloaked UTXO | | DM |
-| Unicast messages encryption | | EC |
-| DHT-based routing | | EC |
-| Real Unicast | [issues](https://github.com/stegos/stegos/issues/427) | EC |
-| Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
-| Research Token Distribution | | ?? |
-| Research Stress Testing | | ?? |
+| 🔴 View Changes |  | VM |
+| ✅ Update to libp2p <s>0.4</s>^W0.5 | [issues](https://github.com/stegos/stegos/issues/573) | EC |
+| ✅ Fix memory leaks | [issues](https://github.com/stegos/stegos/issues/534) | EC |
+| ✅ <s>Research</s>Implement Uncloaked UTXO | | DM |
+| 🔴 Unicast messages encryption | | EC |
+| 🔴 DHT-based routing | | EC |
+| 🔴 Real Unicast | [issues](https://github.com/stegos/stegos/issues/427) | EC |
+| 🔴 Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
+| 🔴 Research Token Distribution | | ?? |
+| 🔴 Research Stress Testing | | ?? |
+| | | |
+| ✅ Autocommit for pBFT Consensus | [issue](https://github.com/stegos/stegos/issues/539) | RT |
+| ✅ Basic Test Cases for pBFT Consensus | [issue](https://github.com/stegos/stegos/issues/539) | RT |
+| ✅ Stegos Pubsub Based on Floodsub | | EC |
+| ✅ Connection Handshake | | EC |
+| ✅ Rollback of Monetary Blocks | [issue](https://github.com/stegos/stegos/issues/629) | RT |
+| ✅ Research Jackpot | | VL |
+| ✅ Research RE | | VL |
 
 ## <a name="sprint13"></a> Sprint 13 - v0.4 - TestNet 4
 
@@ -199,17 +206,22 @@
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/14)
 
-**To Be Planned**.
-
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Safe storage and retrieval of keys | [#384](https://github.com/stegos/stegos/issues/384) | RT |
-| DDoS protection | | ??? |
-| Stress Testing | | ??? |
-| Research how wallet can identify successful transaction | [#304](https://github.com/stegos/stegos/issues/304) 
-| Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
-| Integration testing via HTTP API + Metrics || ??? |
-| ---------------------------------------------- | ---------- | -------- |
+| Investigate packet loss in libp2p              | [issue](https://github.com/stegos/stegos/issues/665) | EC |
+| View Changes for Monetary Blocks               | [issue](https://github.com/stegos/stegos/issues/654) | VM |
+| View Changes for Key Blocks               | [issue](https://github.com/stegos/stegos/issues/666) | VM |
+| Determine Epoch Length | [issue](https://github.com/stegos/stegos/issues/667) | RT |
+| Implement HashCash Algorithm | [issue](https://github.com/stegos/stegos/issues/668) | DM |
+| Implement RaptrorQ | | DM |
+| Implement Jackpot/Lottery  | [issue](https://github.com/stegos/stegos/issues/54) | RT |
+| DHT-based routing | | EC |
+| Real Unicast | [issues](https://github.com/stegos/stegos/issues/427) | EC |
+| HTTP API for Wallet || ??? |
+| Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
+| Research Stress Testing | | RT |
+| Research Token Distribution | | VL |
+| Research ValueShuffle Bots | | VL |
 
 ----------
 
@@ -222,6 +234,17 @@
 🔗 [Issues](https://github.com/stegos/stegos/milestone/15)
 
 **To Be Planned**.
+| **TASK**                                       | **ISSUES** | **RESP** |
+| ---------------------------------------------- | ---------- | -------- |
+| Investigate packet loss in libp2p              | [issue](https://github.com/stegos/stegos/issues/665) | EC |
+| Unicast messages encryption | | EC |
+| Safe storage and retrieval of keys | [#384](https://github.com/stegos/stegos/issues/384) | RT |
+| DDoS protection | | ??? |
+| Stress Testing | | ??? |
+| Research how wallet can identify successful transaction | [#304](https://github.com/stegos/stegos/issues/304) 
+| Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
+| Integration testing via HTTP API + Metrics || ??? |
+| ---------------------------------------------- | ---------- | -------- |
 
 ----------
 
