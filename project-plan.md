@@ -217,12 +217,13 @@
 | Implement RaptorQ Encoder/Decoder | | DM |
 | DHT-based routing | | EC |
 | Real Unicast | [issues](https://github.com/stegos/stegos/issues/427) | EC |
+| Unicast Messages Encryption | | EC |
 | Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
-| Implement Value Shuffle Bots | | RT |
-| Research Stress Testing | | RT |
-| Multiple Transactions In row | | RT |
-| Rollback of Monetary Transactions in Wallet | | RT |
 | HTTP API for Wallet | | RT |
+| Implement Value Shuffle Bots | | RT |
+| Rollback of Monetary Transactions in Wallet | | RT |
+| Multiple Transactions In row | | RT |
+| Research Stress Testing | | RT |
 
 ----------
 
