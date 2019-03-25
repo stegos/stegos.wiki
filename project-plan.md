@@ -216,12 +216,13 @@
 | HashCash Algorithm | [issue](https://github.com/stegos/stegos/issues/668) | DM |
 | RaptorQ Encoder/Decoder | | DM |
 | DHT-based routing | | EC |
-| Real Unicast | [issues](https://github.com/stegos/stegos/issues/427) | EC |
+| Real Unicast | [issue](https://github.com/stegos/stegos/issues/427) | EC |
 | Unicast Messages Encryption | [issue](https://github.com/stegos/stegos/issues/671) | EC |
 | HTTP API for Wallet | [issue](https://github.com/stegos/stegos/issues/46) | RT |
 | Value Shuffle Bots |  | RT |
 | Rollback of Monetary Transactions in Wallet | | RT |
 | Multiple Transactions In Row | [issue](https://github.com/stegos/stegos/issues/304) | RT |
+| Research Restaking | | VL |
 | Research Stress Testing | | RT |
 | Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
 
@@ -237,6 +238,7 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| Implement Restaking | | ?? |
 | Safe storage and retrieval of keys | [#384](https://github.com/stegos/stegos/issues/384) | RT |
 | Integrage HashCashn | | ??? |
 | Stress Testing | | ??? |
