@@ -185,7 +185,7 @@
 | 🔴 DHT-based routing | | EC |
 | 🔴 Real Unicast | [issues](https://github.com/stegos/stegos/issues/427) | EC |
 | 🔴 Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
-| 🔴 Research Token Distribution | | ?? |
+| ✅ Research Token Distribution | | ?? |
 | 🔴 Research Stress Testing | | ?? |
 | | | |
 | ✅ Autocommit for pBFT Consensus | [issue](https://github.com/stegos/stegos/issues/539) | RT |
@@ -195,6 +195,7 @@
 | ✅ Rollback of Monetary Blocks | [issue](https://github.com/stegos/stegos/issues/629) | RT |
 | ✅ Research Jackpot | | VL |
 | ✅ Research RE | | VL |
+| ✅ Research ValueShuffle Bots | | VL |
 
 ## <a name="sprint13"></a> Sprint 13 - v0.4 - TestNet 4
 
@@ -208,20 +209,17 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Investigate packet loss in libp2p              | [issue](https://github.com/stegos/stegos/issues/665) | EC |
-| View Changes for Monetary Blocks               | [issue](https://github.com/stegos/stegos/issues/654) | VM |
+| Investigate packet loss in libp2p  | [issue](https://github.com/stegos/stegos/issues/665) | EC |
+| View Changes for Micro Blocks  | [issue](https://github.com/stegos/stegos/issues/654) | VM |
 | View Changes for Key Blocks               | [issue](https://github.com/stegos/stegos/issues/666) | VM |
-| Determine Epoch Length | [issue](https://github.com/stegos/stegos/issues/667) | RT |
+| Determine Epoch Length && Block Time | [issue](https://github.com/stegos/stegos/issues/667) | RT/EC |
 | Implement HashCash Algorithm | [issue](https://github.com/stegos/stegos/issues/668) | DM |
-| Implement RaptrorQ | | DM |
-| Implement Jackpot/Lottery  | [issue](https://github.com/stegos/stegos/issues/54) | RT |
+| Implement RaptorQ Encoder/Decoder | | DM |
 | DHT-based routing | | EC |
 | Real Unicast | [issues](https://github.com/stegos/stegos/issues/427) | EC |
-| HTTP API for Wallet || ??? |
 | Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
 | Research Stress Testing | | RT |
-| Research Token Distribution | | VL |
-| Research ValueShuffle Bots | | VL |
+| Implement Value Shuffle Bots | | RT |
 
 ----------
 
@@ -233,7 +231,6 @@
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/15)
 
-**To Be Planned**.
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
 | Investigate packet loss in libp2p              | [issue](https://github.com/stegos/stegos/issues/665) | EC |
