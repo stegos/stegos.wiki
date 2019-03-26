@@ -7,7 +7,7 @@
 | **[Sprint #9](#sprint9)**  | 2019-01-28 - 2019-02-08 | - |    
 | **[Sprint #10](#sprint10)**  | 2019-02-11 - 2019-02-22 | [v0.1 - Testnet 1](https://github.com/stegos/stegos/releases/tag/v0.1) |
 | **[Sprint #11](#sprint11)**  | 2019-02-25 - 2019-03-08 | [v0.2 - Testnet 2](https://github.com/stegos/stegos/releases/tag/v0.2) | 
-| **[Sprint #12](#sprint12)**  | 2019-03-11 - 2019-03-22 | v0.3 - Testnet 3 |
+| **[Sprint #12](#sprint12)**  | 2019-03-11 - 2019-03-22 | [v0.3 - Testnet 3](https://github.com/stegos/stegos/releases/tag/v0.3) |
 | **[Sprint #13](#sprint13)**  | 2019-03-25 - 2019-04-05 | v0.4 - Testnet 4 |
 | **[Sprint #14](#sprint14)**  | 2019-04-08 - 2019-04-19 | v0.5 - Testnet 5 |
 | **[Sprint #15](#sprint15)**  | 2019-04-22 - 2019-05-03 | v0.6 - Testnet 6 |
@@ -166,7 +166,7 @@
 
 🗓️ 2019-03-11 - 2019-03-22
 
-🏷️ v0.3 - Testnet 3
+🏷️ [v0.3 - Testnet 3](https://github.com/stegos/stegos/releases/tag/v0.3)
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/13)
 
