@@ -2,8 +2,9 @@
 ---
 
 * Release Notes
-  * [Testnet 2](testnet-2-release-notes)
-  * [Testnet 1](testnet-1-release-notes)
+  * [Testnet 3](https://github.com/stegos/stegos/releases/tag/v0.3)
+  * [Testnet 2](https://github.com/stegos/stegos/releases/tag/v0.2)
+  * [Testnet 1](https://github.com/stegos/stegos/releases/tag/v0.1)
 
 * [Stegos Project Plan](project-plan)
 
