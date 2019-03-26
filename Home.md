@@ -5,11 +5,13 @@
 * [Official blog](https://stegos.com/blog/)
 * Whitepaper ([EN](Whitepaper-EN), [CN](Whitepaper-CN))
 * [Technical paper](https://stegos.com/docs/yellowpaper.pdf)
-* Release Notes
+* [Technology Demo](https://youtu.be/wb4Q6wyezWM)
+* [Release Notes](https://github.com/stegos/stegos/releases)
   * [Testnet 3](https://github.com/stegos/stegos/releases/tag/v0.3)
   * [Testnet 2](https://github.com/stegos/stegos/releases/tag/v0.2)
   * [Testnet 1](https://github.com/stegos/stegos/releases/tag/v0.1)
-* [Technology Demo](https://youtu.be/wb4Q6wyezWM)
 * [Stegos Project Plan](project-plan)
+   * [Previous Release](https://github.com/stegos/stegos/wiki/project-plan#sprint12)
+   * [Upcoming Release](https://github.com/stegos/stegos/wiki/project-plan#sprint13)
 
 * Blog post drafts
