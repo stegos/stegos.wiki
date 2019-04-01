@@ -214,7 +214,7 @@
 | ⌛ View Changes for Key Blocks | [issue](https://github.com/stegos/stegos/issues/666) | VM |
 | ⌛/✅ Determine Epoch Length && Block Time | [issue](https://github.com/stegos/stegos/issues/667) | RT/EC |
 | ✅ HashCash Algorithm | [issue](https://github.com/stegos/stegos/issues/668) | DM |
-| ⌛ RaptorQ Encoder/Decoder | | DM |
+| ✅ RaptorQ Encoder/Decoder | | DM |
 | ⌛ DHT-based routing | | EC |
 | 🔴 Real Unicast | [issue](https://github.com/stegos/stegos/issues/427) | EC |
 | ✅ Unicast Messages Encryption | [issue](https://github.com/stegos/stegos/issues/671) | EC |
