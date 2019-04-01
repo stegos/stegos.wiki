@@ -212,7 +212,7 @@
 | ✅ Investigate packet loss in libp2p  | [issue](https://github.com/stegos/stegos/issues/665) | EC |
 | ⌛/✅ View Changes for Micro Blocks  | [issue](https://github.com/stegos/stegos/issues/654) | VM |
 | ⌛ View Changes for Key Blocks | [issue](https://github.com/stegos/stegos/issues/666) | VM |
-| ⌛ Determine Epoch Length && Block Time | [issue](https://github.com/stegos/stegos/issues/667) | RT/EC |
+| ⌛/✅ Determine Epoch Length && Block Time | [issue](https://github.com/stegos/stegos/issues/667) | RT/EC |
 | ✅ HashCash Algorithm | [issue](https://github.com/stegos/stegos/issues/668) | DM |
 | ⌛ RaptorQ Encoder/Decoder | | DM |
 | ⌛ DHT-based routing | | EC |
