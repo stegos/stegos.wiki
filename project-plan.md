@@ -209,22 +209,24 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Investigate packet loss in libp2p  | [issue](https://github.com/stegos/stegos/issues/665) | EC |
-| View Changes for Micro Blocks  | [issue](https://github.com/stegos/stegos/issues/654) | VM |
+| ✅ Investigate packet loss in libp2p  | [issue](https://github.com/stegos/stegos/issues/665) | EC |
+| ⌛/✅ View Changes for Micro Blocks  | [issue](https://github.com/stegos/stegos/issues/654) | VM |
 | View Changes for Key Blocks | [issue](https://github.com/stegos/stegos/issues/666) | VM |
-| Determine Epoch Length && Block Time | [issue](https://github.com/stegos/stegos/issues/667) | RT/EC |
-| HashCash Algorithm | [issue](https://github.com/stegos/stegos/issues/668) | DM |
-| RaptorQ Encoder/Decoder | | DM |
-| DHT-based routing | | EC |
-| Real Unicast | [issue](https://github.com/stegos/stegos/issues/427) | EC |
-| Unicast Messages Encryption | [issue](https://github.com/stegos/stegos/issues/671) | EC |
-| HTTP API for Wallet | [issue](https://github.com/stegos/stegos/issues/46) | RT |
-| Value Shuffle Bots |  | RT |
-| Rollback of Monetary Transactions in Wallet | | RT |
-| Multiple Transactions In Row | [issue](https://github.com/stegos/stegos/issues/304) | RT |
-| Research Restaking | | VL |
-| Research Stress Testing | | RT |
-| Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
+| ⌛ Determine Epoch Length && Block Time | [issue](https://github.com/stegos/stegos/issues/667) | RT/EC |
+| ✅ HashCash Algorithm | [issue](https://github.com/stegos/stegos/issues/668) | DM |
+| ⌛ RaptorQ Encoder/Decoder | | DM |
+| ⌛ DHT-based routing | | EC |
+| 🔴 Real Unicast | [issue](https://github.com/stegos/stegos/issues/427) | EC |
+| ✅ Unicast Messages Encryption | [issue](https://github.com/stegos/stegos/issues/671) | EC |
+| ✅ / 🔴 <s>HTTP</s>WebSocket API for Wallet | [issue](https://github.com/stegos/stegos/issues/46) | RT |
+| 🔴 Value Shuffle Bots |  | RT |
+| 🔴 Rollback of Monetary Transactions in Wallet | | RT |
+| 🔴 Multiple Transactions In Row | [issue](https://github.com/stegos/stegos/issues/304) | RT |
+| ✅ Research Restaking | | VL |
+| 🔴 Research Stress Testing | | RT |
+| ✅ Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
+| | | |
+| ⌛ Progress Tracking for Bootstrap (needed for Wallet API) | | RT |
 
 ----------
 
@@ -240,7 +242,8 @@
 | ---------------------------------------------- | ---------- | -------- |
 | Implement Restaking | | ?? |
 | Safe storage and retrieval of keys | [#384](https://github.com/stegos/stegos/issues/384) | RT |
-| Integrage HashCashn | | ??? |
+| Integrate HashCash | | ??? |
+| Test Cases for Consensus | | ??? |
 | Stress Testing | | ??? |
 | Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
 | Integration testing via HTTP API + Metrics || ??? |
