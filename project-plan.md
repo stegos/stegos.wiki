@@ -228,7 +228,7 @@
 | | | |
 | ✅ Restaking: BLS signature in StakeUTXO | [issue](https://github.com/stegos/stegos/issues/678) | DM |
 | ✅ Synchronization Status for Bootstrap | [issue](https://github.com/stegos/stegos/issues/687) | RT |
-| 🔴 Safe storage and retrieval of keys | [issue](https://github.com/stegos/stegos/issues/384) | RT |
+| 🔴 Safe storage and retrieval of keys | [issue](https://github.com/stegos/stegos/issues/384) | DM |
 
 ----------
 
@@ -256,6 +256,7 @@
 | Stabilize Network (Tests && Bug Fixes) | | EC |
 | Service Awards | | ?? |
 | Stress Testing: Multiple Regions | | EC |
+| Research xPIR |  | DM |
 | | | |
 | Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
 ----------
