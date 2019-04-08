@@ -228,7 +228,7 @@
 | | | |
 | ✅ Restaking: BLS signature in StakeUTXO | [issue](https://github.com/stegos/stegos/issues/678) | DM |
 | ✅ Synchronization Status for Bootstrap | [issue](https://github.com/stegos/stegos/issues/687) | RT |
-| 🔴 Safe storage and retrieval of keys | [issue](https://github.com/stegos/stegos/issues/384) | DM |
+| ✅ Key Crypto Primitives | [issue](https://github.com/stegos/stegos/issues/384) | DM |
 
 ----------
 
@@ -242,7 +242,6 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Key Encryption | [link](https://github.com/stegos/stegos/issues/384) | DM |
 | View Changes for Key Blocks 2 | [link](https://github.com/stegos/stegos/issues/666) | VM |
 | Fork Resolution | [link](https://github.com/stegos/stegos/issues/314) | RT |
 | Rollback of Monetary Transactions in Wallet | | RT |
@@ -255,6 +254,7 @@
 | Stabilize Network (Tests && Bug Fixes) | | EC |
 | Service Awards | | ?? |
 | Stress Testing: Multiple Regions | | EC |
+| Key Encryption on the Disk | | ?? |
 | Research xPIR |  | DM |
 | | | |
 | Slashing | | RT |
