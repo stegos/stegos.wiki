@@ -242,32 +242,22 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| View Changes for Key Blocks 2 | [link](https://github.com/stegos/stegos/issues/666) | VM |
-| Rollback of Monetary Transactions in Wallet | | RT |
-| Fork Resolution | [link](https://github.com/stegos/stegos/issues/314) | RT |
-| Stabilize Consensus (Tests && Bug Fixes) | | VM |
 | Key Encryption | [link](https://github.com/stegos/stegos/issues/384) | DM |
-| Stress Testing: Load Generator | | ? |
+| View Changes for Key Blocks 2 | [link](https://github.com/stegos/stegos/issues/666) | VM |
+| Fork Resolution | [link](https://github.com/stegos/stegos/issues/314) | RT |
+| Rollback of Monetary Transactions in Wallet | | RT |
+| Slashing | | ?? |
+| Stabilize Consensus (Tests && Bug Fixes) | | VM |
+| Limit the Number of Outputs in a Block | | RT |
+| Stress Testing: Load Generator | | VM |
 | Determine Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC |
-| Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
-| ValueShuffle: Bots | | ? |
-| ValueShuffle: Multiple Epochs | | ? |
 | DHT Delivery for Unicast | | EC |
 | Integrate HashCash | | EC |
-| Restaking: Multiple PBC Keys | | ?? |
-| Restaking: Re-Stake Transaction | | ?? |
-| ValueShuffle: Redundancy for Facilitators | | ?? |
+| Stabilize Network (Tests && Bug Fixes) | | EC |
 | Service Awards | | ?? |
-| Slashing | | ?? |
-| Stress Testing: Large Number of Nodes | | ?? |
-| Stress Testing: Multiple Regions | | ?? |
-| Stress Testing: Network Messages | | ?? |
-| Persistence for Wallet | | ?? |
-| Proof of UTXO Construction | | ?? |
-| Blockchain Explorer | | ?? |
-| Research Hard-forking | | ?? |
-| Study Merkle Mountaining Ranges | | ?? |
+| Stress Testing: Multiple Regions | | EC |
 | | | |
+| Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
 ----------
 
 ## <a name="sprint15"></a> Sprint 15 - v0.6 - Testnet 6
@@ -280,7 +270,23 @@
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/16)
 
-**To Be Planned**.
+| **TASK**                                       | **ISSUES** | **RESP** |
+| ---------------------------------------------- | ---------- | -------- |
+| Restaking: Multiple PBC Keys | | ?? |
+| Restaking: Re-Stake Transaction | | ?? |
+| ValueShuffle: Bots | | ? |
+| ValueShuffle: Multiple Epochs | | ? |
+| ValueShuffle: Redundancy for Facilitators | | ?? |
+| Stress Testing: Large Number of Nodes | | ?? |
+| Stress Testing: Network Messages | | ?? |
+| Stress Testing: Packet Delay and Loss | | ?? |
+| Persistence for Wallet | | ?? |
+| Proof of UTXO Construction | | ?? |
+| Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
+| | | |
+| Blockchain Explorer | | ?? |
+| Research Hard-forking | | ?? |
+| Study Merkle Mountaining Ranges | | ?? |
 
 ----------
 
