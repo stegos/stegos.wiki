@@ -250,15 +250,18 @@
 | Stress Testing: Load Generator | | ? |
 | Determine Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC |
 | Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
-| ValueShuffle Bots | | ? |
+| ValueShuffle: Bots | | ? |
+| ValueShuffle: Multiple Epochs | | ? |
 | DHT Delivery for Unicast | | EC |
 | Integrate HashCash | | EC |
 | Restaking: Multiple PBC Keys | | ?? |
 | Restaking: Re-Stake Transaction | | ?? |
+| ValueShuffle: Redundancy for Facilitators | | ?? |
 | Service Awards | | ?? |
 | Slashing | | ?? |
 | Stress Testing: Large Number of Nodes | | ?? |
 | Stress Testing: Multiple Regions | | ?? |
+| Stress Testing: Network Messages | | ?? |
 | | | |
 ----------
 
