@@ -14,6 +14,17 @@
 
 ## <a name="wallet_rpc"></a>Wallet RPC
 
+Wallet RPC is an interface.
+
+Any request can return an error:
+
+```
+{
+  "response": "error",
+  "error": "Not enough money."
+}
+```
+
 ### <a name="balance_info"></a> Balance Information
 
 Returns information about current wallet's balance.
@@ -220,6 +231,8 @@ Starts ValueShuffle.
 ```
 
 ## Notifications
+
+Out of band notifications.
 
 ## <a name="balance_changed"></a>Balance Changed
 
