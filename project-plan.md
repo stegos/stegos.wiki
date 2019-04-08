@@ -8,7 +8,7 @@
 | **[Sprint #10](#sprint10)**  | 2019-02-11 - 2019-02-22 | [v0.1 - Testnet 1](https://github.com/stegos/stegos/releases/tag/v0.1) |
 | **[Sprint #11](#sprint11)**  | 2019-02-25 - 2019-03-08 | [v0.2 - Testnet 2](https://github.com/stegos/stegos/releases/tag/v0.2) | 
 | **[Sprint #12](#sprint12)**  | 2019-03-11 - 2019-03-22 | [v0.3 - Testnet 3](https://github.com/stegos/stegos/releases/tag/v0.3) |
-| **[Sprint #13](#sprint13)**  | 2019-03-25 - 2019-04-05 | v0.4 - Testnet 4 |
+| **[Sprint #13](#sprint13)**  | 2019-03-25 - 2019-04-05 | [v0.4 - Testnet 4](https://github.com/stegos/stegos/releases/tag/v0.4) |
 | **[Sprint #14](#sprint14)**  | 2019-04-08 - 2019-04-19 | v0.5 - Testnet 5 |
 | **[Sprint #15](#sprint15)**  | 2019-04-22 - 2019-05-03 | v0.6 - Testnet 6 |
 | **[Sprint #16](#sprint16)**  | 2019-05-06 - 2019-05-17 | v0.7 - Testnet 7 |
@@ -210,23 +210,24 @@
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
 | ✅ Investigate packet loss in libp2p  | [issue](https://github.com/stegos/stegos/issues/665) | EC |
-| ⌛/✅ View Changes for Micro Blocks  | [issue](https://github.com/stegos/stegos/issues/654) | VM |
-| ⌛ View Changes for Key Blocks | [issue](https://github.com/stegos/stegos/issues/666) | VM |
-| ⌛/✅ Determine Epoch Length && Block Time | [issue](https://github.com/stegos/stegos/issues/667) | RT/EC |
+| ✅ View Changes for Micro Blocks  | [issue](https://github.com/stegos/stegos/issues/654) | VM |
+| ✅/🔴 View Changes for Key Blocks | [issue](https://github.com/stegos/stegos/issues/666) | VM |
+| ✅/🔴 Determine Epoch Length && Block Time | [issue](https://github.com/stegos/stegos/issues/667) | RT/EC |
 | ✅ HashCash Algorithm | [issue](https://github.com/stegos/stegos/issues/668) | DM |
 | ✅ RaptorQ Encoder/Decoder | | DM |
-| ⌛ DHT-based routing | | EC |
+| ✅/🔴 DHT-based routing | | EC |
 | 🔴 Real Unicast | [issue](https://github.com/stegos/stegos/issues/427) | EC |
 | ✅ Unicast Messages Encryption | [issue](https://github.com/stegos/stegos/issues/671) | EC |
-| ✅ / 🔴 <s>HTTP</s>WebSocket API for Wallet | [issue](https://github.com/stegos/stegos/issues/46) | RT |
+| ✅ <s>HTTP</s>WebSocket API for Wallet | [issue](https://github.com/stegos/stegos/issues/46) | RT |
 | 🔴 Value Shuffle Bots |  | RT |
 | 🔴 Rollback of Monetary Transactions in Wallet | | RT |
 | 🔴 Multiple Transactions In Row | [issue](https://github.com/stegos/stegos/issues/304) | RT |
 | ✅ Research Restaking | | VL |
 | 🔴 Research Stress Testing | | RT |
-| ✅ Test cases for block validation | [issues](https://github.com/stegos/stegos/issues/394) | RT |
+| ✅ Test cases for block validation | [issue](https://github.com/stegos/stegos/issues/394) | RT |
 | | | |
-| ⌛ Progress Tracking for Bootstrap (needed for Wallet API) | | RT |
+| ✅ Synchronization Status for Bootstrap | [issue](https://github.com/stegos/stegos/issues/687) | RT |
+| 🔴 Safe storage and retrieval of keys | [issue](https://github.com/stegos/stegos/issues/384) | RT |
 
 ----------
 
@@ -240,13 +241,20 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Implement Restaking | | ?? |
-| Safe storage and retrieval of keys | [#384](https://github.com/stegos/stegos/issues/384) | RT |
+| ✅/🔴 View Changes for Key Blocks 2 | [issue](https://github.com/stegos/stegos/issues/666) | VM |
+| Rollback of Monetary Transactions in Wallet | | RT |
+| Fork Resolution | [link](https://github.com/stegos/stegos/issues/314) | RT |
+| Stablize Consensus | | VM |
+| Key Encryption | [link](https://github.com/stegos/stegos/issues/384) | RT |
+| Load Generator | | ? |
+| Determine Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC |
+| Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
+| ValueShuffle Bots | | ? |
+| DHT-based routing | | EC |
+| Real Unicast | [link](https://github.com/stegos/stegos/issues/427) | EC |
 | Integrate HashCash | | ??? |
-| Test Cases for Consensus | | ??? |
-| Stress Testing | | ??? |
-| Encrypt Keys on Disk | [#384](https://github.com/stegos/stegos/issues/384) | ??? |
-| Integration testing via HTTP API + Metrics || ??? |
+| Restaking | | ?? |
+| Service Awards | | ?? |
 | ---------------------------------------------- | ---------- | -------- |
 
 ----------
