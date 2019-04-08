@@ -215,8 +215,8 @@
 | ✅/🔴 Determine Epoch Length && Block Time | [issue](https://github.com/stegos/stegos/issues/667) | RT/EC |
 | ✅ HashCash Algorithm | [issue](https://github.com/stegos/stegos/issues/668) | DM |
 | ✅ RaptorQ Encoder/Decoder | | DM |
-| ✅/🔴 DHT-based routing | | EC |
-| 🔴 Real Unicast | [issue](https://github.com/stegos/stegos/issues/427) | EC |
+| ✅ Kademlia Table && Kademlia Protocol  | | EC |
+| 🔴 DHT Delivery for Unicast | | EC |
 | ✅ Unicast Messages Encryption | [issue](https://github.com/stegos/stegos/issues/671) | EC |
 | ✅ <s>HTTP</s>WebSocket API for Wallet | [issue](https://github.com/stegos/stegos/issues/46) | RT |
 | 🔴 Value Shuffle Bots |  | RT |
@@ -241,18 +241,17 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| ✅/🔴 View Changes for Key Blocks 2 | [issue](https://github.com/stegos/stegos/issues/666) | VM |
+| View Changes for Key Blocks 2 | [issue](https://github.com/stegos/stegos/issues/666) | VM |
 | Rollback of Monetary Transactions in Wallet | | RT |
 | Fork Resolution | [link](https://github.com/stegos/stegos/issues/314) | RT |
 | Stablize Consensus | | VM |
-| Key Encryption | [link](https://github.com/stegos/stegos/issues/384) | RT |
+| Key Encryption | [link](https://github.com/stegos/stegos/issues/384) | DM |
 | Load Generator | | ? |
 | Determine Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC |
 | Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
 | ValueShuffle Bots | | ? |
-| DHT-based routing | | EC |
-| Real Unicast | [link](https://github.com/stegos/stegos/issues/427) | EC |
-| Integrate HashCash | | ??? |
+| DHT Delivery for Unicast | | EC |
+| Integrate HashCash | | EC |
 | Restaking | | ?? |
 | Service Awards | | ?? |
 | ---------------------------------------------- | ---------- | -------- |
