@@ -273,6 +273,7 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
 | Restaking: Multiple PBC Keys | | ?? |
 | Restaking: Re-Stake Transaction | | ?? |
 | ValueShuffle: Bots | | ? |
@@ -284,12 +285,10 @@
 | Persistence for Wallet | | ?? |
 | Proof of UTXO Construction | | ?? |
 | Test cases for block validation | [issue](https://github.com/stegos/stegos/issues/394) | RT |
-| Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
 | | | |
 | Blockchain Explorer | | ?? |
 | Research Hard-forking | | ?? |
-| Study Merkle Mountaining Ranges | | ?? |
-| Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
+| Study Merkle Mountain Ranges | | ?? |
 
 ----------
 
