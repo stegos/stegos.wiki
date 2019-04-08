@@ -226,6 +226,7 @@
 | 🔴 Research Stress Testing | | RT |
 | ✅ Test cases for block validation | [issue](https://github.com/stegos/stegos/issues/394) | RT |
 | | | |
+| ✅ Restaking: BLS signature in StakeUTXO | [issue](https://github.com/stegos/stegos/issues/678) | DM |
 | ✅ Synchronization Status for Bootstrap | [issue](https://github.com/stegos/stegos/issues/687) | RT |
 | 🔴 Safe storage and retrieval of keys | [issue](https://github.com/stegos/stegos/issues/384) | RT |
 
@@ -241,10 +242,10 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| View Changes for Key Blocks 2 | [issue](https://github.com/stegos/stegos/issues/666) | VM |
+| View Changes for Key Blocks 2 | [link](https://github.com/stegos/stegos/issues/666) | VM |
 | Rollback of Monetary Transactions in Wallet | | RT |
 | Fork Resolution | [link](https://github.com/stegos/stegos/issues/314) | RT |
-| Stablize Consensus | | VM |
+| Stabilize Consensus (Tests && Bug Fixes) | | VM |
 | Key Encryption | [link](https://github.com/stegos/stegos/issues/384) | DM |
 | Load Generator | | ? |
 | Determine Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC |
@@ -252,10 +253,10 @@
 | ValueShuffle Bots | | ? |
 | DHT Delivery for Unicast | | EC |
 | Integrate HashCash | | EC |
-| Restaking | | ?? |
+| Restaking: Multiple PBC Keys | | ?? |
+| Restaking: Re-Stake Transaction | | ?? |
 | Service Awards | | ?? |
-| ---------------------------------------------- | ---------- | -------- |
-
+| | | |
 ----------
 
 ## <a name="sprint15"></a> Sprint 15 - v0.6 - Testnet 6
