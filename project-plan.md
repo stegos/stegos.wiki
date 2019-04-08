@@ -224,7 +224,7 @@
 | 🔴 Multiple Transactions In Row | [issue](https://github.com/stegos/stegos/issues/304) | RT |
 | ✅ Research Restaking | | VL |
 | 🔴 Research Stress Testing | | RT |
-| ✅ Test cases for block validation | [issue](https://github.com/stegos/stegos/issues/394) | RT |
+| 🔴 Test cases for block validation | [issue](https://github.com/stegos/stegos/issues/394) | RT |
 | | | |
 | ✅ Restaking: BLS signature in StakeUTXO | [issue](https://github.com/stegos/stegos/issues/678) | DM |
 | ✅ Synchronization Status for Bootstrap | [issue](https://github.com/stegos/stegos/issues/687) | RT |
@@ -282,6 +282,7 @@
 | Stress Testing: Packet Delay and Loss | | ?? |
 | Persistence for Wallet | | ?? |
 | Proof of UTXO Construction | | ?? |
+| Test cases for block validation | [issue](https://github.com/stegos/stegos/issues/394) | RT |
 | Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
 | | | |
 | Blockchain Explorer | | ?? |
