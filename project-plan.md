@@ -246,7 +246,6 @@
 | View Changes for Key Blocks 2 | [link](https://github.com/stegos/stegos/issues/666) | VM |
 | Fork Resolution | [link](https://github.com/stegos/stegos/issues/314) | RT |
 | Rollback of Monetary Transactions in Wallet | | RT |
-| Slashing | | ?? |
 | Stabilize Consensus (Tests && Bug Fixes) | | VM |
 | Limit the Number of Outputs in a Block | | RT |
 | Stress Testing: Load Generator | | VM |
@@ -258,7 +257,8 @@
 | Stress Testing: Multiple Regions | | EC |
 | Research xPIR |  | DM |
 | | | |
-| Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
+| Slashing | | RT |
+
 ----------
 
 ## <a name="sprint15"></a> Sprint 15 - v0.6 - Testnet 6
@@ -289,6 +289,7 @@
 | Blockchain Explorer | | ?? |
 | Research Hard-forking | | ?? |
 | Study Merkle Mountaining Ranges | | ?? |
+| Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
 
 ----------
 
