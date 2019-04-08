@@ -247,7 +247,7 @@
 | Fork Resolution | [link](https://github.com/stegos/stegos/issues/314) | RT |
 | Stabilize Consensus (Tests && Bug Fixes) | | VM |
 | Key Encryption | [link](https://github.com/stegos/stegos/issues/384) | DM |
-| Load Generator | | ? |
+| Stress Testing: Load Generator | | ? |
 | Determine Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC |
 | Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
 | ValueShuffle Bots | | ? |
@@ -256,6 +256,9 @@
 | Restaking: Multiple PBC Keys | | ?? |
 | Restaking: Re-Stake Transaction | | ?? |
 | Service Awards | | ?? |
+| Slashing | | ?? |
+| Stress Testing: Large Number of Nodes | | ?? |
+| Stress Testing: Multiple Regions | | ?? |
 | | | |
 ----------
 
