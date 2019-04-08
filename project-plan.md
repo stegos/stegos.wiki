@@ -262,6 +262,11 @@
 | Stress Testing: Large Number of Nodes | | ?? |
 | Stress Testing: Multiple Regions | | ?? |
 | Stress Testing: Network Messages | | ?? |
+| Persistence for Wallet | | ?? |
+| Proof of UTXO Construction | | ?? |
+| Blockchain Explorer | | ?? |
+| Research Hard-forking | | ?? |
+| Study Merkle Mountaining Ranges | | ?? |
 | | | |
 ----------
 
