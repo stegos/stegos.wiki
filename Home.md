@@ -13,5 +13,5 @@
 * [Stegos Project Plan](project-plan)
    * [Previous Release](https://github.com/stegos/stegos/wiki/project-plan#sprint12)
    * [Upcoming Release](https://github.com/stegos/stegos/wiki/project-plan#sprint13)
-
+* [API Documentation](WebSocket-API)
 * Blog post drafts
