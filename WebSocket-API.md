@@ -11,10 +11,13 @@
 * <a href="#wallet_notifications">Wallet Notifications</a>
   - <a href="#balance_changed">Balance Changed</a>
   - <a href="#payment_received">Payment Received</a>
+* <a href="#node_rpc">Node RPC</a>
+  - <a href="#escrow_info">Information about stakes</a>
+  - <a href="#election_info">Election Info</a>
 
-## <a name="wallet_rpc"></a>Wallet RPC
+## <a name="wallet_rpc"> Wallet RPC
 
-Wallet RPC is an interface.
+Wallet RPC is a synchronous interface.
 
 Any request can return an error:
 
@@ -251,5 +254,95 @@ Out of band notifications.
   "notification": "payment_received",
   "amount": 10,
   "comment": ""
+}
+```
+
+## <a name="node_rpc"> Node RPC
+
+### <a name="escrow_info"></a> Information about stakes
+
+**Request:**
+
+```
+{
+  "request": "escrow_info"
+}
+```
+
+**Response:**
+
+```
+{
+  "response": "escrow_info",
+  "validators": [
+    {
+      "network_pkey": "28a7af688baca1132a5a5b9783b550d7407f411842f04d339338b1dca32bfa54a8d761562a29a3b84ce7274631f13c97d9e906180339d39807fe86058c5f77d901",
+      "total": 1000,
+      "stakes": [
+        {
+          "output_hash": "04310e00404583a42fc8a87de3c6af95539072462050f5ab490e49685847bbab",
+          "bonding_timestamp": 1554389106145,
+          "amount": 1000
+        }
+      ]
+    },
+    {
+      "network_pkey": "6184153c3744d3d093afbf3170bcb130d1f2eaeedc3f608cf95c3d799c9cb761aa507b7cc27e4299b856ea04b993dabc92e02bc3ee2f833dc271fea9d1364f0f01",
+      "total": 1000,
+      "stakes": [
+        {
+          "output_hash": "2cb133d0ba769eae0a67ee4266ef17aaeacd80b68ce8234e532841760fbf4aca",
+          "bonding_timestamp": 1554389106145,
+          "amount": 1000
+        }
+      ]
+    },
+    {
+      "network_pkey": "d72b0d2a1d94f2a454bb59fe651d94732870ec9790b3e67c161c317d6c84d520b0c5dc9897cfc91409f272d4c6a929b5ae736bcf7de89843e51440c8359c550d01",
+      "total": 1000,
+      "stakes": [
+        {
+          "output_hash": "74574f1d092b3172d90a3f6f40c9828a202a69c274a66bb5ba42d234b45dd0f1",
+          "bonding_timestamp": 1554389106145,
+          "amount": 1000
+        }
+      ]
+    },
+    {
+      "network_pkey": "19203134de68089864d5a5c421f340d02a0f68816c3204836d4fbd019a4dac62d4311ca4f947e4f1603f43f5fa861d6f3c948c95ab0956e222b12294a97caca600",
+      "total": 1000,
+      "stakes": [
+        {
+          "output_hash": "1da1e6eca013e67b69e7f4b5a56ecd4e984cf7524667a71961297a8d9fd84d65",
+          "bonding_timestamp": 1554389106145,
+          "amount": 1000
+        }
+      ]
+    }
+  ]
+}
+```
+
+### <a name="election_info"></a> Election Status
+
+**Request:**
+
+```
+{
+  "request": "election_info"
+}
+```
+
+**Response:**
+
+```
+{
+  "response": "election_info",
+  "height": 2,
+  "view_change": 0,
+  "slots_count": 1000,
+  "last_leader": null,
+  "current_leader": "6184153c3744d3d093afbf3170bcb130d1f2eaeedc3f608cf95c3d799c9cb761aa507b7cc27e4299b856ea04b993dabc92e02bc3ee2f833dc271fea9d1364f0f01",
+  "next_leader": "d72b0d2a1d94f2a454bb59fe651d94732870ec9790b3e67c161c317d6c84d520b0c5dc9897cfc91409f272d4c6a929b5ae736bcf7de89843e51440c8359c550d01"
 }
 ```
