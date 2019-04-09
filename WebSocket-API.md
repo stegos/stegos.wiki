@@ -28,6 +28,16 @@ Any request can return an error:
 }
 ```
 
+All requests supports an opaque `id` field which can be used to match responses with requests:
+
+```
+{"request": "balance_info"}
+{"response":"balance_info","balance":999996000}
+
+{"request": "balance_info", "id": 2}
+{"response":"balance_info","balance":999996000,"id":2}
+```
+
 ### <a name="balance_info"></a> Balance Information
 
 Returns information about current wallet's balance.
