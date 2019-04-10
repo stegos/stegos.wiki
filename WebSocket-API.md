@@ -14,6 +14,9 @@
 * <a href="#node_rpc">Node RPC</a>
   - <a href="#escrow_info">Information about stakes</a>
   - <a href="#election_info">Election Info</a>
+* <a href="#node_notifications">Node Notifications</a>
+  - <a href="#block_added">BlockAdded</a>
+  - <a href="#epoch_changed">EpochChanged</a>
 
 ## <a name="wallet_rpc"> Wallet RPC
 
@@ -243,7 +246,7 @@ Starts ValueShuffle.
 }
 ```
 
-## Notifications
+## <a name="wallet_notifications"></a> Wallet Notifications
 
 Out of band notifications.
 
@@ -356,3 +359,99 @@ Out of band notifications.
   "next_leader": "d72b0d2a1d94f2a454bb59fe651d94732870ec9790b3e67c161c317d6c84d520b0c5dc9897cfc91409f272d4c6a929b5ae736bcf7de89843e51440c8359c550d01"
 }
 ```
+
+## <a name="node_notifications">Node Notifications
+
+## <a name="block_added"></a>Block Added
+
+```
+{
+  "notification": "block_added",
+  "height": 16,
+  "hash": "78fcadf1cc43716f4ec118d1b995c040d0f39c4f42497ef6be0326f655620d9f",
+  "lag": 165149046,
+  "view_change": 4,
+  "local_timestamp": 1554906447917,
+  "remote_timestamp": 1554741298871,
+  "synchronized": false,
+  "epoch": 4
+}
+```
+
+## <a name="epoch_changed"></a>Epoch Changed
+
+```
+{
+  "notification": "epoch_changed",
+  "epoch": 1,
+  "facilitator": "5e15e449ba6477d3156756c9f7bed90c19ace6c6402fee42d79071de1a40087b016f3a69000ab2123301da3215b00b9807e0ab055f6365bb2c1acf4adf00eeed00",
+  "validators": [
+    [
+      "07f6e7ce438aae21464ea0eb186b9b7432646c58e3c7aa236ad431503bbffd42dcece56f184c19c124da148e8d90e5e3132a0f0c324019ee4dab6b9111a658f800",
+      62
+    ],
+    [
+      "0a6d3676c60c57ad1e46bdfe669a0742f931f6b283b7809dd3b4ab7e371ddbd23e5dc3977d7fe25b4dbe6ba89a22cbfb6c7209a3a39de3f2434bc0095f7a8f5f00",
+      61
+    ],
+    [
+      "184f405517ffbec73b4face04912d685ecde28f6ba8f0984c66dd8488cbba37a99b900ef0783750ba4df07a113a8a29efd16c10611e9239c0402339cd92e1ce501",
+      62
+    ],
+    [
+      "241ada236c3d9d492fe761be6e8f44dea169892a709480095580aab579b91b7a8d51f220c67c4ac5ae9f9fcbb695f4b31e2db9af7a1c77d01685bdfd5ca601bb01",
+      67
+    ],
+    [
+      "2df3a611ed0bd83c198bbbc6b0de443f63083686087c3b3b56a542e32d23fbfb73cfa718647c23f38ac6ddb70380cd7c0665f5eab4e14313cb5e99fa376d37eb00",
+      62
+    ],
+    [
+      "408f41bb134d5e9b29f26d518476daad2ebc29c87c650efdafec096466987378a2ce9ee647a1a49cd3ec23d0e8bc7a809de662b4e17ceb62c6137ddf376fed8f01",
+      65
+    ],
+    [
+      "417c07d0c7e8ea3d6e31668231a723d96755b67c227b03a4147b684a8c2c3c96aad8a5c53dca204ad3dcda7cbe7a57141e2c6a4629b646af77f3d6f7ec358fa800",
+      67
+    ],
+    [
+      "5a613d0c5986b9382f9e8a82a21b43cc87745b8b83f759fc8e6d7e315602eda3de60a3dd903b310a6848263af9c62e0ec12eb458a10779a5ac733aea1877510800",
+      55
+    ],
+    [
+      "5e15e449ba6477d3156756c9f7bed90c19ace6c6402fee42d79071de1a40087b016f3a69000ab2123301da3215b00b9807e0ab055f6365bb2c1acf4adf00eeed00",
+      63
+    ],
+    [
+      "750e9d7a88bc4569a6cea52f2e319a46ea2f2e35c6aa486ce4f16aa870a8e06219ce05876f71b4e63f6870fc06a54189b6015f434c0af8666c5e6f7f79006d1700",
+      71
+    ],
+    [
+      "9e69d781072d351789c0ecec09965404700d0bef7a1f1f3c66815c0f54710c2e23e31fc0b6cafbf4108eb3fc1ed0cdceea15e38d7401b1c2c1d963059ad06b4000",
+      72
+    ],
+    [
+      "a70cb58e99ca4b5d2698328e16cc959dc112741c964048c4de24b108fbe40b955b2a0adf511e1cab4405f8510888d523c32f21c92b36c5435f07b08a47a0bb8700",
+      52
+    ],
+    [
+      "af65760b517c3d2ec5186562e2cb6cab6c71ae7253847fffe35080d0fb2ed8226115d5bc284b9116bf5622032e41f53d6dc4935f87023754c183625e5f5bfa3801",
+      66
+    ],
+    [
+      "ca1ee5bd62ef54d57e805182d501da8c1769dbfaea08a02d0816025de1fc7b27a65aca6da58595369cd1259c69a38dd39cbf175c563f3bb86322093266ea6cea01",
+      62
+    ],
+    [
+      "d2c52435fb6c11617c89113f44a5905fa47b6f2a6e5f1b94b7f6c5e74f1d0f1c0a60b651bd1e3bc30d6a0f087b205e4ade65858c1072f219c7759300d742f1fa01",
+      54
+    ],
+    [
+      "f015b59dac6c89f60c80bf61c5ed55a92b1ab68eb0c9affc9db3ca609f4b8bbdccff7c55ca9efaaf7b6e535587ed558b7c2162289c3f48943d51b6f65b5c062a01",
+      59
+    ]
+  ]
+}
+```
+
+
