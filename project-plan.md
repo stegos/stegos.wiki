@@ -243,13 +243,14 @@
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
 | View Changes for Key Blocks 2 | [link](https://github.com/stegos/stegos/issues/666) | VM |
+| ✅ WebSocket API for Wallet (Extensions) | | RT |
 | Fork Resolution | [link](https://github.com/stegos/stegos/issues/314) | RT |
 | Rollback of Monetary Transactions in Wallet | | RT |
 | Stabilize Consensus (Tests && Bug Fixes) | | VM |
 | Limit the Number of Outputs in a Block | | RT |
 | Stress Testing: Load Generator | | VM |
 | Determine Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC |
-| DHT Delivery for Unicast | | EC |
+| ✅ DHT Delivery for Unicast | | EC |
 | Integrate HashCash | | EC |
 | Stabilize Network (Tests && Bug Fixes) | | EC |
 | Service Awards | | ?? |
