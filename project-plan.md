@@ -304,7 +304,9 @@
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/17)
 
-**To Be Planned**.
+| **TASK**                                       | **ISSUES** | **RESP** |
+| ---------------------------------------------- | ---------- | -------- |
+| Add LRU cache for unpacked blocks | [link](https://github.com/stegos/stegos/issues/764) |  |
 
 ----------
 
