@@ -258,6 +258,7 @@
 | Key Encryption on the Disk | | ?? |
 | Research xPIR |  | DM |
 | | | |
+| Split 1 STG to 1_000_000 Units (Satoshi) | [link](https://github.com/stegos/stegos/issues/763) | RT |
 | Slashing | | RT |
 
 ----------
