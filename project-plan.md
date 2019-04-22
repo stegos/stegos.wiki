@@ -242,24 +242,24 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| View Changes for Key Blocks 2 | [link](https://github.com/stegos/stegos/issues/666) | VM |
+| ✅ View Changes for Key Blocks 2 | [link](https://github.com/stegos/stegos/issues/666) | VM |
 | ✅ WebSocket API for Wallet (Extensions) | | RT |
-| Fork Resolution | [link](https://github.com/stegos/stegos/issues/314) | RT |
-| Rollback of Monetary Transactions in Wallet | | RT |
-| Stabilize Consensus (Tests && Bug Fixes) | | VM |
-| Limit the Number of Outputs in a Block | | RT |
-| Stress Testing: Load Generator | | VM |
-| Determine Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC |
+| ✅ Fork Resolution | [link](https://github.com/stegos/stegos/issues/314) | RT |
+| ✅ Rollback of Monetary Transactions in Wallet | | RT |
+| ✅ Stabilize Consensus (Tests && Bug Fixes) | | VM |
+| 🔴 Limit the Number of Outputs in a Block | | RT |
+| ✅/🔴 Stress Testing: Load Generator | | VM |
+| 🔴 Determine Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC |
 | ✅ DHT Delivery for Unicast | | EC |
-| Integrate HashCash | | EC |
-| Stabilize Network (Tests && Bug Fixes) | | EC |
-| Service Awards | | ?? |
-| Stress Testing: Multiple Regions | | EC |
-| Key Encryption on the Disk | | ?? |
-| Research xPIR |  | DM |
+| ✅/🔴 Integrate HashCash | | EC |
+| 🔴 Stabilize Network (Tests && Bug Fixes) | | EC |
+| 🔴 Service Awards | | ?? |
+| 🔴 Stress Testing: Multiple Regions | | EC |
+| 🔴 Key Encryption on the Disk | | ?? |
+| ✅ Research xPIR |  | DM |
 | | | |
-| Split 1 STG to 1_000_000 Units (Satoshi) | [link](https://github.com/stegos/stegos/issues/763) | RT |
-| Slashing | | RT |
+| 🔴 Split 1 STG to 1_000_000 Units (Satoshi) | [link](https://github.com/stegos/stegos/issues/763) | RT |
+| 🔴 Slashing | | RT |
 
 ----------
 
@@ -275,22 +275,31 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| Split 1 STG to 1_000_000 Units (microSTG) | [link](https://github.com/stegos/stegos/issues/763) | RT |
+| Service Awards | | VM |
+| Slashing | | RT |
+| Integrate HashCash | | EC |
+| Restaking: Multiple PBC Keys | | RT |
+| Restaking: Re-Stake Transaction | | RT |
+| Key Encryption on the Disk | | RT |
 | Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
-| Restaking: Multiple PBC Keys | | ?? |
-| Restaking: Re-Stake Transaction | | ?? |
-| ValueShuffle: Bots | | ? |
-| ValueShuffle: Multiple Epochs | | ? |
-| ValueShuffle: Redundancy for Facilitators | | ?? |
-| Stress Testing: Large Number of Nodes | | ?? |
-| Stress Testing: Network Messages | | ?? |
-| Stress Testing: Packet Delay and Loss | | ?? |
-| Persistence for Wallet | | ?? |
-| Proof of UTXO Construction | | ?? |
-| Test cases for block validation | [issue](https://github.com/stegos/stegos/issues/394) | RT |
+| Stress Testing: Load Generator | | VM |
+| ValueShuffle: Bots | | VM |
+| Blockchain Constants: Number of Outputs in a Block | | RT |
+| Blockchain Constants: Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC 
+| ValueShuffle: Multiple Epochs | | VM |
+| Stabilize Network (Tests && Bug Fixes) | | EC |
+| Stress Testing: Large Number of Nodes | | EC |
+| Stress Testing: Network Messages | | EC |
+| Stress Testing: Packet Delay and Loss | | EC |
+| Stress Testing: Multiple Regions | | EC |
+| Proof of UTXO Construction | | RT |
 | | | |
+| Research Node Auto-update and Hard-forking | | VL |
+| Study Merkle Mountain Ranges | | VL |
+| Persistence for Wallet | | RT |
+| ValueShuffle: Redundancy for Facilitators | | ?? |
 | Blockchain Explorer | | ?? |
-| Research Hard-forking | | ?? |
-| Study Merkle Mountain Ranges | | ?? |
 
 ----------
 
@@ -306,6 +315,7 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| DDoS Protection | | EC |
 | Add LRU cache for unpacked blocks | [link](https://github.com/stegos/stegos/issues/764) |  |
 
 ----------
