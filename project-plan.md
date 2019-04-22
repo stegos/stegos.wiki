@@ -258,7 +258,7 @@
 | 🔴 Key Encryption on the Disk | | ?? |
 | ✅ Research xPIR |  | DM |
 | | | |
-| 🔴 Split 1 STG to 1_000_000 Units (Satoshi) | [link](https://github.com/stegos/stegos/issues/763) | RT |
+| ✅/🔴 Split 1 STG to 1_000_000 Units (Satoshi) | [link](https://github.com/stegos/stegos/issues/763) | RT |
 | 🔴 Slashing | | RT |
 
 ----------
@@ -277,17 +277,17 @@
 | ---------------------------------------------- | ---------- | -------- |
 | Split 1 STG to 1_000_000 Units (microSTG) | [link](https://github.com/stegos/stegos/issues/763) | RT |
 | Service Awards | | VM |
-| Slashing | | RT |
+| Slashing | | VM |
 | Integrate HashCash | | EC |
 | Restaking: Multiple PBC Keys | | RT |
 | Restaking: Re-Stake Transaction | | RT |
 | Key Encryption on the Disk | | RT |
 | Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
 | Stress Testing: Load Generator | | VM |
-| ValueShuffle: Bots | | VM |
+| ValueShuffle: Bots | | VM or RT |
 | Blockchain Constants: Number of Outputs in a Block | | RT |
 | Blockchain Constants: Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC 
-| ValueShuffle: Multiple Epochs | | VM |
+| ValueShuffle: Multiple Epochs | | VM or RT |
 | Stabilize Network (Tests && Bug Fixes) | | EC |
 | Stress Testing: Large Number of Nodes | | EC |
 | Stress Testing: Network Messages | | EC |
