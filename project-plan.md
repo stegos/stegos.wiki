@@ -288,7 +288,6 @@
 | Blockchain Constants: Number of Outputs in a Block | | RT |
 | Blockchain Constants: Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC 
 | ValueShuffle: Multiple Epochs | | VM or RT |
-| Stabilize Network (Tests && Bug Fixes) | | EC |
 | Stress Testing: Large Number of Nodes | | EC |
 | Stress Testing: Network Messages | | EC |
 | Stress Testing: Packet Delay and Loss | | EC |
