@@ -252,7 +252,7 @@
 | 🔴 Determine Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC |
 | ✅ DHT Delivery for Unicast | | EC |
 | ✅/🔴 Integrate HashCash | | EC |
-| 🔴 Stabilize Network (Tests && Bug Fixes) | | EC |
+| ✅ Stabilize Network (Tests && Bug Fixes) | | EC |
 | 🔴 Service Awards | | ?? |
 | 🔴 Stress Testing: Multiple Regions | | EC |
 | 🔴 Key Encryption on the Disk | | ?? |
