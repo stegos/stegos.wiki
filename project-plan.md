@@ -9,7 +9,7 @@
 | **[Sprint #11](#sprint11)**  | 2019-02-25 - 2019-03-08 | [v0.2 - Testnet 2](https://github.com/stegos/stegos/releases/tag/v0.2) | 
 | **[Sprint #12](#sprint12)**  | 2019-03-11 - 2019-03-22 | [v0.3 - Testnet 3](https://github.com/stegos/stegos/releases/tag/v0.3) |
 | **[Sprint #13](#sprint13)**  | 2019-03-25 - 2019-04-05 | [v0.4 - Testnet 4](https://github.com/stegos/stegos/releases/tag/v0.4) |
-| **[Sprint #14](#sprint14)**  | 2019-04-08 - 2019-04-19 | v0.5 - Testnet 5 |
+| **[Sprint #14](#sprint14)**  | 2019-04-08 - 2019-04-19 |  [v0.5 - Testnet 5](https://github.com/stegos/stegos/releases/tag/v0.5) |
 | **[Sprint #15](#sprint15)**  | 2019-04-22 - 2019-05-03 | v0.6 - Testnet 6 |
 | **[Sprint #16](#sprint16)**  | 2019-05-06 - 2019-05-17 | v0.7 - Testnet 7 |
 | **[Sprint #17](#sprint17)**  | 2019-05-20 - 2019-05-31 | v1.0 - Mainnet 1 |
@@ -203,7 +203,7 @@
 
 🗓️ 2019-03-25 - 2019-04-05
 
-🏷️ v0.4 - Testnet 4
+🏷️ [v0.4 - Testnet 4](https://github.com/stegos/stegos/releases/tag/v0.4)
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/14)
 
@@ -236,7 +236,7 @@
 
 🗓️ 2019-04-08 - 2019-04-19
 
-🏷️ v0.5 - Testnet 5
+🏷️ [v0.5 - Testnet 5](https://github.com/stegos/stegos/releases/tag/v0.5)
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/15)
 
@@ -275,7 +275,7 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Split 1 STG to 1_000_000 Units (microSTG) | [link](https://github.com/stegos/stegos/issues/763) | RT |
+| ✅ Split 1 STG to 1_000_000 Units (microSTG) | [link](https://github.com/stegos/stegos/issues/763) | RT |
 | Service Awards | | VM |
 | Slashing | | VM |
 | Integrate HashCash | | EC |
