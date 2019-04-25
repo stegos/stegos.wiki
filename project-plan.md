@@ -279,11 +279,12 @@
 | Service Awards | | VM |
 | Slashing | | VM |
 | Integrate HashCash | | EC |
-| Restaking: Multiple PBC Keys | | RT |
+| ✅ Restaking: Multiple PBC Keys | | RT |
 | Restaking: Re-Stake Transaction | | RT |
-| Key Encryption on the Disk | | RT |
+| ✅ Key Encryption on the Disk | | RT |
+| Wallet Recovery | | RT |
 | Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
-| Stress Testing: Load Generator | | VM |
+| ✅ Stress Testing: Load Generator | | VM |
 | ValueShuffle: Bots | | VM or RT |
 | Blockchain Constants: Number of Outputs in a Block | | RT |
 | Blockchain Constants: Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC 
