@@ -278,15 +278,15 @@
 | ✅ Split 1 STG to 1_000_000 Units (microSTG) | [link](https://github.com/stegos/stegos/issues/763) | RT |
 | Service Awards | | VM |
 | Slashing | | VM |
-| Integrate HashCash | | EC |
+| ✅ Integrate HashCash | | EC |
 | ✅ Restaking: Multiple PBC Keys | | RT |
 | Restaking: Re-Stake Transaction | | RT |
 | ✅ Key Encryption on the Disk | | RT |
-| Wallet Recovery | | RT |
+| ✅ Wallet Recovery | | RT |
 | Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
 | ✅ Stress Testing: Load Generator | | VM |
 | ValueShuffle: Bots | | VM or RT |
-| Blockchain Constants: Number of Outputs in a Block | | RT |
+| ✅ Blockchain Constants: Number of Outputs in a Block | | RT |
 | Blockchain Constants: Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC 
 | ValueShuffle: Multiple Epochs | | VM or RT |
 | Stress Testing: Large Number of Nodes | | EC |
