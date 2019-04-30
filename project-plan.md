@@ -279,7 +279,7 @@
 | Service Awards | | VM |
 | Slashing | | VM |
 | ✅ Integrate HashCash | | EC |
-| ✅ Restaking: Multiple PBC Keys | | RT |
+| ✅/🔴 Restaking: Multiple PBC Keys | | RT |
 | Restaking: Re-Stake Transaction | | RT |
 | ✅ Key Encryption on the Disk | | RT |
 | ✅ Wallet Recovery | | RT |
@@ -316,6 +316,7 @@
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
 | DDoS Protection | | EC |
+| UTXO Locking | | RT |
 | Add LRU cache for unpacked blocks | [link](https://github.com/stegos/stegos/issues/764) |  |
 
 ----------
