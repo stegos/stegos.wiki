@@ -6,6 +6,10 @@
   - [How does the funding work with Stegos?](#how-does-the-funding-work-with-stegos)
   - [What is Stego's Monetary Policy?](#what-is-stego's-monetary-policy)
   - [Who is the team behind Stegos?](#who-is-the-team-behind-stegos)
+  - [What is Stegos' Funding?](#what-is-stegos'-funding)
+  - [How does Stegos protect your identity?](#how-does-stegos-protect-your-identity)
+  - [Does Stegos have on-chain privacy app store?](#does-stegos-have-on-chain-privacy-app-store)
+  - [Is there a private communication integrated within the Stegos app?](#is-there-a-private-communication-integrated-within-the-stegos-app)
 
 - [Token](#token)
   - [Will tokens be distributed to investors after mainnet or before?](#will-tokens-be-distributed-to-investors-after-mainnet-or-before)
@@ -45,6 +49,37 @@ Stegos will generate a pre-mine of 1 billion STG tokens. Up to 51.25% of the STG
 ## What is Stego's Monetary Policy?
 
 The STG token emission will start at 14% during the first 4 years and halve every 4 years thereafter.
+
+## Who is the team behind Stegos?
+
+The Stegos team doesn't just bring blockchain experience to the table (although we have plenty of that, too). With backgrounds in finance, aerospace, and cryptography, the team has a breadth of experience in applying technology to some of the most sensitive challenges facing society. ​​You want to know more about the team? Check them out here: https://github.com/stegos/stegos/wiki/Whitepaper-EN#team
+
+## What is Stegos' Funding?
+
+Stegos will generate a pre-mine of 1 billion STG tokens. Up to 51.25% of the STG pre-mine may be privately sold to high net-worth individuals and companies to reach a maximum of $30 million. Stegos has already raised $15 million of this target in 2018. Once the mainnet is launched, STG tokens will be sold directly to the general public using the built-in DEX.
+
+## How does Stegos protect your identity?
+
+Stegos creates cutting-edge technology to keep your secrets safe so you feel empowered and secure.
+- Stegos uses stealth addresses and payments to a public key are cloaked with two random values
+- It is impossible to link payments to someone by analyzing the blockchain
+- Stegos uses the UTXO model, where each UTXO is best understood as a coin
+- It's wallet addresses can be used as an identifier or avatar for the purposes of messaging or building a reputation or social score
+
+## Does Stegos have on-chain privacy app store?
+
+Yes. Stegos has on-chain privacy app store, where details of the apps are stored on the Stegos blockchain itself. 
+- The apps themselves must naturally be stored off chain to avoid compromising the compact nature of the Stegos chain
+- Each privacy app must create a manifest which includes a description of the app, the URL used to download it and a hash of the app bundle
+- The app bundles are signed with the developers’ public key, which allows users to leave on-chain app reviews to rank individual apps and developers
+
+## Is there a private communication integrated within the Stegos app?
+
+Yes. Private communication integrated within the Stegos app
+- Users use their public keys as an identifier, safe in the knowledge that this can be exposed without revealing any links to other users or transactions.
+- Messages are transmitted via the fast message bus, ensuring that messages are received almost instantly.
+- Users can send a QR code via private chat to initiate an STG transaction. It is also possible to create chat groups and invite people to chats via QR codes
+
 
 # Token
 
