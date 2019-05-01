@@ -10,6 +10,7 @@
   - [How does Stegos protect your identity?](#how-does-stegos-protect-your-identity)
   - [Does Stegos have on-chain privacy app store?](#does-stegos-have-on-chain-privacy-app-store)
   - [Is there a private communication integrated within the Stegos app?](#is-there-a-private-communication-integrated-within-the-stegos-app)
+  - [How can we be sure that our transactions in Stegos are unlinkable, untraceable, and completely confidential?](#how-can-we-be-sure-that-our-transactions-in-stegos-are-unlinkable,-untraceable,-and-completely-confidential)
 
 - [Token](#token)
   - [Will tokens be distributed to investors after mainnet or before?](#will-tokens-be-distributed-to-investors-after-mainnet-or-before)
@@ -80,6 +81,9 @@ Yes. Private communication integrated within the Stegos app
 - Messages are transmitted via the fast message bus, ensuring that messages are received almost instantly.
 - Users can send a QR code via private chat to initiate an STG transaction. It is also possible to create chat groups and invite people to chats via QR codes
 
+## How can we be sure that our transactions in Stegos are unlinkable, untraceable, and completely confidential?
+
+Zero-knowledge proofs are the Stegos privacy pillar. Stegos uses zero-knowledge proofs to ensure transaction amounts, among other things, are not visible in the public ledger. For example, although blockchain addresses are represented by random strings, it is currently possible for mapping software to crawl Bitcoin’s ledger for spent and unspent (UTXO) coins, to identify the transactions of a single private key and determine a holder’s total wealth in Bitcoin. ​​ ​​ While non-interactive zero-knowledge proofs do not prevent such transaction graph analyses, they prevent the tracing party from seeing the amounts being transferred. All amounts in Stegos are hidden using cryptographic commitments (Pedersen commitments) and zero-knowledge range proofs (Bulletproofs). Validator stakes and transaction fees are the only exception since these must be visible for blockchain validation to work.
 
 # Token
 
