@@ -4,30 +4,30 @@
   - [What is Stegos?](#what-is-stegos)
   - [What are the slashing rules?](#what-are-the-slashing-rules)
   - [How does the funding work with Stegos?](#how-does-the-funding-work-with-stegos)
-  - [What is Stego's Monetary Policy?](#what-is-stego's-monetary-policy)
+  - [What is Stegos' Monetary Policy?](#what-is-stegos-monetary-policy)
   - [Who is the team behind Stegos?](#who-is-the-team-behind-stegos)
-  - [What is Stegos' Funding?](#what-is-stegos'-funding)
+  - [What is Stegos' Funding?](#what-is-stegos-funding)
   - [How does Stegos protect your identity?](#how-does-stegos-protect-your-identity)
   - [Does Stegos have on-chain privacy app store?](#does-stegos-have-on-chain-privacy-app-store)
   - [Is there a private communication integrated within the Stegos app?](#is-there-a-private-communication-integrated-within-the-stegos-app)
-  - [How can we be sure that our transactions in Stegos are unlinkable, untraceable, and completely confidential?](#how-can-we-be-sure-that-our-transactions-in-stegos-are-unlinkable,-untraceable,-and-completely-confidential)
+  - [How can we be sure that our transactions in Stegos are unlinkable, untraceable, and completely confidential?](#how-can-we-be-sure-that-our-transactions-in-stegos-are-unlinkable-untraceable-and-completely-confidential)
 
 - [Token](#token)
   - [Will tokens be distributed to investors after mainnet or before?](#will-tokens-be-distributed-to-investors-after-mainnet-or-before)
   - [What is your ticker name?](#what-is-your-ticker-name)
-  - [What is Stego’s Total Emission?](#what-is-stego's-total-emission)
+  - [What is Stegos' Total Emission?](#what-is-stegos-total-emission)
   - [What is the Total Tokens for Sale?](#what-is-the-total-tokens-for-sale)
-  - [What other projects do you do to decouple the ownership of the actual tokens separate to staking management so if your VPS gets hacked, the hacker can’t actually get to the tokens?](#what-other-projects-do-you-do-to-decouple-the-ownership-of-the-actual-tokens-separate-to-staking-management-so-if-your-vps-gets-hacked,-the-hacker-can’t-actually-get-to-the-tokens)
+  - [What other projects do you do to decouple the ownership of the actual tokens separate to staking management so if your VPS gets hacked, the hacker can’t actually get to the tokens?](#what-other-projects-do-you-do-to-decouple-the-ownership-of-the-actual-tokens-separate-to-staking-management-so-if-your-vps-gets-hacked-the-hacker-can’t-actually-get-to-the-tokens)
   - [What is the Total Distribution?](#what-is-the-total-distribution)
 
 - [Wallet](#wallet)
-  - [What's the process for creating a wallet and getting the tokens?](#what's-the-process-for-creating-a-wallet-and-getting-the-tokens)
-  - [What is the difference between re-staking (with validator keys) vs staking (with wallet keys)?](#what-is-the-difference-between-re-staking-(with-validator-keys)-vs-staking-(with-wallet-keys))
+  - [What's the process for creating a wallet and getting the tokens?](#whats-the-process-for-creating-a-wallet-and-getting-the-tokens)
+  - [What is the difference between re-staking (with validator keys) vs staking (with wallet keys)?](#what-is-the-difference-between-re-staking-with-validator-keys-vs-staking-with-wallet-keys)
   - [Can you not sign a special transaction from a cold wallet then use that to start up your node on the server?](#can-you-not-sign-a-special-transaction-from-a-cold-wallet-then-use-that-to-start-up-your-node-on-the-server)
   - [If a node goes accidentally offline for a bit what then happens?](#if-a-node-goes-accidentally-offline-for-a-bit-what-then-happens)
 
 - [IEO](#ieo)
-  - [How is it that the IEO price is way below what presale price was? Is that fair for those who went through all the rebrands?](#how-is-it-that-the-IEO-price-is-way-below-what-presale-price-was?-is-that-fair-for-those-who-went-through-all-the-rebrands)
+  - [How is it that the IEO price is way below what presale price was? Is that fair for those who went through all the rebrands?](#how-is-it-that-the-ieo-price-is-way-below-what-presale-price-was-is-that-fair-for-those-who-went-through-all-the-rebrands)
 
 - [Mainnet](#mainnet)
   - [Will pruning or non payment transactions such as messaging even be in mainnet?
@@ -47,7 +47,7 @@ You get slashed for creating forks, invalid blocks and transactions, basically. 
 
 Stegos will generate a pre-mine of 1 billion STG tokens. Up to 51.25% of the STG pre-mine may be privately sold to high net-worth individuals and companies to reach a maximum of $30 million. Stegos has already raised $15 million of this target in 2018. Once the mainnet is launched, STG tokens will be sold directly to the general public using the built-in DEX.
 
-## What is Stego's Monetary Policy?
+## What is Stegos' Monetary Policy?
 
 The STG token emission will start at 14% during the first 4 years and halve every 4 years thereafter.
 
@@ -95,7 +95,7 @@ The tokens will be distributed after mainnet.
 
 STG
 
-## What is Stego’s Total Emission?
+## What is Stegos' Total Emission?
 
 1,000,000,000 STG
 
