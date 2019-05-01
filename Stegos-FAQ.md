@@ -17,7 +17,7 @@
   - [What is your ticker name?](#what-is-your-ticker-name)
   - [What is Stegos' Total Emission?](#what-is-stegos-total-emission)
   - [What is the Total Tokens for Sale?](#what-is-the-total-tokens-for-sale)
-  - [What other projects do you do to decouple the ownership of the actual tokens separate to staking management so if your VPS gets hacked, the hacker can’t actually get to the tokens?](#what-other-projects-do-you-do-to-decouple-the-ownership-of-the-actual-tokens-separate-to-staking-management-so-if-your-vps-gets-hacked-the-hacker-can’t-actually-get-to-the-tokens)
+  - [What other projects do you do to decouple the ownership of the actual tokens separate to staking management so if your VPS gets hacked, the hacker can’t actually get to the tokens?](#what-other-projects-do-you-do-to-decouple-the-ownership-of-the-actual-tokens-separate-to-staking-management-so-if-your-vps-gets-hacked-the-hacker-cant-actually-get-to-the-tokens)
   - [What is the Total Distribution?](#what-is-the-total-distribution)
 
 - [Wallet](#wallet)
