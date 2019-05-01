@@ -2,32 +2,49 @@
 
 - [Stegos](#stegos)
   - [What is Stegos?](#what-is-stegos)
+  - [What are the slashing rules?](#what-are-the-slashing-rules)
+  - [How does the funding work with Stegos?](#how-does-the-funding-work-with-stegos)
+  - [What is Stego's Monetary Policy?](#what-is-stego's-monetary-policy)
+  - [Who is the team behind Stegos?](#who-is-the-team-behind-stegos)
 
 - [Token](#token)
   - [Will tokens be distributed to investors after mainnet or before?](#will-tokens-be-distributed-to-investors-after-mainnet-or-before)
   - [What is your ticker name?](#what-is-your-ticker-name)
   - [What is Stego’s Total Emission?](#what-is-stego's-total-emission)
   - [What is the Total Tokens for Sale?](#what-is-the-total-tokens-for-sale)
+  - [What other projects do you do to decouple the ownership of the actual tokens separate to staking management so if your VPS gets hacked, the hacker can’t actually get to the tokens?](#what-other-projects-do-you-do-to-decouple-the-ownership-of-the-actual-tokens-separate-to-staking-management-so-if-your-vps-gets-hacked,-the-hacker-can’t-actually-get-to-the-tokens)
+  - [What is the Total Distribution?](#what-is-the-total-distribution)
 
 - [Wallet](#wallet)
-  - [What's the process for creating a wallet and getting the tokens?
-](#what's-the-process-for-creating-a-wallet-and-getting-the-tokens?
-)
-  - [What is the difference between re-staking (with validator keys) vs staking (with wallet keys)?](#what-is-the-difference-between-re-staking-(with-validator-keys)-vs-staking-(with-wallet-keys)?)
+  - [What's the process for creating a wallet and getting the tokens?](#what's-the-process-for-creating-a-wallet-and-getting-the-tokens)
+  - [What is the difference between re-staking (with validator keys) vs staking (with wallet keys)?](#what-is-the-difference-between-re-staking-(with-validator-keys)-vs-staking-(with-wallet-keys))
+  - [Can you not sign a special transaction from a cold wallet then use that to start up your node on the server?](#can-you-not-sign-a-special-transaction-from-a-cold-wallet-then-use-that-to-start-up-your-node-on-the-server)
+  - [If a node goes accidentally offline for a bit what then happens?](#if-a-node-goes-accidentally-offline-for-a-bit-what-then-happens)
 
 - [IEO](#ieo)
-  - [How is it that the IEO price is way below what presale price was? Is that fair for those who went through all the rebrands?](#how-is-it-that-the-IEO-price-is-way-below-what-presale-price-was?-is-that-fair-for-those-who-went-through-all-the-rebrands?
-)
+  - [How is it that the IEO price is way below what presale price was? Is that fair for those who went through all the rebrands?](#how-is-it-that-the-IEO-price-is-way-below-what-presale-price-was?-is-that-fair-for-those-who-went-through-all-the-rebrands)
 
 - [Mainnet](#mainnet)
   - [Will pruning or non payment transactions such as messaging even be in mainnet?
-](#will-pruning-or-non-payment-transactions-such-as-messaging-even-be-in-mainnet?)
+](#will-pruning-or-non-payment-transactions-such-as-messaging-even-be-in-mainnet)
 
 # Stegos
 
 ## What is Stegos?
 
 Stegos creates cutting-edge technology that keeps your secrets safe from prying eyes so you feel empowered and secure. The most up to date information can be found in the Project section of our website at http://stegos.com. 
+
+## What are the slashing rules?
+
+You get slashed for creating forks, invalid blocks and transactions, basically. Will publish this in the project’s FAQ. 
+
+## How does the funding work with Stegos?
+
+Stegos will generate a pre-mine of 1 billion STG tokens. Up to 51.25% of the STG pre-mine may be privately sold to high net-worth individuals and companies to reach a maximum of $30 million. Stegos has already raised $15 million of this target in 2018. Once the mainnet is launched, STG tokens will be sold directly to the general public using the built-in DEX.
+
+## What is Stego's Monetary Policy?
+
+The STG token emission will start at 14% during the first 4 years and halve every 4 years thereafter.
 
 # Token
 
@@ -47,6 +64,15 @@ STG
 
 51.25% (512,500,000 STG)
 
+## What other projects do you do to decouple the ownership of the actual tokens separate to staking management so if your VPS gets hacked, the hacker can’t actually get to the tokens?
+
+You can have as many wallets as you want. A wallet is a pair of keys, public and private. You just need to bring up your node using the same wallet that you posted the stake from. Now, any awards, block rewards and fees will also accrue in this wallet. Stegos will make sure to have a way for the node to forward any tokens sent to this wallet to some other address that you will configure when bringing up the node. This way then, the node wallet can always stay empty.
+
+## What is the Total Distribution?
+
+51.25% - Sold to the public, 16.75% - Development, 10% - Team, 10% - Reserve, 10% - Marketing & Ecosystem, 2% - Advisers
+
+
 # Wallet
 
 ## What's the process for creating a wallet and getting the tokens?
@@ -56,6 +82,14 @@ We’ll advise once we have the desktop wallet app ready.
 ## What is the difference between re-staking (with validator keys) vs staking (with wallet keys)?
 
 Validator keys are the keys that validators use to seal blocks. Wallet keys are used to sign transactions. The same type of keys that are used to seal blocks also are used to re-stake validator  stakes. Wallet keys are needed only when you create or withdraw stakes, or send tokens to someone. Wallet keys not needed for sealing blocks or participating in the consensus.
+
+## Can you not sign a special transaction from a cold wallet then use that to start up your node on the server?
+
+The wallet keys are needed for the validator only when he wants to stake and un-stake. Re-staking is done using validator (pbc) keys.
+
+## If a node goes accidentally offline for a bit what then happens?
+
+Not much. If you miss your turn at being a validators, then you don’t participate in the current validator service award. Just bring your node back up, then it will sync and you are as good as new.
 
 # IEO
 
