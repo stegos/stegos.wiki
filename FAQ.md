@@ -1,6 +1,6 @@
 Here are the frequently asked questions for Stegos:
 
-# 1. What is Stegos?
+## # 1. What is Stegos?
 * - Stegos creates cutting-edge technology that keeps your secrets safe from prying eyes so you feel empowered and secure. The most up to date information can be found in the Project section of our website at http://stegos.co
 
 
