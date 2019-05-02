@@ -279,8 +279,9 @@
 | Service Awards | | VM |
 | Slashing | | VM |
 | ✅ Integrate HashCash | | EC |
-| ✅/🔴 Restaking: Multiple PBC Keys | | RT |
-| Restaking: Re-Stake Transaction | | RT |
+| ✅ Restaking: separate PBC keys from wallet keys | | RT |
+| ✅ Restaking: basic | | RT |
+| 🔴 Restaking: change PBC keys | | RT |
 | ✅ Key Encryption on the Disk | | RT |
 | ✅ New UTXO Format | | DM |
 | ✅ Wallet 24-Word Recovery | | RT |
@@ -295,12 +296,6 @@
 | Stress Testing: Packet Delay and Loss | | EC |
 | Stress Testing: Multiple Regions | | EC |
 | Proof of UTXO Construction | | RT |
-| | | |
-| Research Node Auto-update and Hard-forking | | VL |
-| Study Merkle Mountain Ranges | | VL |
-| Persistence for Wallet | | RT |
-| ValueShuffle: Redundancy for Facilitators | | ?? |
-| Blockchain Explorer | | ?? |
 
 ----------
 
@@ -319,6 +314,11 @@
 | DDoS Protection | | EC |
 | UTXO Locking | | RT |
 | Add LRU cache for unpacked blocks | [link](https://github.com/stegos/stegos/issues/764) |  |
+| Research Node Auto-update and Hard-forking | | VL |
+| Study Merkle Mountain Ranges | | VL |
+| Persistence for Wallet | | RT |
+| ValueShuffle: Redundancy for Facilitators | | ?? |
+| Blockchain Explorer | | ?? |
 
 ----------
 
