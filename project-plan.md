@@ -283,8 +283,6 @@
 | ✅ Restaking: basic | | RT |
 | 🔴 Restaking: change PBC keys | | RT |
 | ✅ Key Encryption on the Disk | | RT |
-| ✅ New UTXO Format | | DM |
-| ✅ Wallet 24-Word Recovery | | RT |
 | Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
 | ✅ Stress Testing: Load Generator | | VM |
 | ValueShuffle: Bots | | VM or RT |
@@ -296,6 +294,10 @@
 | Stress Testing: Packet Delay and Loss | | EC |
 | Stress Testing: Multiple Regions | | EC |
 | Proof of UTXO Construction | | RT |
+| | | |
+| ✅ Wallet 24-Word Recovery | | RT |
+| ✅ <s>New UTXO Format</s> | | DM |
+| Transactions in Blocks | | RT |
 
 ----------
 
@@ -315,10 +317,13 @@
 | UTXO Locking | | RT |
 | Add LRU cache for unpacked blocks | [link](https://github.com/stegos/stegos/issues/764) |  |
 | Research Node Auto-update and Hard-forking | | VL |
+| | | |
 | Study Merkle Mountain Ranges | | VL |
 | Persistence for Wallet | | RT |
 | ValueShuffle: Redundancy for Facilitators | | ?? |
+| Changing Wallet Password | | RT |
 | Blockchain Explorer | | ?? |
+
 
 ----------
 
