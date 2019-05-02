@@ -282,7 +282,8 @@
 | ✅/🔴 Restaking: Multiple PBC Keys | | RT |
 | Restaking: Re-Stake Transaction | | RT |
 | ✅ Key Encryption on the Disk | | RT |
-| ✅ Wallet Recovery | | RT |
+| ✅ New UTXO Format | | DM |
+| ✅ Wallet 24-Word Recovery | | RT |
 | Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
 | ✅ Stress Testing: Load Generator | | VM |
 | ValueShuffle: Bots | | VM or RT |
