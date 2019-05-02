@@ -296,8 +296,8 @@
 | Proof of UTXO Construction | | RT |
 | | | |
 | ✅ Wallet 24-Word Recovery | | RT |
-| ✅ <s>New UTXO Format</s> | | DM |
-| Transactions in Blocks | | RT |
+| ✅ <s>Signatures for all UTXO</s> | | DM |
+
 
 ----------
 
@@ -313,13 +313,21 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| Rework StakeUTXO | | RT |
+| Add Transactions to MicroBlocks | | RT |
+| Compress MicroBlocks to MacroBlocks | | RT |
+| Rework Bootstrap | |  |
+| UTXO Time Locking | | RT |
 | DDoS Protection | | EC |
-| UTXO Locking | | RT |
+| Transaction History in Wallet | | RT |
+| Restaking: Re-Stake Transaction | | RT |
+| Public Payment UTXO | |  |
+| Slashing | | VM |
+| Service Awards | |  |
 | Add LRU cache for unpacked blocks | [link](https://github.com/stegos/stegos/issues/764) |  |
 | Research Node Auto-update and Hard-forking | | VL |
 | | | |
 | Study Merkle Mountain Ranges | | VL |
-| Persistence for Wallet | | RT |
 | ValueShuffle: Redundancy for Facilitators | | ?? |
 | Changing Wallet Password | | RT |
 | Blockchain Explorer | | ?? |
