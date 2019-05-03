@@ -313,25 +313,27 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Rework StakeUTXO | | RT |
+| Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | | 
+| Speed up node bootstrap | [link](https://github.com/stegos/stegos/issues/823) | | 
 | Add Transactions to MicroBlocks | | RT |
 | Compress MicroBlocks to MacroBlocks | | RT |
-| Rework Bootstrap | |  |
+| Public Payment UTXO | |  |
+| Service Awards | |  |
+| Slashing | | VM |
+| Rework StakeUTXO | | RT |
+| Re-Stake Transaction  with PBC keys | | DM |
 | UTXO Time Locking | | RT |
 | DDoS Protection | | EC |
 | Transaction History in Wallet | | RT |
-| Restaking: Re-Stake Transaction | | RT |
-| Public Payment UTXO | |  |
-| Slashing | | VM |
-| Service Awards | |  |
-| Add LRU cache for unpacked blocks | [link](https://github.com/stegos/stegos/issues/764) |  |
+| Don't required cold keys for validation | |  |
+| Investor payouts, staking, unstaking | |  |
+| LRU cache for unpacked UTXO | [link](https://github.com/stegos/stegos/issues/764) |  |
 | Research Node Auto-update and Hard-forking | | VL |
 | | | |
 | Study Merkle Mountain Ranges | | VL |
 | ValueShuffle: Redundancy for Facilitators | | ?? |
 | Changing Wallet Password | | RT |
 | Blockchain Explorer | | ?? |
-
 
 ----------
 
