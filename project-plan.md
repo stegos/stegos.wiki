@@ -293,7 +293,7 @@
 | 🔴 Stress Testing: Network Messages | | EC |
 | 🔴 Stress Testing: Packet Delay and Loss | | EC |
 | 🔴 Stress Testing: Multiple Regions | | EC |
-| 🔴Proof of UTXO Construction | | RT |
+| 🔴 Proof of UTXO Construction | | RT |
 | | | |
 | ✅ Wallet 24-Word Recovery | | RT |
 | ✅ <s>Signatures for all UTXO</s> | | DM |
@@ -323,13 +323,26 @@
 | Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | | 
 | Speed up node bootstrap | [link](https://github.com/stegos/stegos/issues/823) | | 
 | UTXO Time Locking | | RT |
-RT/EC 
 | ValueShuffle: Multiple Epochs | | VM or RT |
 | Stress Testing: Large Number of Nodes | | EC |
 | Stress Testing: Network Messages | | EC |
 | Stress Testing: Packet Delay and Loss | | EC |
 | Stress Testing: Multiple Regions | | EC |
 | | | |
+----------
+
+## <a name="sprint17"></a> Sprint 17 - v1.0 - Mainnet 1
+
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-05-20 - 2019-05-31
+
+🏷️ v0.8 - Mainnet 1
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/18)
+
+| **TASK**                                       | **ISSUES** | **RESP** |
+| ---------------------------------------------- | ---------- | -------- |
 | Proof of UTXO Construction | | RT |
 | DDoS Protection | | EC |
 | Transaction History in Wallet | | RT |
@@ -341,17 +354,3 @@ RT/EC
 | ValueShuffle: Redundancy for Facilitators | | ?? |
 | Changing Wallet Password | | RT |
 | Blockchain Explorer | | ?? |
-
-----------
-
-## <a name="sprint17"></a> Sprint 17 - v1.0 - Mainnet 1
-
-<a href="#plan">Back to the top</a>
-
-🗓️ 2019-05-20 - 2019-05-31
-
-🏷️ v1.0 - Mainnet 1
-
-🔗 [Issues](https://github.com/stegos/stegos/milestone/18)
-
-**To Be Planned**.
