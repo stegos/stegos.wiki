@@ -313,8 +313,6 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | | 
-| Speed up node bootstrap | [link](https://github.com/stegos/stegos/issues/823) | | 
 | Add Transactions to MicroBlocks | | RT |
 | Compress MicroBlocks to MacroBlocks | | RT |
 | Public Payment UTXO | |  |
@@ -322,14 +320,23 @@
 | Slashing | | VM |
 | Rework StakeUTXO | | RT |
 | Re-Stake Transaction  with PBC keys | | DM |
+| Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | | 
+| Speed up node bootstrap | [link](https://github.com/stegos/stegos/issues/823) | | 
 | UTXO Time Locking | | RT |
+RT/EC 
+| ValueShuffle: Multiple Epochs | | VM or RT |
+| Stress Testing: Large Number of Nodes | | EC |
+| Stress Testing: Network Messages | | EC |
+| Stress Testing: Packet Delay and Loss | | EC |
+| Stress Testing: Multiple Regions | | EC |
+| | | |
+| Proof of UTXO Construction | | RT |
 | DDoS Protection | | EC |
 | Transaction History in Wallet | | RT |
 | Don't required cold keys for validation | |  |
 | Investor payouts, staking, unstaking | |  |
 | LRU cache for unpacked UTXO | [link](https://github.com/stegos/stegos/issues/764) |  |
 | Research Node Auto-update and Hard-forking | | VL |
-| | | |
 | Study Merkle Mountain Ranges | | VL |
 | ValueShuffle: Redundancy for Facilitators | | ?? |
 | Changing Wallet Password | | RT |
