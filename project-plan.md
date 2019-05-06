@@ -276,24 +276,24 @@
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
 | ✅ Split 1 STG to 1_000_000 Units (microSTG) | [link](https://github.com/stegos/stegos/issues/763) | RT |
-| Service Awards | | VM |
-| Slashing | | VM |
+| 🔴 Service Awards | | VM |
+| 🔴 Slashing | | VM |
 | ✅ Integrate HashCash | | EC |
 | ✅ Restaking: separate PBC keys from wallet keys | | RT |
 | ✅ Restaking: basic | | RT |
 | 🔴 Restaking: change PBC keys | | RT |
 | ✅ Key Encryption on the Disk | | RT |
-| Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
+| 🔴 Multiple Transactions In Row | [link](https://github.com/stegos/stegos/issues/304) | RT |
 | ✅ Stress Testing: Load Generator | | VM |
-| ValueShuffle: Bots | | VM or RT |
+| ✅/🔴 ValueShuffle: Bots | | VM or RT |
 | ✅ Blockchain Constants: Number of Outputs in a Block | | RT |
-| Blockchain Constants: Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC 
-| ValueShuffle: Multiple Epochs | | VM or RT |
-| Stress Testing: Large Number of Nodes | | EC |
-| Stress Testing: Network Messages | | EC |
-| Stress Testing: Packet Delay and Loss | | EC |
-| Stress Testing: Multiple Regions | | EC |
-| Proof of UTXO Construction | | RT |
+| 🔴 Blockchain Constants: Epoch Length && Block Time | [link](https://github.com/stegos/stegos/issues/667) | RT/EC 
+| 🔴 ValueShuffle: Multiple Epochs | | VM or RT |
+| 🔴 Stress Testing: Large Number of Nodes | | EC |
+| 🔴 Stress Testing: Network Messages | | EC |
+| 🔴 Stress Testing: Packet Delay and Loss | | EC |
+| 🔴 Stress Testing: Multiple Regions | | EC |
+| 🔴Proof of UTXO Construction | | RT |
 | | | |
 | ✅ Wallet 24-Word Recovery | | RT |
 | ✅ <s>Signatures for all UTXO</s> | | DM |
