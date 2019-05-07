@@ -2,8 +2,7 @@
 
 Stegos creates cutting-edge technology that keeps your secrets safe from prying eyes so you feel empowered and secure.
 
-This is the fifth testnet release of the Stegos blockchain. Changes since [Testnet 4](https://github.com/stegos
-/stegos/releases/tag/v0.5):
+This is the fifth testnet release of the Stegos blockchain. Changes since [Testnet 4](https://github.com/stegщы/stegos/releases/tag/v0.5):
 
 - Added HashCash algorithm to PubSub protocol to limit denial-of-service attacks.
 - Implemented Re-Staking for tracking online/offline validators.
