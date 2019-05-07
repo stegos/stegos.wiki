@@ -2,6 +2,7 @@
 ---
 
 * Release Notes
+  * [Testnet 6](https://github.com/stegos/stegos/releases/tag/v0.6)
   * [Testnet 5](https://github.com/stegos/stegos/releases/tag/v0.5)
   * [Testnet 4](https://github.com/stegos/stegos/releases/tag/v0.4)
   * [Testnet 3](https://github.com/stegos/stegos/releases/tag/v0.3)
