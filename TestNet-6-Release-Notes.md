@@ -2,18 +2,19 @@
 
 Stegos creates cutting-edge technology that keeps your secrets safe from prying eyes so you feel empowered and secure.
 
-This is the fifth testnet release of the Stegos blockchain. Changes since [Testnet 4](https://github.com/stegos/stegos/releases/tag/v0.5):
+This is the fifth testnet release of the Stegos blockchain. Changes since [Testnet 4](https://github.com/stegos
+/stegos/releases/tag/v0.5):
 
-- Added HashCash algorithm to PubSub protocol to limit denial-of-service attacks.
-- Implemented Re-Staking for tracking online/offline validators.
-- Implemented wallet recovery using 24-word recovery phrase.
-- Implemented wallet password and key encryption on the disk..
-- Split 1 STG to 1_000_000 microSTG.
-- Limited the number of UTXO in transactions and blocks.
+- Added HashCash challenge to PubSub protocol to limit denial-of-service attacks
+- Implemented simplified Re-Staking for tracking validators' online status
+- Implemented wallet recovery using 24-word recovery phrase
+- Implemented wallet password protection and encryption of keys stored on disk
+- Split 1 STG to 1 000 000 microSTG.
+- Limited the number of UTXO in transactions and blocks
 
 **Breaking changes:**
 
-TestNet-6 release is not compatible with TestNet-4. Please reset your local database if you upgrading from the previous release:
+TestNet-6 release is not compatible with TestNet-5. Please reset your local database if you upgrading from the previous release:
 
 ```
 rm -rf database/
