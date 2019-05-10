@@ -60,10 +60,7 @@ Many features of Stegos require randomness to work. This randomness is ensured v
 Stegos will generate a pre-mine of 1 billion STG tokens. Up to 51.25% of the STG pre-mine may be privately sold to high net-worth individuals and companies to reach a maximum of $30 million. Stegos has already raised $15 million of this target in 2018. Once the mainnet is launched, STG tokens will be sold directly to the general public using the built-in DEX.
 
 ## Has development started?
-Development has been on-going since ??when??.  The testnet launched in ??when?? and mainnet is due to launch on May 31st.
-
-## How many developers are there?
-??How many??
+Development has been on-going for many months.  The testnet launched has already launched, and mainnet is due to launch on May 31st.
 
 ## When does the mainnet launch?
 Mainnet will launch on May 31st
