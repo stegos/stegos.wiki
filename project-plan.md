@@ -313,15 +313,15 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Add Transactions to MicroBlocks | | RT |
+| ✅ Add Transactions to MicroBlocks | | RT |
 | Compress MicroBlocks to MacroBlocks | | RT |
-| Public Payment UTXO | |  |
-| Service Awards | |  |
+| ✅ Public Payment UTXO | | DM |
+| Service Awards | | VM |
 | Slashing | | VM |
-| Rework StakeUTXO | | RT |
+| ✅ Rework StakeUTXO | | RT |
 | Restaking: Re-Stake Transaction with PBC keys | | DM |
 | Change PBC keys: wallet, node | | RT |
-| Change PBC keys: network | | EC |
+| ✅ Change PBC keys: network | | EC |
 | Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | | 
 | Speed up node bootstrap | [link](https://github.com/stegos/stegos/issues/823) | | 
 | UTXO Time Locking | | RT |
@@ -347,7 +347,9 @@
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
 | DDoS Protection | | EC |
-| Transaction History in Wallet | | RT |
+| Rework Fork Resolution | |  |
+| Transaction History in Wallet | |  |
+| Wallet Persistency | |  |
 | Don't required cold keys for validation | |  |
 | Investor payouts, staking, unstaking | |  |
 | LRU cache for unpacked UTXO | [link](https://github.com/stegos/stegos/issues/764) |  |
