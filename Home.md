@@ -18,4 +18,4 @@
    * [Upcoming Release](https://github.com/stegos/stegos/wiki/project-plan#sprint13)
 * [API Documentation](WebSocket-API)
 * Blog post drafts
-* [FAQ](https://github.com/stegos/stegos/wiki/Stegos-FAQ)
+* [FAQ](https://github.com/stegos/stegos/wiki/Stegos-Frequently-Asked-Questions)
