@@ -10,9 +10,9 @@
 | **[Sprint #12](#sprint12)**  | 2019-03-11 - 2019-03-22 | [v0.3 - Testnet 3](https://github.com/stegos/stegos/releases/tag/v0.3) |
 | **[Sprint #13](#sprint13)**  | 2019-03-25 - 2019-04-05 | [v0.4 - Testnet 4](https://github.com/stegos/stegos/releases/tag/v0.4) |
 | **[Sprint #14](#sprint14)**  | 2019-04-08 - 2019-04-19 |  [v0.5 - Testnet 5](https://github.com/stegos/stegos/releases/tag/v0.5) |
-| **[Sprint #15](#sprint15)**  | 2019-04-22 - 2019-05-03 | v0.6 - Testnet 6 |
-| **[Sprint #16](#sprint16)**  | 2019-05-06 - 2019-05-17 | v0.7 - Testnet 7 |
-| **[Sprint #17](#sprint17)**  | 2019-05-20 - 2019-05-31 | v1.0 - Mainnet 1 |
+| **[Sprint #15](#sprint15)**  | 2019-04-22 - 2019-05-03 | [v0.6 - Testnet 6](https://github.com/stegos/stegos/releases/tag/v0.6) |
+| **[Sprint #16](#sprint16)**  | 2019-05-06 - 2019-05-17 | [v0.7 - Testnet 7](https://github.com/stegos/stegos/releases/tag/v0.7) |
+| **[Sprint #17](#sprint17)**  | 2019-05-20 - 2019-05-31 | v0.8 - Testnet 8 |
 
 ## <a name="sprint7"></a> Sprint #7 - MVP
 
@@ -269,7 +269,7 @@
 
 🗓️ 2019-04-22 - 2019-05-03
 
-🏷️ v0.6 - Testnet 6
+🏷️ [v0.6 - Testnet 6](https://github.com/stegos/stegos/releases/tag/v0.6)
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/16)
 
@@ -307,22 +307,22 @@
 
 🗓️ 2019-05-06 - 2019-05-17
 
-🏷️ v0.7 - Testnet 7
+🏷️ [v0.7 - Testnet 7](https://github.com/stegos/stegos/releases/tag/v0.7)
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/17)
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
 | ✅ Add Transactions to MicroBlocks | | RT |
-| Compress MicroBlocks to MacroBlocks | | RT |
+| 🔴 Compress MicroBlocks to MacroBlocks | | RT |
 | ✅ Public Payment UTXO | | DM |
 | 🔴 Service Awards | | VM |
-| ✅/🔴 Slashing | | VM |
+| ✅ Slashing | | VM |
 | ✅ Rework StakeUTXO | | RT |
 | ✅ Restaking: Re-Stake Transaction with PBC keys | | DM |
 | 🔴 Change PBC keys: wallet, node | | RT |
 | ✅ Change PBC keys: network | | EC |
-| 🔴 Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | | 
+| ✅ Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | | 
 | 🔴 Speed up node bootstrap | [link](https://github.com/stegos/stegos/issues/823) | | 
 | 🔴 UTXO Time Locking | | RT |
 | ✅ ValueShuffle: Multiple Epochs | | VM or RT |
@@ -330,31 +330,70 @@
 | 🔴 Stress Testing: Packet Delay and Loss | | EC |
 | 🔴 Stress Testing: Large Number of Nodes | | EC |
 | ✅ Check for Stale Connections | | EC |
-| ✅ Stress Testing: Deploy Generator | | EC |
-| | | |
+| ✅ Stress Testing: Deploy TxGenerator | | EC |
+| ✅ Wipe after use | | DM |
 ----------
 
-## <a name="sprint17"></a> Sprint 17 - v1.0 - Mainnet 1
+## <a name="sprint17"></a> Sprint 17 - v0.8 - Testnet 8
 
 <a href="#plan">Back to the top</a>
 
 🗓️ 2019-05-20 - 2019-05-31
 
-🏷️ v0.8 - Mainnet 1
+🏷️ [v0.8 - Testnet 8](https://github.com/stegos/stegos/releases/tag/v0.8)
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/18)
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| Compress MicroBlocks to MacroBlocks | | RT |
+| Optimize bulletproofs | | DM |
+| Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | RT | 
+| Speed up node bootstrap | [link](https://github.com/stegos/stegos/issues/823) | RT | 
+| Public Payment UTXO | | DM |
+| Service Awards | | VM |
+| Rework Fork Resolution | | VM |
+| UTXO Timestamp Locking | | RT |
+| PublicPaymentUTXO: additinal tx validation rules  | | RT |
+| PublicPaymentUTXO: support in wallet | | RT |
 | DDoS Protection | | EC |
-| Rework Fork Resolution | |  |
-| Transaction History in Wallet | |  |
-| Wallet Persistency | |  |
-| Don't required cold keys for validation | |  |
-| Investor payouts, staking, unstaking | |  |
+| Change PBC keys: wallet, node | | RT |
+| Stress Testing: Packet Delay and Loss | | EC |
+| Stress Testing: Large Number of Nodes | | EC |
+| Persistent Payment History in Wallet | |  |
+| Don't require wallet secret key for validator nodes | | RT |
 | LRU cache for unpacked UTXO | [link](https://github.com/stegos/stegos/issues/764) |  |
 | Research Node Auto-update and Hard-forking | | VL |
+| Variable Fees in Tx | |  |
+
+## <a name="sprint19"></a> Sprint 19 - v0.9
+
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-06-03 - 2019-06-14
+
+🏷️ v0.9
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/19)
+
+| **TASK**                                       | **ISSUES** | **RESP** |
+| ---------------------------------------------- | ---------- | -------- |
+| | | |
 | Study Merkle Mountain Ranges | | VL |
 | ValueShuffle: Redundancy for Facilitators | | ?? |
 | Changing Wallet Password | | RT |
 | Blockchain Explorer | | ?? |
+
+## <a name="sprint20"></a> Sprint 20 - v1.0
+
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-06-17 - 2019-06-28
+
+🏷️ v1.0 - 
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/21)
+
+| **TASK**                                       | **ISSUES** | **RESP** |
+| ---------------------------------------------- | ---------- | -------- |
+| | | |
