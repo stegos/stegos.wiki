@@ -351,6 +351,7 @@
 | Optimize bulletproofs | | DM |
 | Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | RT | 
 | Speed up node bootstrap | [link](https://github.com/stegos/stegos/issues/823) | RT | 
+| Fix HashCash | | EC |
 | Service Awards | | VM |
 | Rework Fork Resolution | | VM |
 | UTXO Timestamp Locking | | RT |
