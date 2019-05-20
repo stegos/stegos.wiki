@@ -331,8 +331,8 @@
 | 🔴 Stress Testing: Large Number of Nodes | | EC |
 | ✅ Check for Stale Connections | | EC |
 | ✅ Stress Testing: Deploy TxGenerator | | EC |
-| ✅ AONT Encryptio | | DM |
-| ✅ Wipe After Use | | DM |
+| ✅ Use AONT for serialized representation of secrets | | DM |
+| ✅ Implement WAU (Wipe After Use) for all secrets | | DM |
 ----------
 
 ## <a name="sprint17"></a> Sprint 17 - v0.8 - Testnet 8
