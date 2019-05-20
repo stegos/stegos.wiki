@@ -331,7 +331,8 @@
 | 🔴 Stress Testing: Large Number of Nodes | | EC |
 | ✅ Check for Stale Connections | | EC |
 | ✅ Stress Testing: Deploy TxGenerator | | EC |
-| ✅ Wipe after use | | DM |
+| ✅ AONT Encryptio | | DM |
+| ✅ Wipe After Use | | DM |
 ----------
 
 ## <a name="sprint17"></a> Sprint 17 - v0.8 - Testnet 8
