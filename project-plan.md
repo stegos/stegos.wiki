@@ -356,11 +356,11 @@
 | UTXO Timestamp Locking | | RT |
 | PublicPaymentUTXO: additional tx validation rules  | | RT |
 | PublicPaymentUTXO: support in wallet | | RT |
-| DDoS Protection | | EC |
+| DDoS Protection: blacklisting and ratelimiting | | EC |
 | Change PBC keys: wallet, node | | RT |
 | Stress Testing: Packet Delay and Loss | | EC |
 | Stress Testing: Large Number of Nodes | | EC |
-| Persistent Payment History in Wallet | |  |
+| Persist Payment History in Wallet | |  |
 | Don't require wallet secret key for validator nodes | | RT |
 | LRU cache for unpacked UTXO | [link](https://github.com/stegos/stegos/issues/764) |  |
 | Research Node Auto-update and Hard-forking | | VL |
