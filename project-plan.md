@@ -316,21 +316,21 @@
 | ✅ Add Transactions to MicroBlocks | | RT |
 | Compress MicroBlocks to MacroBlocks | | RT |
 | ✅ Public Payment UTXO | | DM |
-| Service Awards | | VM |
-| Slashing | | VM |
+| 🔴 Service Awards | | VM |
+| ✅/🔴 Slashing | | VM |
 | ✅ Rework StakeUTXO | | RT |
-| Restaking: Re-Stake Transaction with PBC keys | | DM |
-| Change PBC keys: wallet, node | | RT |
+| ✅ Restaking: Re-Stake Transaction with PBC keys | | DM |
+| 🔴 Change PBC keys: wallet, node | | RT |
 | ✅ Change PBC keys: network | | EC |
-| Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | | 
-| Speed up node bootstrap | [link](https://github.com/stegos/stegos/issues/823) | | 
-| UTXO Time Locking | | RT |
-| ValueShuffle: Multiple Epochs | | VM or RT |
-| Stress Testing: Multiple Regions | | EC |
-| Stress Testing: Packet Delay and Loss | | EC |
-| Stress Testing: Large Number of Nodes | | EC |
-| Check for Stale Connections | | EC |
-| Stress Testing: Deploy Generator | | EC |
+| 🔴 Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | | 
+| 🔴 Speed up node bootstrap | [link](https://github.com/stegos/stegos/issues/823) | | 
+| 🔴 UTXO Time Locking | | RT |
+| ✅ ValueShuffle: Multiple Epochs | | VM or RT |
+| ✅/🔴 Stress Testing: Multiple Regions | | EC |
+| 🔴 Stress Testing: Packet Delay and Loss | | EC |
+| 🔴 Stress Testing: Large Number of Nodes | | EC |
+| ✅ Check for Stale Connections | | EC |
+| ✅ Stress Testing: Deploy Generator | | EC |
 | | | |
 ----------
 
