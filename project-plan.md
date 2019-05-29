@@ -351,12 +351,12 @@
 | ✅ Optimize bulletproofs | | DM |
 | 🔴 Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | RT | 
 | 🔴 Speed up node bootstrap | [link](https://github.com/stegos/stegos/issues/823) | RT | 
-| ✅/🔴 Fix HashCash | | EC |
+| ✅ Fix HashCash | | EC |
 | ✅ Service Awards | | VM |
-| ✅/🔴 Rework Fork Resolution | | VM |
-| 🔴 UTXO Timestamp Locking | | RT |
-| 🔴 PublicPaymentUTXO: additional tx validation rules  | | RT |
-| 🔴 PublicPaymentUTXO: support in wallet | | RT |
+| ✅/🔴 Rework Fork Resolution | | RT |
+| 🔴 UTXO Timestamp Locking | | VM |
+| 🔴 PublicPaymentUTXO: additional tx validation rules  | | VM |
+| 🔴 PublicPaymentUTXO: support in wallet | | VM |
 | ✅/🔴 DDoS Protection: blacklisting and ratelimiting | | EC |
 | ✅/🔴 Change PBC keys: wallet, node | | RT |
 | 🔴 Stress Testing: Packet Delay and Loss | | EC |
