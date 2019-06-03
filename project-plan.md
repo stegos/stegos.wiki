@@ -347,20 +347,20 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| ✅/🔴 Compress MicroBlocks to MacroBlocks | | RT |
+| ✅ Compress MicroBlocks to MacroBlocks | | RT |
 | ✅ Optimize bulletproofs | | DM |
 | 🔴 Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | RT | 
 | 🔴 Speed up node bootstrap | [link](https://github.com/stegos/stegos/issues/823) | RT | 
 | ✅ Fix HashCash | | EC |
 | ✅ Service Awards | | VM |
-| ✅/🔴 Rework Fork Resolution | | RT |
-| 🔴 UTXO Timestamp Locking | | VM |
-| 🔴 PublicPaymentUTXO: additional tx validation rules  | | VM |
-| 🔴 PublicPaymentUTXO: support in wallet | | VM |
+| ✅ Rework Fork Resolution | | RT |
+| ✅ UTXO Timestamp Locking | | VM |
+| ✅ PublicPaymentUTXO: additional tx validation rules  | | VM |
+| ✅ PublicPaymentUTXO: support in wallet | | VM |
 | ✅/🔴 DDoS Protection: blacklisting and ratelimiting | | EC |
 | ✅/🔴 Change PBC keys: wallet, node | | RT |
-| 🔴 Stress Testing: Packet Delay and Loss | | EC |
-| 🔴 Stress Testing: Large Number of Nodes | | EC |
+| ✅/🔴 Stress Testing: Packet Delay and Loss | | EC |
+| ✅/🔴 Stress Testing: Large Number of Nodes | | EC |
 | 🔴 Persist Payment History in Wallet | |  |
 | ✅/🔴 Don't require wallet secret key for validator nodes | | RT |
 | 🔴 LRU cache for unpacked UTXO | [link](https://github.com/stegos/stegos/issues/764) |  |
@@ -379,11 +379,19 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| Payment Certificates | | VM |
+| Integration with Wallet UI | | RT |
+| Tune Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | RT | 
+| Speed up node bootstrap | [link](https://github.com/stegos/stegos/labels/fast%20bootstrap) | RT | 
+| Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
+| Consensus Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/752) | VM |
+| Stress Testing: Packet Delay and Loss | | EC |
+| Stress Testing: Large Number of Nodes | | EC |
+| Stress Testing: Generate Transactions | | EC |
+| Automated Checks (Clippy, Overflow)  | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+18+%22+label%3Atesting+label%3Abuild+) | EC |
+| Wallet UI: ??? | | SM |
 | | | |
 | Study Merkle Mountain Ranges | | VL |
-| ValueShuffle: Redundancy for Facilitators | | ?? |
-| Changing Wallet Password | | RT |
-| Blockchain Explorer | | ?? |
 
 ## <a name="sprint20"></a> Sprint 20 - v1.0
 
