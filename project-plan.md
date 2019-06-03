@@ -379,14 +379,17 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Payment Certificates | | VM |
+| Payment Certificates | [link](https://github.com/stegos/stegos/issues/945) | VM |
 | Tune Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | RT | 
 | Speed up node bootstrap | [link](https://github.com/stegos/stegos/labels/fast%20bootstrap) | RT | 
-| WebSocket API Authorization | | RT |
-| WebSocket API Changes | | RT |
-| Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
-| Consensus Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/752) | VM |
+| Integration with Wallet UI | | RT |
+| WebSocket API Authorization | [link](https://github.com/stegos/stegos/issues/946) | RT |
 | Stress Testing: Tx Generator | | EC |
+| Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
+| Service Awards Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
+| Slashing Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/943) | VM |
+| Consensus Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/752) | VM |
+| Persistency Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/447) | VM |
 | Stress Testing: Packet Delay and Loss | | EC |
 | Stress Testing: Large Number of Nodes | | EC |
 | Determine Cluster Configuration for Mainnet | | EC |
