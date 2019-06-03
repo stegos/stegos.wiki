@@ -390,6 +390,7 @@
 | Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
 | Service Awards Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
 | Slashing Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/943) | VM |
+| Value Shuffle Tests && Bug Fixes  | |  |
 | Consensus Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/752) | VM |
 | Persistency Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/447) | VM |
 | Stress Testing: Packet Delay and Loss | | EC |
