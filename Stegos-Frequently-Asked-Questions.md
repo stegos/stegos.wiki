@@ -98,7 +98,7 @@ Mainnet will launch on May 31st
 Most features will be implemented at launch, although full mobile support will come later. The app will not be available at launch, so there will be no UI available for non-payment transactions such as messages. However, transaction pruning will be implemented at launch, so it will still be possible to use these features manually.
 
 ## Is there a way to help with testing?
-Yes! The Stegos testnet is currently running and we welcome all testers and feedback. To get started, go to [link].
+Yes! The Stegos testnet is currently running and we welcome all testers and feedback. To get started, go to https://github.com/stegos/stegos/releases.
 
 ## STG Token and Sale
 
