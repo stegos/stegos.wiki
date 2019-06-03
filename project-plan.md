@@ -367,7 +367,7 @@
 | 🔴 Research Node Auto-update and Hard-forking | | VL |
 | 🔴 Variable Fees in Tx | |  |
 
-## <a name="sprint19"></a> Sprint 19 - v0.9
+## <a name="sprint18"></a> Sprint 18 - v0.9
 
 <a href="#plan">Back to the top</a>
 
@@ -380,20 +380,22 @@
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
 | Payment Certificates | | VM |
-| Integration with Wallet UI | | RT |
 | Tune Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | RT | 
 | Speed up node bootstrap | [link](https://github.com/stegos/stegos/labels/fast%20bootstrap) | RT | 
+| WebSocket API Authorization | | RT |
+| WebSocket API Changes | | RT |
 | Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
 | Consensus Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/752) | VM |
+| Determine Cluster Configuration for Mainnet | | EC |
 | Stress Testing: Packet Delay and Loss | | EC |
 | Stress Testing: Large Number of Nodes | | EC |
-| Stress Testing: Generate Transactions | | EC |
+| Stress Testing: Tx Generator | | EC |
 | Automated Checks (Clippy, Overflow)  | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+18+%22+label%3Atesting+label%3Abuild+) | EC |
 | Wallet UI: ??? | | SM |
 | | | |
 | Study Merkle Mountain Ranges | | VL |
 
-## <a name="sprint20"></a> Sprint 20 - v1.0
+## <a name="sprint19"></a> Sprint 19 - v1.0
 
 <a href="#plan">Back to the top</a>
 
