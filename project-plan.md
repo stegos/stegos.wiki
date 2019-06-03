@@ -379,6 +379,7 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| Improve security of Docker image | | EC |
 | Persistent Tx History in Wallet | | |
 | Persistent Payment Certificates | [link](https://github.com/stegos/stegos/issues/945) | VM |
 | Tune Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | RT | 
