@@ -379,7 +379,8 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Payment Certificates | [link](https://github.com/stegos/stegos/issues/945) | VM |
+| Persistent Tx History in Wallet | | |
+| Persistent Payment Certificates | [link](https://github.com/stegos/stegos/issues/945) | VM |
 | Tune Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | RT | 
 | Speed up node bootstrap | [link](https://github.com/stegos/stegos/labels/fast%20bootstrap) | RT | 
 | Integration with Wallet UI | | RT |
