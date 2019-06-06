@@ -15,7 +15,7 @@
   - <a href="#escrow_info">Information about stakes</a>
   - <a href="#election_info">Election Info</a>
 * <a href="#node_notifications">Node Notifications</a>
-  - <a href="#block_added">BlockAdded</a>
+  - <a href="#sync_changed">SyncChanged</a>
   - <a href="#epoch_changed">EpochChanged</a>
 
 ## <a name="wallet_rpc"> Wallet RPC
@@ -362,19 +362,25 @@ Out of band notifications.
 
 ## <a name="node_notifications">Node Notifications
 
-## <a name="block_added"></a>Block Added
+## <a name="sync_changed"></a>Synchronization Status Changed
 
 ```
 {
-  "notification": "block_added",
-  "height": 16,
-  "hash": "78fcadf1cc43716f4ec118d1b995c040d0f39c4f42497ef6be0326f655620d9f",
-  "lag": 165149046,
-  "view_change": 4,
-  "local_timestamp": 1554906447917,
-  "remote_timestamp": 1554741298871,
-  "synchronized": false,
-  "epoch": 4
+  "notification": "sync_changed",
+  "is_synchronized": false,
+  "epoch": 1,
+  "offset": 3,
+  "view_change": 0,
+  "last_block_hash": "556610b75508de06fbede1d93c9f34428f284ea73016be263b8bc7429bcbb8b7",
+  "last_macro_block_hash": "2e664915cf3145c64581e8389e536c4901b4945474e86cc354fe07bae768af42",
+  "last_macro_block_timestamp": {
+    "secs_since_epoch": 1559304077,
+    "nanos_since_epoch": 243000000
+  },
+  "local_timestamp": {
+    "secs_since_epoch": 1559821128,
+    "nanos_since_epoch": 566407847
+  }
 }
 ```
 
