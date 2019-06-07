@@ -2,16 +2,16 @@
 
 Stegos creates cutting-edge technology that keeps your secrets safe from prying eyes so you feel empowered and secure.
 
-This is a preview release of upcoming Mainnet. This alpha version of Stegos Platform is considered mostly feature-complete. All core features have been implemented, yet some improvements and bug fixes need to be made for the final release.
+This is a preview release of upcoming Mainnet of Stegos Platform. This alpha version is considered mostly feature-complete. All core features have been implemented, yet some improvements and bug fixes need to be made for the final release.
 
 ### New in Stegos v0.8:
 
-- Created an innovative blockchain compression technology to remove intermediate intra-epoch blocks on the final pBFT consensus. Together with blockchain pruning technology this makes Stegos the most compact blockchain ever.
-- Added a new incentive for validators to be always online called Service Awards. Each blocks contributes 20% of mined rewards into a special fund, which is periodically distributed among active validators.
-- Increased performance of node synchronization and disk recovery from 200 to 6000 epochs per hour. We continue work on improving performance of synchronization.
-- Fine-tuned blockchain constants to get trade off between finality time and overall performance. 
-- Reach 10x perfomance boost on bulletproof validation. A single bulletproof verification is now 10 ms (without AVX optimization.
-- HashCash: more bug-fixing, Network, bug fixing of HashCash protocol
+- Created an innovative blockchain compression technology to remove intermediate intra-epoch blocks after reaching the final pBFT consensus in validator group. Together with blockchain pruning technology this makes Stegos the most compact blockchain ever.
+- Added Service Awards, a new incentive for validators to stay online. Each blocks contributes 1/3 of mined rewards into a special fund, which is periodically transferred to an arbitrary active validator.
+- Reached 10x performance boost on Bulletproof validation. A single Bulletproof verification is now just 10 ms.
+- Increased performance of node synchronization and disk recovery from 200 to 6000 epochs per hour. We keep working on optimizing underlying crypto primitives.
+- Fine-tuned blockchain constants to get a trade off between finality time and node synchronization time. 
+- HashCash: more bug-fixing, Network, bug fixing of HashCash protocol.
 - Fork Resolution: more bug-fixing, Consensus, bug fixing of fork resolution mechanism for micro blocks
 - UTXO Timestamp Locking, Core Blockchain, implement locking of UTXOs
 - PublicPaymentUTXO: additional tx validation rules, Core Blockchain, implement additional transaction verification rules for transactions involving public payment UTXOs
