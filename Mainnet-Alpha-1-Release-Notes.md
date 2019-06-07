@@ -1,23 +1,22 @@
-## Stegos Mainnet Alpha 1 Release Notes
+## Stegos Mainnet Preview 1 Release Notes
 
 Stegos creates cutting-edge technology that keeps your secrets safe from prying eyes so you feel empowered and secure.
 
-This is a preview release of upcoming Mainnet of Stegos Platform. This alpha version is considered mostly feature-complete. All core features have been implemented, yet some improvements and bug fixes need to be made for the final release.
+This is a first preview release of upcoming Stegos mainnet. This preview version is considered mostly feature-complete. All core features have been implemented, yet some improvements and bug fixes need to be made for the final release.
 
 ### New in Stegos v0.8:
 
-- Created an innovative blockchain compression technology to remove intermediate intra-epoch blocks after reaching the final pBFT consensus in validator group. Together with blockchain pruning technology this makes Stegos the most compact blockchain ever.
-- Added Service Awards, a new incentive for validators to stay online. Each blocks contributes 1/3 of mined rewards into a special fund, which is periodically transferred to an arbitrary active validator.
+- Created an innovative blockchain compression technology to remove intermediate intra-epoch blocks after reaching the final pBFT consensus in validators group. Together with blockchain pruning technology this makes Stegos the most compact blockchain ever.
+- Added Service Awards, a new incentive for validators to stay online. Each block contributes 1/3 of its reward into a special fund, which is periodically awarded to an arbitrary validator, which always stayed online since the last draw.
 - Reached 10x performance boost on Bulletproof validation. A single Bulletproof verification is now just 10 ms.
-- Increased performance of node synchronization and disk recovery from 200 to 6000 epochs per hour. We keep working on optimizing underlying crypto primitives.
+- Increased performance of node synchronization and disk recovery from 200 to 6000 epochs per hour. We keep working on optimizing the underlying crypto-primitives in order to speed up the node sync more.
 - Fine-tuned blockchain constants to get a trade off between finality time and node synchronization time. 
-- HashCash: more bug-fixing, Network, bug fixing of HashCash protocol.
-- Fork Resolution: more bug-fixing, Consensus, bug fixing of fork resolution mechanism for micro blocks
-- UTXO Timestamp Locking, Core Blockchain, implement locking of UTXOs
-- PublicPaymentUTXO: additional tx validation rules, Core Blockchain, implement additional transaction verification rules for transactions involving public payment UTXOs
-- PublicPaymentUTXO: support in wallet, Wallet, implement support for public payment UTXOs usage in wallet
+- More bug fixing of HashCash protocol.
+- More bug fixing of fork resolution mechanism for micro blocks.
+- Introduced UTXO Timestamp Locking.
+- PublicPaymentUTXOs: introduced additional tx validation rules and implemented support for public payment UTXOs usage in the wallet.
 
-See previous [releases](https://github.com/stegos/stegos/releases) and [the project plan](https://github.com/stegos/stegos/wiki/project-plan#sprint16) for additional information.
+See previous [releases](https://github.com/stegos/stegos/releases) and [the project plan](https://github.com/stegos/stegos/wiki/project-plan#sprint17) for additional information.
 
 ### Installation
 
