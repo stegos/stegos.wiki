@@ -388,17 +388,19 @@
 | 🔴 Base58 for Wallet Key | | RT |
 | ✅/🔴 WebSocket API Authorization | [link](https://github.com/stegos/stegos/issues/946) | RT |
 | ✅ Stress Testing: Tx Generator | | EC |
+| 🔴 Value Shuffle Cross Epoch | | VM |
 | 🔴 Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
 | 🔴 Service Awards Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
 | 🔴 Slashing Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/943) | VM |
-| 🔴 Value Shuffle Tests && Bug Fixes  | |  |
+| 🔴 Value Shuffle Tests && Bug Fixes  | | VM |
 | 🔴 Consensus Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/752) | VM |
-| 🔴 Persistency Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/447) | VM |
+| 🔴 Persistency Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/447) | RT |
 | 🔴 Stress Testing: Packet Delay and Loss | | EC |
 | 🔴 Stress Testing: Large Number of Nodes | | EC |
+| 🔴 API Tests | | RT |
 | ✅ Determine Cluster Configuration for Mainnet | | EC |
 | ✅/🔴 Changing Wallet Password  | [link](https://github.com/stegos/stegos/issues/940) | RT | 
-| 🔴 Variable Tx Fees | |  | 
+| 🔴 Variable Tx Fees | | RT | 
 | 🔴 Split log output and CLI | | RT |
 | 🔴 Automated Checks (Clippy, Overflow)  | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+18+%22+label%3Atesting+label%3Abuild+) | EC |
 | | | |
