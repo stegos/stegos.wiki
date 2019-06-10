@@ -379,29 +379,28 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Improve security of Docker image | | EC |
-| Persistent Tx History in Wallet | | |
-| Persistent Payment Certificates | [link](https://github.com/stegos/stegos/issues/945) | VM |
-| Tune Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | RT | 
-| Speed up node bootstrap | [link](https://github.com/stegos/stegos/labels/fast%20bootstrap) | RT | 
-| Integration with Wallet UI | | RT |
-| Base58 for Wallet Key | | RT |
-| WebSocket API Authorization | [link](https://github.com/stegos/stegos/issues/946) | RT |
-| Stress Testing: Tx Generator | | EC |
-| Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
-| Service Awards Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
-| Slashing Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/943) | VM |
-| Value Shuffle Tests && Bug Fixes  | |  |
-| Consensus Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/752) | VM |
-| Persistency Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/447) | VM |
-| Stress Testing: Packet Delay and Loss | | EC |
-| Stress Testing: Large Number of Nodes | | EC |
-| Determine Cluster Configuration for Mainnet | | EC |
-| Changing Wallet Password  | [link](https://github.com/stegos/stegos/issues/940) | RT | 
-| Variable Tx Fees | |  | 
-| Split log output and CLI | | RT |
-| Automated Checks (Clippy, Overflow)  | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+18+%22+label%3Atesting+label%3Abuild+) | EC |
-| Wallet UI: ??? | |  |
+| ✅ Improve security of Docker image | | EC |
+| ✅/🔴 Persistent Tx History in Wallet | | |
+| ✅/🔴 Persistent Payment Certificates | [link](https://github.com/stegos/stegos/issues/945) | VM |
+| ✅ Tune Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | RT | 
+| ✅ Speed up node bootstrap | [link](https://github.com/stegos/stegos/labels/fast%20bootstrap) | RT | 
+| ✅/🔴 Integration with Wallet UI | | RT |
+| 🔴 Base58 for Wallet Key | | RT |
+| ✅/🔴 WebSocket API Authorization | [link](https://github.com/stegos/stegos/issues/946) | RT |
+| ✅ Stress Testing: Tx Generator | | EC |
+| 🔴 Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
+| 🔴 Service Awards Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
+| 🔴 Slashing Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/943) | VM |
+| 🔴 Value Shuffle Tests && Bug Fixes  | |  |
+| 🔴 Consensus Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/752) | VM |
+| 🔴 Persistency Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/447) | VM |
+| 🔴 Stress Testing: Packet Delay and Loss | | EC |
+| 🔴 Stress Testing: Large Number of Nodes | | EC |
+| ✅ Determine Cluster Configuration for Mainnet | | EC |
+| ✅/🔴 Changing Wallet Password  | [link](https://github.com/stegos/stegos/issues/940) | RT | 
+| 🔴 Variable Tx Fees | |  | 
+| 🔴 Split log output and CLI | | RT |
+| 🔴 Automated Checks (Clippy, Overflow)  | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+18+%22+label%3Atesting+label%3Abuild+) | EC |
 | | | |
 | Study Merkle Mountain Ranges | | VL |
 
