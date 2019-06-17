@@ -421,17 +421,38 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| Use Base58 for wallet keys on the disk | | EC |
 | Speed up BLS | | DM |
+| Finalize blockchain constants | | RT |
 | Add more regular generators | | EC |
 | Add Value Shuffle generator | | EC |
 | Value Shuffle Tests && Bug Fixes  | | EC |
+| Support Payment Certificates in CLI | | VM |
+| Improve usability of CLI | | RT |
 | Integration with Wallet UI | | RT |
 | Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
 | Service Awards Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
 | Consensus Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/752) | VM |
 | Slashing Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/943) | VM |
-| Cleanup Wallet Code |  | VM |
+| Fix transaction tracking in wallet |  | VM |
 | Persistency Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/447) | RT |
 | API Tests && Bug Fixes | | RT |
 | Automated Checks (Clippy, Overflow)  | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+18+%22+label%3Atesting+label%3Abuild+) | EC |
 | Stress Testing: Packet Delay and Loss | | EC |
+
+## <a name="sprint19"></a> Sprint 20 - v1.1
+
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-07-01 - 2019-07-15
+
+🏷️ v1.1 - 
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/22)
+
+| **TASK**                                       | **ISSUES** | **RESP** |
+| ---------------------------------------------- | ---------- | -------- |
+| Further Wallet decoupling from Node | | |
+| Move Restaking from Wallet to Node | | |
+| Add Node API for getting PBC keypair  | | |
+| Staking on Wallet using remote Node's PBC keypair | | |
