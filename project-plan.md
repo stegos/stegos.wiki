@@ -12,7 +12,9 @@
 | **[Sprint #14](#sprint14)**  | 2019-04-08 - 2019-04-19 |  [v0.5 - Testnet 5](https://github.com/stegos/stegos/releases/tag/v0.5) |
 | **[Sprint #15](#sprint15)**  | 2019-04-22 - 2019-05-03 | [v0.6 - Testnet 6](https://github.com/stegos/stegos/releases/tag/v0.6) |
 | **[Sprint #16](#sprint16)**  | 2019-05-06 - 2019-05-17 | [v0.7 - Testnet 7](https://github.com/stegos/stegos/releases/tag/v0.7) |
-| **[Sprint #17](#sprint17)**  | 2019-05-20 - 2019-05-31 | v0.8 - Testnet 8 |
+| **[Sprint #17](#sprint17)**  | 2019-05-20 - 2019-06-03 | v0.8 - Mainnet Alpha 1 |
+| **[Sprint #18](#sprint18)**  | 2019-06-03 - 2019-06-17 | v0.9 - Mainnet Beta 1 |
+| **[Sprint #19](#sprint19)**  | 2019-06-17 - 2019-07-01 | v1.0 |
 
 ## <a name="sprint7"></a> Sprint #7 - MVP
 
@@ -335,13 +337,13 @@
 | ✅ Implement WAU (Wipe After Use) for all secrets | | DM |
 ----------
 
-## <a name="sprint17"></a> Sprint 17 - v0.8 - Testnet 8
+## <a name="sprint17"></a> Sprint 17 - v0.8 - Mainnet Alpha 1
 
 <a href="#plan">Back to the top</a>
 
-🗓️ 2019-05-20 - 2019-05-31
+🗓️ 2019-05-20 - 2019-06-03
 
-🏷️ [v0.8 - Testnet 8](https://github.com/stegos/stegos/releases/tag/v0.8)
+🏷️ [v0.8 - Mainnet Alpha 1](https://github.com/stegos/stegos/releases/tag/v0.8)
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/18)
 
@@ -367,28 +369,29 @@
 | 🔴 Research Node Auto-update and Hard-forking | | VL |
 | 🔴 Variable Fees in Tx | |  |
 
-## <a name="sprint18"></a> Sprint 18 - v0.9
+## <a name="sprint18"></a> Sprint 18 - v0.9 - Mainnet Beta 1
 
 <a href="#plan">Back to the top</a>
 
-🗓️ 2019-06-03 - 2019-06-14
+🗓️ 2019-06-03 - 2019-06-17
 
-🏷️ v0.9
+🏷️ [v0.9 - Mainnet Beta 1](https://github.com/stegos/stegos/releases/tag/v0.9)
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/19)
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| ✅/🔴 Speed up BLS | | DM |
 | ✅ Improve security of Docker image | | EC |
-| ✅/🔴 Persistent Tx History in Wallet | | |
-| ✅/🔴 Persistent Payment Certificates | [link](https://github.com/stegos/stegos/issues/945) | VM |
+| ✅ Persistent Tx History in Wallet | | |
+| ✅ Persistent Payment Certificates | [link](https://github.com/stegos/stegos/issues/945) | VM |
 | ✅ Tune Blockchain Constants | [link](https://github.com/stegos/stegos/issues/667) | RT | 
 | ✅ Speed up node bootstrap | [link](https://github.com/stegos/stegos/labels/fast%20bootstrap) | RT | 
-| ✅/🔴 Integration with Wallet UI | | RT |
-| 🔴 Base58 for Wallet Key | | RT |
-| ✅/🔴 WebSocket API Authorization | [link](https://github.com/stegos/stegos/issues/946) | RT |
+| ✅ Integration with Wallet UI | | RT |
+| ✅ Base58 for Wallet Key | | EC |
+| ✅ WebSocket API Authorization | [link](https://github.com/stegos/stegos/issues/946) | EC |
 | ✅ Stress Testing: Tx Generator | | EC |
-| 🔴 Value Shuffle Cross Epoch | | VM |
+| ✅ Value Shuffle Cross Epoch | | VM |
 | 🔴 Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
 | 🔴 Service Awards Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
 | 🔴 Slashing Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/943) | VM |
@@ -396,12 +399,12 @@
 | 🔴 Consensus Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/752) | VM |
 | 🔴 Persistency Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/447) | RT |
 | 🔴 Stress Testing: Packet Delay and Loss | | EC |
-| 🔴 Stress Testing: Large Number of Nodes | | EC |
+| ✅ Stress Testing: Large Number of Nodes | | EC |
 | 🔴 API Tests | | RT |
 | ✅ Determine Cluster Configuration for Mainnet | | EC |
-| ✅/🔴 Changing Wallet Password  | [link](https://github.com/stegos/stegos/issues/940) | RT | 
-| 🔴 Variable Tx Fees | | RT | 
-| 🔴 Split log output and CLI | | RT |
+| ✅ Changing Wallet Password  | [link](https://github.com/stegos/stegos/issues/940) | RT | 
+| ✅ Variable Tx Fees | | RT | 
+| ✅ Split log output and CLI | | RT |
 | 🔴 Automated Checks (Clippy, Overflow)  | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+18+%22+label%3Atesting+label%3Abuild+) | EC |
 | | | |
 | Study Merkle Mountain Ranges | | VL |
@@ -418,4 +421,13 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| | | |
+| ✅ Speed up BLS | | DM |
+| 🔴 Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
+| 🔴 Service Awards Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
+| 🔴 Slashing Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/943) | VM |
+| 🔴 Value Shuffle Tests && Bug Fixes  | | VM |
+| 🔴 Consensus Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/752) | VM |
+| 🔴 Persistency Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/447) | RT |
+| 🔴 Stress Testing: Packet Delay and Loss | | EC |
+| 🔴 API Tests | | RT |
+| 🔴 Automated Checks (Clippy, Overflow)  | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+18+%22+label%3Atesting+label%3Abuild+) | EC |
