@@ -421,7 +421,7 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| ✅ Speed up BLS | | DM |
+| ✅/🔴 Speed up BLS | | DM |
 | 🔴 Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
 | 🔴 Service Awards Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
 | 🔴 Slashing Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/943) | VM |
