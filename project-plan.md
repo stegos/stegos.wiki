@@ -407,7 +407,7 @@
 | ✅ Split log output and CLI | | RT |
 | 🔴 Automated Checks (Clippy, Overflow)  | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+18+%22+label%3Atesting+label%3Abuild+) | EC |
 | | | |
-| Study Merkle Mountain Ranges | | VL |
+| ✅ Study Merkle Mountain Ranges | | VL |
 
 ## <a name="sprint19"></a> Sprint 19 - v1.0
 
