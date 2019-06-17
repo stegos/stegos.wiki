@@ -428,8 +428,9 @@
 | Integration with Wallet UI | | RT |
 | Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
 | Service Awards Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
-| Slashing Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/943) | VM |
 | Consensus Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/752) | VM |
+| Slashing Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/943) | VM |
+| Cleanup Wallet Code |  | VM |
 | Persistency Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/447) | RT |
 | API Tests && Bug Fixes | | RT |
 | Automated Checks (Clippy, Overflow)  | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+18+%22+label%3Atesting+label%3Abuild+) | EC |
