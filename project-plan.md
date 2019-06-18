@@ -12,8 +12,8 @@
 | **[Sprint #14](#sprint14)**  | 2019-04-08 - 2019-04-19 |  [v0.5 - Testnet 5](https://github.com/stegos/stegos/releases/tag/v0.5) |
 | **[Sprint #15](#sprint15)**  | 2019-04-22 - 2019-05-03 | [v0.6 - Testnet 6](https://github.com/stegos/stegos/releases/tag/v0.6) |
 | **[Sprint #16](#sprint16)**  | 2019-05-06 - 2019-05-17 | [v0.7 - Testnet 7](https://github.com/stegos/stegos/releases/tag/v0.7) |
-| **[Sprint #17](#sprint17)**  | 2019-05-20 - 2019-06-03 | v0.8 - Mainnet Alpha 1 |
-| **[Sprint #18](#sprint18)**  | 2019-06-03 - 2019-06-17 | v0.9 - Mainnet Beta 1 |
+| **[Sprint #17](#sprint17)**  | 2019-05-20 - 2019-06-03 | v0.8 - Mainnet Preview 1 |
+| **[Sprint #18](#sprint18)**  | 2019-06-03 - 2019-06-17 | v0.9 - Mainnet Preview 2 |
 | **[Sprint #19](#sprint19)**  | 2019-06-17 - 2019-07-01 | v1.0 |
 
 ## <a name="sprint7"></a> Sprint #7 - MVP
@@ -337,13 +337,13 @@
 | ✅ Implement WAU (Wipe After Use) for all secrets | | DM |
 ----------
 
-## <a name="sprint17"></a> Sprint 17 - v0.8 - Mainnet Alpha 1
+## <a name="sprint17"></a> Sprint 17 - v0.8 - Preview 1
 
 <a href="#plan">Back to the top</a>
 
 🗓️ 2019-05-20 - 2019-06-03
 
-🏷️ [v0.8 - Mainnet Alpha 1](https://github.com/stegos/stegos/releases/tag/v0.8)
+🏷️ [v0.8 - Mainnet Preview 1](https://github.com/stegos/stegos/releases/tag/v0.8)
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/18)
 
@@ -369,13 +369,13 @@
 | 🔴 Research Node Auto-update and Hard-forking | | VL |
 | 🔴 Variable Fees in Tx | |  |
 
-## <a name="sprint18"></a> Sprint 18 - v0.9 - Mainnet Beta 1
+## <a name="sprint18"></a> Sprint 18 - v0.9 - Mainnet Preview 2
 
 <a href="#plan">Back to the top</a>
 
 🗓️ 2019-06-03 - 2019-06-17
 
-🏷️ [v0.9 - Mainnet Beta 1](https://github.com/stegos/stegos/releases/tag/v0.9)
+🏷️ [v0.9 - Mainnet Preview 2](https://github.com/stegos/stegos/releases/tag/v0.9)
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/19)
 
