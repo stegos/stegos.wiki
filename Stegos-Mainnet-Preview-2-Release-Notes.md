@@ -1,38 +1,75 @@
 Stegos creates cutting-edge technology that keeps your secrets safe from prying eyes so you feel empowered and secure.
 
-This is a first preview release of upcoming Stegos mainnet. This preview version is considered mostly feature-complete. All core features have been implemented, yet some improvements and bug fixes need to be made for the final release.
+This is a second preview release of upcoming Stegos mainnet. This release declares the feature freeze - no new features are planned until upcoming mainnet release. Some improvements and bug fixes need to be made for the final release.
 
 ### New in Stegos v0.9:
 
-See previous [releases](https://github.com/stegos/stegos/releases) and [the project plan](https://github.com/stegos/stegos/wiki/project-plan#sprint17) for additional information.
+See previous [releases](https://github.com/stegos/stegos/releases) and [the project plan](https://github.com/stegos/stegos/wiki/project-plan#sprint18) for additional information.
 
 ### Installation
 
-If you upgrading from the previous release, please reset your blockchain database first:
+Starting from the release, two components are provided:
 
-```
-rm -rf database/
-```
+- `stegosd` - Stegos Full Node Daemon.
+- `stegos` - Stegos Command-Line Client.
 
-#### Linux 64-bit:
+#### Running Node
 
-Start Stegos Node (stegosd):
+Download and run Stegos Node.
+
+**Linux 64-bit:**
 
 ```bash
 curl -L https://github.com/stegos/stegos/releases/download/v0.9/stegosd-linux-x64 -o stegosd
 chmod a+x stegos
-./stegosd
+./stegos
 ```
 
-#### macOS 64-bit:
+**macOS 64-bit:**
 
 ```bash
-curl -L https://github.com/stegos/stegos/releases/download/v0.8/stegos-macos-x64 -o stegos
+curl -L https://github.com/stegos/stegos/releases/download/v0.9/stegos-macos-x64 -o stegos
 chmod a+x stegos
 ./stegos
 ```
 
-Right after the start the node will print a lot of `INFO` messages with debugging information regarding bootstrapping your node. Press `Enter` to get `stegos>` prompt. To get help enter `help` command at the prompt. 
+On the first start the node will create a new wallet. Please create a strong password and save it in a safe place. This password is used locally to encrypt your data on the disk. There is no password recovery mechanism.
+
+The following files and directories will be created:
+
+- `wallet.skey` - Wallet Secret Key.
+- `wallet.pkey` - Wallet Public Key (Address) in Base58 format
+- `network.skey` - Network Secret Key.
+- `network.pkey` - Network Public Key in HEX format
+- `data/chain/` - Blockchain Database.
+- `data/wallet/` - Wallet Database.
+- `api_token.txt` - API Token need to connect to API.
+
+Right after creating a new wallet, the node will start synchronizing with the network and print a lot of `INFO` messages with debugging information regarding your node. 
+
+#### Connecting to Node
+
+Download and run a command-line client.
+
+**Linux 64-bit:**
+
+```bash
+curl -L https://github.com/stegos/stegos/releases/download/v0.9/stegos-linux-x64 -o stegos
+chmod a+x stegos
+./stegos
+```
+
+**macOS 64-bit**:
+
+```bash
+curl -L https://github.com/stegos/stegos/releases/download/v0.9/stegos-macos-x64 -o stegos
+chmod a+x stegos
+./stegos
+```
+
+The command-line client will connect to the running node and print `stegos>` prompt. To get help enter `help` command at the prompt. 
+
+By default, the client reads API token from `api_token.txt` file in the current directory and tries to connect to default (`127.0.0.1:3145`) node address. Please see `stegos --help` to override these options.
 
 ### Feedback
 
