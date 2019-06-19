@@ -7,6 +7,7 @@
 * [Technical paper](https://stegos.com/docs/yellowpaper.pdf)
 * [Technology Demo](https://youtu.be/wb4Q6wyezWM)
 * [Release Notes](https://github.com/stegos/stegos/releases)
+  * [Mainnet Preview 1](https://github.com/stegos/stegos/releases/tag/v0.8)
   * [Testnet 7](https://github.com/stegos/stegos/releases/tag/v0.7)
   * [Testnet 6](https://github.com/stegos/stegos/releases/tag/v0.6)
   * [Testnet 5](https://github.com/stegos/stegos/releases/tag/v0.5)
