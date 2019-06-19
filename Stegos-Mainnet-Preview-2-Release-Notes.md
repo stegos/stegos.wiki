@@ -32,8 +32,8 @@ Download and run Stegos Node.
 
 ```bash
 curl -L https://github.com/stegos/stegos/releases/download/v0.9/stegosd-linux-x64 -o stegosd
-chmod a+x stegos
-./stegos
+chmod a+x stegosd
+./stegosd
 ```
 
 **macOS 64-bit:**
