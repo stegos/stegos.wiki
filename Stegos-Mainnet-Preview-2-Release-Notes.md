@@ -4,11 +4,22 @@ This is a second preview release of upcoming Stegos mainnet. This release declar
 
 ### New in Stegos v0.9:
 
+- Split binary to a full node daemon (`stegosd`) and a command-line client (`stegos`).
+- Added persistent payment history to wallet.
+- Introduced Payment Certificates to wallet - a way to prove that payment has been made.
+- Switched to Base58 for external representation of wallet public keys (addresses) to provide more user-friendly encoding of addresses.
+- Introduced the ability to set arbitrary fee amount for transaction in order to increase chances of transaction to be included in the nearest block.
+- Introduced API tokens for authorizing WebSockets API usage, even on localhost.
+- Provided the ability for the user to change wallet password.
+- Strengthen the security of the node's docker image.
+
 See previous [releases](https://github.com/stegos/stegos/releases) and [the project plan](https://github.com/stegos/stegos/wiki/project-plan#sprint18) for additional information.
+
+Upgrading from Mainnet Preview 1 is not supported - please start from a clean directory without old databases and keys.
 
 ### Installation
 
-Starting from the release, two components are provided:
+Starting from this release, two components of Stegos Platform are provided:
 
 - `stegosd` - Stegos Full Node Daemon.
 - `stegos` - Stegos Command-Line Client.
