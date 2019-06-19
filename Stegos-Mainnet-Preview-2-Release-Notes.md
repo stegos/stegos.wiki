@@ -37,15 +37,15 @@ On the first start the node will create a new wallet. Please create a strong pas
 
 The following files and directories will be created:
 
-- `wallet.skey` - Wallet Secret Key.
 - `wallet.pkey` - Wallet Public Key (Address) in Base58 format
-- `network.skey` - Network Secret Key.
+- `wallet.skey` - Wallet Secret Key.
 - `network.pkey` - Network Public Key in HEX format
+- `network.skey` - Network Secret Key.
 - `data/chain/` - Blockchain Database.
 - `data/wallet/` - Wallet Database.
-- `api_token.txt` - API Token need to connect to API.
+- `api_token.txt` - API Token need to connect to Node API.
 
-Right after creating a new wallet, the node will start synchronizing with the network and print a lot of `INFO` messages with debugging information regarding your node. 
+After creation of a new wallet, the node will start synchronizing with the network and print a lot of `INFO` messages with debugging information regarding synchronization status. 
 
 #### Connecting to Node
 
@@ -67,9 +67,7 @@ chmod a+x stegos
 ./stegos
 ```
 
-The command-line client will connect to the running node and print `stegos>` prompt. To get help enter `help` command at the prompt. 
-
-By default, the client reads API token from `api_token.txt` file in the current directory and tries to connect to default (`127.0.0.1:3145`) node address. Please see `stegos --help` to override these options.
+The command-line client will try to connect to local node and print `stegos>` prompt. To get help enter `help` command at the prompt. By default, the client reads API token from `api_token.txt` file in the current directory and tries to connect to default (`127.0.0.1:3145`) Node address. Please see `stegos --help` to override these options.
 
 ### Feedback
 
