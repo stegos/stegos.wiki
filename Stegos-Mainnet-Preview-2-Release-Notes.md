@@ -1,15 +1,15 @@
 Stegos creates cutting-edge technology that keeps your secrets safe from prying eyes so you feel empowered and secure.
 
-This is a second preview release of upcoming Stegos mainnet. This release declares the feature freeze - no new features are planned until upcoming mainnet release. Some improvements and bug fixes need to be made for the final release.
+This is a second Preview release of upcoming Stegos mainnet. We declare the feature freeze with this release - no new features are planned until the upcoming mainnet release. Of course, some minor improvements and bug fixes will be made until the final mainnet release.
 
 ### New in Stegos v0.9:
 
-- Split binary to a full node daemon (`stegosd`) and a command-line client (`stegos`).
-- Added persistent payment history to wallet (see `show history` command`).
-- Introduced Payment Certificates - a way to prove that payment has been made.
+- Node has been split into two binaries: a full node daemon (`stegosd`) and a command-line client (`stegos`).
+- Persistent history of transactions has been added to wallet (see `show history` command).
+- Payment Certificates have been introduced in wallet - an (optional) way for a sender to prove to arbitrary third-parties that he made a particular payment.
 - Switched to Base58 for external representation of wallet public keys (addresses) to provide more user-friendly encoding of addresses.
-- Introduced the ability to set arbitrary fee amount for transaction in order to increase chances of transaction to be included in the nearest block.
-- Introduced API tokens for authorizing WebSockets API usage, even on localhost.
+- Introduced the ability to set arbitrary fee amount for transactions, to increase chances of transaction to be included in the nearest block.
+- Introduced API tokens for authorizing WebSockets API usage, even for localhost.
 - Provided the ability for the user to change wallet password.
 - Strengthen the security of the node's docker image.
 
@@ -21,8 +21,8 @@ Upgrading from Mainnet Preview 1 is not supported - please start from a clean di
 
 Starting from this release, two components of Stegos Platform are provided:
 
-- `stegosd` - Stegos Full Node Daemon.
-- `stegos` - Stegos Command-Line Client.
+ - `stegosd` - Stegos Full Node Daemon.
+ - `stegos` - Stegos Command-Line Client.
 
 #### Running Node
 
@@ -44,7 +44,7 @@ chmod a+x stegosd
 ./stegosd
 ```
 
-On the first start the node will create a new wallet. Please create a strong password and save it in a safe place. This password is used locally to encrypt your data on the disk. There is no password recovery mechanism.
+On the first start, the node will create a new wallet. Please create a strong password and save it in a safe place. This password is used locally to encrypt your data on the disk. There is no password recovery mechanism.
 
 The following files and directories will be created:
 
