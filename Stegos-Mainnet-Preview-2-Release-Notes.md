@@ -39,9 +39,9 @@ chmod a+x stegos
 **macOS 64-bit:**
 
 ```bash
-curl -L https://github.com/stegos/stegos/releases/download/v0.9/stegos-macos-x64 -o stegos
-chmod a+x stegos
-./stegos
+curl -L https://github.com/stegos/stegos/releases/download/v0.9/stegosd-macos-x64 -o stegosd
+chmod a+x stegosd
+./stegosd
 ```
 
 On the first start the node will create a new wallet. Please create a strong password and save it in a safe place. This password is used locally to encrypt your data on the disk. There is no password recovery mechanism.
