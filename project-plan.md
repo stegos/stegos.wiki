@@ -475,6 +475,7 @@
 | Service Awards tests && bug fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
 | Fix Clippy warning | | EC |
 | Fix Linux static build  | | RT |
+| Forward compatibility | | RT |
 
 ## <a name="sprint21"></a> Sprint 21 - v1.1
 
