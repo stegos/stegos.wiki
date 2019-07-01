@@ -14,7 +14,9 @@
 | **[Sprint #16](#sprint16)**  | 2019-05-06 - 2019-05-17 | [v0.7 - Testnet 7](https://github.com/stegos/stegos/releases/tag/v0.7) |
 | **[Sprint #17](#sprint17)**  | 2019-05-20 - 2019-06-03 | v0.8 - Mainnet Preview 1 |
 | **[Sprint #18](#sprint18)**  | 2019-06-03 - 2019-06-17 | v0.9 - Mainnet Preview 2 |
-| **[Sprint #19](#sprint19)**  | 2019-06-17 - 2019-07-01 | v1.0 |
+| **[Sprint #19](#sprint19)**  | 2019-06-17 - 2019-07-01 | v0.10 - Mainnet Preview 3 |
+| **[Sprint #20](#sprint20)**  | 2019-07-01 - 2019-07-15 | v1.0 |
+| **[Sprint #21](#sprint21)**  | 2019-07-15 - 2019-07-29 | v1.1 |
 
 ## <a name="sprint7"></a> Sprint #7 - MVP
 
@@ -415,43 +417,75 @@
 
 🗓️ 2019-06-17 - 2019-06-28
 
-🏷️ v1.0 - 
+🏷️ v0.9 - Mainnet Preview 3
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/21)
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Use Base58 for wallet keys on the disk | | EC |
-| Speed up BLS | | DM |
-| Finalize blockchain constants | | RT |
-| Add more regular generators | | EC |
-| Add Value Shuffle generator | | EC |
-| Value Shuffle Tests && Bug Fixes  | | EC |
-| Support Payment Certificates in CLI | | VM |
-| Improve usability of CLI | | RT |
-| Integration with Wallet UI | | RT |
-| Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
-| Service Awards Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
-| Consensus Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/752) | VM |
-| Slashing Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/943) | VM |
-| Fix transaction tracking in wallet |  | VM |
-| Persistency Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/447) | RT |
-| API Tests && Bug Fixes | | RT |
-| Automated Checks (Clippy, Overflow)  | [link](https://github.com/stegos/stegos/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+18+%22+label%3Atesting+label%3Abuild+) | EC |
-| Stress Testing: Packet Delay and Loss | | EC |
+| ✅ Use Base58 for wallet keys on the disk | | EC |
+| ✅ Speed up BLS | | DM |
+| ✅/🔴 Finalize blockchain constants | | RT |
+| 🔴 Add more regular generators | | EC |
+| 🔴 Add Value Shuffle generator | | EC |
+| ✅/🔴 Value Shuffle Tests && Bug Fixes  | | EC, VM |
+| ✅ Support Payment Certificates in CLI | | VM |
+| ✅ Improve usability of CLI | | RT |
+| ✅/🔴 Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
+| 🔴 Service Awards Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
+| ✅ Consensus Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/752) | VM |
+| ✅ Slashing Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/943) | VM |
+| 🔴 Fix transaction tracking in wallet |  | VM |
+| 🔴 Persistency Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/447) | RT |
+| 🔴 API Tests && Bug Fixes | | RT |
+| ✅/🔴 Wallet Tests && Bug Fixes | | VM |
+| 🔴 Clippy Checks | | EC |
+| ✅ Rust Overflow Checks | | RT |
+| 🔴 Stress Testing: Packet Delay and Loss | | EC |
+| | | |
+| ✅ Switch to Curve25519 Dalek | | DM |
+| ✅ Benchmarking | | RT |
+| ✅ Switch to Rust Nightly | | EC, RT |
+| ✅ Fix code coverage on codecov.io | | VM |
 
-## <a name="sprint19"></a> Sprint 20 - v1.1
+## <a name="sprint20"></a> Sprint 20 - v1.0
 
 <a href="#plan">Back to the top</a>
 
 🗓️ 2019-07-01 - 2019-07-15
 
-🏷️ v1.1 - 
+🏷️ v1.0 - 
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/22)
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| Add VDF for Micro Blocks | | RT |
+| Finalize blockchain constants | | RT |
+| Multiple Wallets API | | ? |
+| Value Shuffle Tests && Bug Fixes  | | EC, VM |
+| Add more regular generators | | EC |
+| Add Value Shuffle generator | | EC |
+| Fix transaction tracking in Wallet |  | VM |
+| Stress Testing: Packet Delay and Loss | | EC |
+| Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
+| Service Awards Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
+| 🔴 Clippy Checks | | EC |
+| Try to fix static build | | RT |
+
+## <a name="sprint21"></a> Sprint 21 - v1.1
+
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-07-15 - 2019-07-29
+
+🏷️ v1.1 - 
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/23)
+
+| **TASK**                                       | **ISSUES** | **RESP** |
+| ---------------------------------------------- | ---------- | -------- |
+
 | Further Wallet decoupling from Node | | |
 | Move Restaking from Wallet to Node | | |
 | Add Node API for getting PBC keypair  | | |
