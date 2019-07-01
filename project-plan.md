@@ -461,17 +461,20 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| Multiple Wallets API | | RT |
+| Transaction status tracking in Wallet API |  | RT |
+| Transaction status tracking in Wallet Payment History |  | VM |
 | Add VDF for Micro Blocks | | RT |
+| Move Restaking from Wallet to Node | | RT |
+| Set earnings address in Node config | | RT |
 | Finalize blockchain constants | | RT |
-| Multiple Wallets API | | VM |
+| Mainnet bootstrap checklist  | | VL |
 | Value Shuffle tests && bug fixes | | EC, VM |
-| Fix transaction tracking in Wallet |  | VM |
 | Wallet Tests && Bug Fixes | | VM |
 | Blockchain tests && bug fixes   | [link](https://github.com/stegos/stegos/issues/394) | RT |
 | Service Awards tests && bug fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
 | Fix Clippy warning | | EC |
 | Fix Linux static build  | | RT |
-| Stress Testing: Packet Delay and Loss | | EC |
 
 ## <a name="sprint21"></a> Sprint 21 - v1.1
 
@@ -486,6 +489,5 @@
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
 | Further Wallet decoupling from Node | | |
-| Move Restaking from Wallet to Node | | |
 | Add Node API for getting PBC keypair  | | |
 | Staking on Wallet using remote Node's PBC keypair | | |
