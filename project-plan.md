@@ -419,7 +419,7 @@
 
 🏷️ v0.9 - Mainnet Preview 3
 
-🔗 [Issues](https://github.com/stegos/stegos/milestone/21)
+🔗 [Issues](https://github.com/stegos/stegos/milestone/20)
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
@@ -428,26 +428,26 @@
 | ✅/🔴 Finalize blockchain constants | | RT |
 | ✅ Add more regular generators | | EC |
 | ✅ Add Value Shuffle generator | | EC |
-| ✅/🔴 Value Shuffle Tests && Bug Fixes  | | EC, VM |
+| ✅/🔴 Value Shuffle tests && bug fixes  | | EC, VM |
 | ✅ Support Payment Certificates in CLI | | VM |
 | ✅ Improve usability of CLI | | RT |
-| ✅/🔴 Blockchain Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
-| 🔴 Service Awards Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
-| ✅ Consensus Tests && Bug Fixes  | [link](https://github.com/stegos/stegos/issues/752) | VM |
-| ✅ Slashing Tests && Bug Fixes | [link](https://github.com/stegos/stegos/issues/943) | VM |
+| ✅/🔴 Blockchain tests && bug fixes  | [link](https://github.com/stegos/stegos/issues/394) | RT |
+| 🔴 Service Awards tests && bug fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
+| ✅ Consensus tests && bug fixes | [link](https://github.com/stegos/stegos/issues/752) | VM |
+| ✅ Slashing tests && bug fixes | [link](https://github.com/stegos/stegos/issues/943) | VM |
 | 🔴 Fix transaction tracking in wallet |  | VM |
-| <s>🔴 Persistency Tests && Bug Fixes</s>  | [link](https://github.com/stegos/stegos/issues/447) | RT |
+| <s>🔴 Persistency tests && bug fixes</s>  | [link](https://github.com/stegos/stegos/issues/447) | RT |
 | 🔴 API Tests && Bug Fixes | | RT |
 | 🔴 Clippy Checks | | EC |
 | ✅ Rust Overflow Checks | | RT |
 | 🔴 Stress Testing: Packet Delay and Loss | | EC |
 | | | |
-| ✅ Switch to Curve25519 Dalek | | DM |
-| ✅ Benchmarking | | RT |
+| ✅ Benchmarks | | RT |
 | ✅ Switch to Rust Nightly | | EC, RT |
+| ✅ Switch to Curve25519 Dalek | | DM |
 | ✅ Fix code coverage on codecov.io | | VM |
 | ✅ Speed up synchronization and recovery | | RT |
-| ✅/🔴 Wallet Tests && Bug Fixes | | VM |
+| ✅/🔴 Wallet tests && bug fixes | | VM |
 
 ## <a name="sprint20"></a> Sprint 20 - v1.0
 
@@ -457,7 +457,7 @@
 
 🏷️ v1.0 - 
 
-🔗 [Issues](https://github.com/stegos/stegos/milestone/22)
+🔗 [Issues](https://github.com/stegos/stegos/milestone/21)
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
