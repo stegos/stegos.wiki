@@ -1,6 +1,6 @@
 Stegos creates cutting-edge technology that keeps your secrets safe from prying eyes so you feel empowered and secure.
 
-This is a third Preview release of upcoming Stegos mainnet. We declare the feature freeze with this release - no new features are planned until the upcoming mainnet release. Of course, some minor improvements and bug fixes will be made until the final mainnet release.
+This is a third Preview release of upcoming Stegos mainnet. In order to boost node synchronization and bootstrap performance we have switched to the new pairing curve, BLS12-381, reducing BLS signature verification by the factor of 40. Another major achievement was switching single curve crypto from Curve1174 to Curve25519 in order to increase Bulletproofs performance and provide a compatibility to iOS13 CryptoKit.
 
 ### New in Stegos v0.10:
 
@@ -17,7 +17,7 @@ Upgrading from Mainnet Preview 2 is not supported - please start from a clean di
 
 ### Installation
 
-Starting from this release, two components of Stegos Platform are provided:
+Starting from Mainnet Preview 2 release, two components of Stegos Platform are provided:
 
  - `stegosd` - Stegos Full Node Daemon.
  - `stegos` - Stegos Command-Line Client.
