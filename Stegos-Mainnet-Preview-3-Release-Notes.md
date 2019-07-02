@@ -8,8 +8,6 @@ This is a third Preview release of upcoming Stegos mainnet. In order to boost no
 - Switched to Dalek *Curve25519* implementation for single curve crypto, **[Crypto]**, 10x improvement in Bulletproof verification time, future compatibility with iOS CryptoKit.
 - Implemented of Payment Certificates in CLI Wallet, **[Wallet]**, payment certificates are needed if you have to proof that you send a particular amount of tokens to somebody.
 - Switched to using Base58 for wallet keys on the disk, **[Wallet]**, more user-friendly external representation of keys saved on disk.
-- Stress Testing: Packet Delay and Loss, **[Testing]**, part of test harness.
-- Stress Testing: Blockchain, Consensus, Service Awards, Slashing, ValueShuffle, **[Testing]**, stress testing the vital subsystems using transactional loads from transaction generator.
 
 See previous [releases](https://github.com/stegos/stegos/releases) and [the project plan](https://github.com/stegos/stegos/wiki/project-plan#sprint19) for additional information.
 
