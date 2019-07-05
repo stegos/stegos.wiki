@@ -5,6 +5,8 @@
 * [Official blog](https://stegos.com/news/)
 * Whitepaper ([EN](Whitepaper-EN), [CN](Whitepaper-CN))
 * [Release Notes](https://github.com/stegos/stegos/releases)
+  * [Mainnet Preview 3](https://github.com/stegos/stegos/releases/tag/v0.10)
+  * [Mainnet Preview 2](https://github.com/stegos/stegos/releases/tag/v0.9)
   * [Mainnet Preview 1](https://github.com/stegos/stegos/releases/tag/v0.8)
   * [Testnet 7](https://github.com/stegos/stegos/releases/tag/v0.7)
   * [Testnet 6](https://github.com/stegos/stegos/releases/tag/v0.6)
