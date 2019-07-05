@@ -4,8 +4,6 @@
 
 * [Official blog](https://stegos.com/news/)
 * Whitepaper ([EN](Whitepaper-EN), [CN](Whitepaper-CN))
-* [Technical paper](https://stegos.com/docs/yellowpaper.pdf)
-* [Technology Demo](https://youtu.be/wb4Q6wyezWM)
 * [Release Notes](https://github.com/stegos/stegos/releases)
   * [Mainnet Preview 1](https://github.com/stegos/stegos/releases/tag/v0.8)
   * [Testnet 7](https://github.com/stegos/stegos/releases/tag/v0.7)
