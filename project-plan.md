@@ -462,13 +462,13 @@
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
 | ✅ Multiple Wallets API | | RT |
-| ✅/🔴 Transaction status tracking in Wallet API |  | RT |
+| ✅ Transaction status tracking in Wallet API |  | RT |
 | ✅ Transaction status tracking in Wallet Payment History |  | VM |
 | ✅/🔴 VDF and Kalman filter for Micro Blocks | | DM |
 | ✅ Move Restaking from Wallet to Node | | RT |
 | ✅ Set earnings address in Node config | | RT |
-| 🔴 Finalize blockchain constants | | RT |
-| 🔴 Seamless Bootstrap | | RT |
+| ✅ Finalize blockchain constants | | RT |
+| ✅ Seamless Bootstrap | | EC |
 | 🔴 Mainnet bootstrap checklist  | | VL |
 | ✅/🔴 Value Shuffle tests && bug fixes | | EC, VM |
 | 🔴 Wallet Tests && Bug Fixes | | VM |
