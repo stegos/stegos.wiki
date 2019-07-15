@@ -15,8 +15,9 @@
 | **[Sprint #17](#sprint17)**  | 2019-05-20 - 2019-06-03 | v0.8 - Mainnet Preview 1 |
 | **[Sprint #18](#sprint18)**  | 2019-06-03 - 2019-06-17 | v0.9 - Mainnet Preview 2 |
 | **[Sprint #19](#sprint19)**  | 2019-06-17 - 2019-07-01 | v0.10 - Mainnet Preview 3 |
-| **[Sprint #20](#sprint20)**  | 2019-07-01 - 2019-07-15 | v1.0 |
-| **[Sprint #21](#sprint21)**  | 2019-07-15 - 2019-07-29 | v1.1 |
+| **[Sprint #20](#sprint20)**  | 2019-07-01 - 2019-07-15 | v0.11 - Mainnet Preview 4 |
+| **[Sprint #21](#sprint21)**  | 2019-07-15 - 2019-07-29 | Mainnet v1.0 |
+| **[Sprint #22](#sprint22)**  | 2019-07-29 - 2019-08-05 | Mainnet v1.1 |
 
 ## <a name="sprint7"></a> Sprint #7 - MVP
 
@@ -449,13 +450,13 @@
 | ✅ Speed up synchronization and recovery | | RT |
 | ✅/🔴 Wallet tests && bug fixes | | VM |
 
-## <a name="sprint20"></a> Sprint 20 - v1.0
+## <a name="sprint20"></a> Sprint 20 - Mainnet Preview 4
 
 <a href="#plan">Back to the top</a>
 
 🗓️ 2019-07-01 - 2019-07-15
 
-🏷️ v1.0 - 
+🏷️ v0.11 - Mainnet Preview 4
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/21)
 
@@ -464,28 +465,47 @@
 | ✅ Multiple Wallets API | | RT |
 | ✅ Transaction status tracking in Wallet API |  | RT |
 | ✅ Transaction status tracking in Wallet Payment History |  | VM |
-| ✅/🔴 VDF and Kalman filter for Micro Blocks | | DM |
+| ✅ VDF and Kalman filter for Micro Blocks | | DM |
 | ✅ Move Restaking from Wallet to Node | | RT |
 | ✅ Set earnings address in Node config | | RT |
 | ✅ Finalize blockchain constants | | RT |
 | ✅ Seamless Bootstrap | | EC |
 | 🔴 Mainnet bootstrap checklist  | | VL |
-| ✅/🔴 Value Shuffle tests && bug fixes | | EC, VM |
-| 🔴 Wallet Tests && Bug Fixes | | VM |
-| 🔴 Blockchain tests && bug fixes   | [link](https://github.com/stegos/stegos/issues/394) | RT |
-| 🔴 Service Awards tests && bug fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
+| ✅ Value Shuffle tests && bug fixes | | EC, VM |
+| ✅/🔴 Wallet Tests && Bug Fixes | | VM |
+| ✅ Blockchain tests && bug fixes   | [link](https://github.com/stegos/stegos/issues/394) | RT |
+| ✅ Service Awards tests && bug fixes | [link](https://github.com/stegos/stegos/issues/944) | VM |
 | 🔴 Fix Clippy warning | | EC |
 | 🔴 Forward compatibility | | RT |
 | | | |
+| ✅ Burn smallest UTXO in Wallet | | EC |
 | 🔴 Account Names | | RT |
 
-## <a name="sprint21"></a> Sprint 21 - v1.1
+## <a name="sprint21"></a> Mainnet v1.0
 
 <a href="#plan">Back to the top</a>
 
 🗓️ 2019-07-15 - 2019-07-29
 
-🏷️ v1.1 - 
+🏷️ Mainnet v1.0
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/22)
+
+| **TASK**                                       | **ISSUES** | **RESP** |
+| ---------------------------------------------- | ---------- | -------- |
+| Finish with VDF | | RT |
+| Account Names | | RT |
+| Mainnet bootstrap checklist  | | VL |
+| Forward compatibility | | RT |
+| Research PIR | | DM |
+| Tests && Bug Fixes | | VM, EC, RT |
+| Fix Clippy warning | | EC |
+
+## <a name="sprint22"></a> Mainnet v1.1
+
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-07-29 - 2019-08-05
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/23)
 
