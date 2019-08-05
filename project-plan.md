@@ -502,6 +502,7 @@
 | ✅ Speed up synchronization | | RT |
 | ✅ Improve monitoring metrics | | VM |
 | ✅ Re-send transaction on timeout | | RT |
+| ✅ CI for Stegos Wallet | | RT, EC |
 | ✅ Other tests && bug fixes | | EC, VM, DM, RT |
 | ✅ A prototype of Queue Shuffle | | DM |
 
@@ -515,10 +516,16 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Direct Synchronization | | EC |
-| Forward compatibility | | RT |
-| Refactor Snowball implementation | | RT, DM |
-| Track unspent UTXO in Snowball | | VM, EC |
-| Initial token distribution | | VL |
+| Streaming protocol for synchronization | | EC |
+| Rewrite loader to use streaming protocol | | RT |
+| Snowball: streamline implementation | | RT, DM |
+| Snowball: track unspent UTXO | | VM |
+| Snowball: rework signature collection | | VM |
+| Forward compatibility design | | RT, VL |
+| Initial token distribution | | VL, JR |
+| | | |
 | Document API | | RT, EC |
+| Speed up wallet recovery | | ? |  
+| Start API before recovery | | ? |  
+| OOM protection | | ? |  
 | Fix clippy warnings | | ? |
