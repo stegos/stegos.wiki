@@ -16,8 +16,8 @@
 | **[Sprint #18](#sprint18)**  | 2019-06-03 - 2019-06-17 | v0.9 - Mainnet Preview 2 |
 | **[Sprint #19](#sprint19)**  | 2019-06-17 - 2019-07-01 | v0.10 - Mainnet Preview 3 |
 | **[Sprint #20](#sprint20)**  | 2019-07-01 - 2019-07-15 | v0.11 - Mainnet Preview 4 |
-| **[Sprint #21](#sprint21)**  | 2019-07-15 - 2019-07-29 | Mainnet v1.0 |
-| **[Sprint #22](#sprint22)**  | 2019-07-29 - 2019-08-05 | Mainnet v1.1 |
+| **[Sprint #21](#sprint21)**  | 2019-07-15 - 2019-08-05 | v0.12 - Mainnet Preview 5 |
+| **[Sprint #22](#sprint22)**  | 2019-08-05 - 2019-08-19 | Mainnet v1.0 |
 
 ## <a name="sprint7"></a> Sprint #7 - MVP
 
@@ -481,36 +481,44 @@
 | ✅ Burn smallest UTXO in Wallet | | EC |
 | 🔴 Account Names | | RT |
 
-## <a name="sprint21"></a> Mainnet v1.0
+## <a name="sprint21"></a> Mainnet Preview 5
 
 <a href="#plan">Back to the top</a>
 
-🗓️ 2019-07-15 - 2019-07-29
+🗓️ 2019-07-15 - 2019-08-05
 
-🏷️ Mainnet v1.0
+🏷️ v0.12 - Mainnet Preview 5
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/22)
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Finish with VDF | | RT |
-| Account Names | | RT |
-| Mainnet bootstrap checklist  | | VL |
-| Forward compatibility | | RT |
-| Research PIR | | DM |
-| Tests && Bug Fixes | | VM, EC, RT |
-| Fix Clippy warning | | EC |
+| ✅ Finalize VDF for Micro Blocks | | DM, RT |
+| ✅ Replace HashCash with VDF | | EC |
+| ✅ Stabilize Snowball implementation | | EC, VM, DM, RT |
+| ✅ Finalize payment history | | VM |
+| ✅ Finalize blockchain constants | | RT, VL |
+| ✅ Speed up recovery | | RT |
+| ✅ Speed up synchronization | | RT |
+| ✅ Improve monitoring metrics | | VM |
+| ✅ Re-send transaction on timeout | | RT |
+| ✅ Other tests && bug fixes | | EC, VM, DM, RT |
+| ✅ A prototype of Queue Shuffle | | DM |
 
-## <a name="sprint22"></a> Mainnet v1.1
+## <a name="sprint22"></a> Mainnet v1.0
 
 <a href="#plan">Back to the top</a>
 
-🗓️ 2019-07-29 - 2019-08-05
+🗓️ 2019-08-05 - 2019-08-19
 
 🔗 [Issues](https://github.com/stegos/stegos/milestone/23)
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Further Wallet decoupling from Node | | |
-| Add Node API for getting PBC keypair  | | |
-| Staking on Wallet using remote Node's PBC keypair | | |
+| Direct Synchronization | | EC |
+| Forward compatibility | | RT |
+| Refactor Snowball implementation | | RT, DM |
+| Track unspent UTXO in Snowball | | VM, EC |
+| Initial token distribution | | VL |
+| Document API | | RT, EC |
+| Fix clippy warnings | | ? |
