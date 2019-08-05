@@ -524,6 +524,7 @@
 | Forward compatibility design | | RT, VL |
 | Initial token distribution | | VL, JR |
 | | | |
+| Windows binaries | | EC, RT |
 | Document API | | RT, EC |
 | Speed up wallet recovery | | ? |  
 | Start API before recovery | | ? |  
