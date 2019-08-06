@@ -522,17 +522,28 @@
 | Add system monitoring metrics and configure alerts | | EC |
 | Fix panic!() | | VM |
 | Snowball: streamline implementation | | DM, RT |
+| Snowball: rework signature collection | | RT, DM |
+| Fix clippy warnings | | ? |
+| OOM protection | | ? |  
 | Other tests && bug fixes | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Mainnet+v1.0%22) | EC, VM, DM, RT |
 | Forward compatibility design | | RT, VL |
 | Initial token distribution | | VL, JR |
-| | | |
-| Snowball: rework signature collection | | RT, DM |
+| | |
+| Speed up wallet recovery | | ? |  
+| Start API before recovery | | ? |  
+| Document API | | RT, EC |
+
+## <a name="sprint23"></a> Mainnet v1.1
+
+<a href="#plan">Back to the top</a>
+
+🗓️ 2019-08-19 - 
+
+🔗 [Issues](https://github.com/stegos/stegos/milestone/23)
+
+| **TASK**                                       | **ISSUES** | **RESP** |
+| ---------------------------------------------- | ---------- | -------- |
 | Snowball: track unspent UTXO | | VM |
 | Streaming protocol for synchronization | | EC |
 | Rewrite loader to use streaming protocol | | RT |
 | Windows binaries | | EC, RT |
-| Document API | | RT, EC |
-| Speed up wallet recovery | | ? |  
-| Start API before recovery | | ? |  
-| OOM protection | | ? |  
-| Fix clippy warnings | | ? |
