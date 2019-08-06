@@ -516,14 +516,15 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Streaming protocol for synchronization | | EC |
-| Rewrite loader to use streaming protocol | | RT |
+| Stress Testing: run more generators | | EC |
 | Snowball: streamline implementation | | RT, DM |
 | Snowball: track unspent UTXO | | VM |
 | Snowball: rework signature collection | | VM |
 | Forward compatibility design | | RT, VL |
 | Initial token distribution | | VL, JR |
 | | | |
+| Streaming protocol for synchronization | | EC |
+| Rewrite loader to use streaming protocol | | RT |
 | Windows binaries | | EC, RT |
 | Document API | | RT, EC |
 | Speed up wallet recovery | | ? |  
