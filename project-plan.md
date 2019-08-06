@@ -520,12 +520,13 @@
 | Mac CI for Stegos Wallet | | EC |
 | Stress Testing: shutdown nodes | | EC |
 | Add system monitoring metrics and configure alerts | | EC |
-| Fix panic!() | | VM |
+| Fix panic!() | | RT |
 | Snowball: streamline implementation | | DM, RT |
 | Snowball: rework signature collection | | RT, DM |
 | Fix clippy warnings | | ? |
 | OOM protection | | ? |  
 | Other tests && bug fixes | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Mainnet+v1.0%22) | EC, VM, DM, RT |
+| Fuzzing testing | | VM |
 | Forward compatibility design | | RT, VL |
 | Initial token distribution | | VL, JR |
 | | |
