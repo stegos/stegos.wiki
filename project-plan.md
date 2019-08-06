@@ -502,7 +502,7 @@
 | ✅ Speed up synchronization | | RT |
 | ✅ Improve monitoring metrics | | VM |
 | ✅ Re-send transaction on timeout | | RT |
-| ✅ CI for Stegos Wallet | | RT, EC |
+| ✅ Linux CI for Stegos Wallet | | RT |
 | ✅ Other tests && bug fixes | | EC, VM, DM, RT |
 | ✅ A prototype of Queue Shuffle | | DM |
 
@@ -517,12 +517,17 @@
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
 | Stress Testing: run more generators | | EC |
-| Snowball: streamline implementation | | RT, DM |
-| Snowball: track unspent UTXO | | VM |
-| Snowball: rework signature collection | | VM |
+| Mac CI for Stegos Wallet | | EC |
+| Stress Testing: shutdown nodes | | EC |
+| Add system monitoring metrics and configure alerts | | EC |
+| Fix panic!() | | VM |
+| Snowball: streamline implementation | | DM, RT |
+| Other tests && bug fixes | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Mainnet+v1.0%22) | EC, VM, DM, RT |
 | Forward compatibility design | | RT, VL |
 | Initial token distribution | | VL, JR |
 | | | |
+| Snowball: rework signature collection | | RT, DM |
+| Snowball: track unspent UTXO | | VM |
 | Streaming protocol for synchronization | | EC |
 | Rewrite loader to use streaming protocol | | RT |
 | Windows binaries | | EC, RT |
