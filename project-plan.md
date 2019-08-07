@@ -12,9 +12,9 @@
 | **[Sprint #14](#sprint14)**  | 2019-04-08 - 2019-04-19 |  [v0.5 - Testnet 5](https://github.com/stegos/stegos/releases/tag/v0.5) |
 | **[Sprint #15](#sprint15)**  | 2019-04-22 - 2019-05-03 | [v0.6 - Testnet 6](https://github.com/stegos/stegos/releases/tag/v0.6) |
 | **[Sprint #16](#sprint16)**  | 2019-05-06 - 2019-05-17 | [v0.7 - Testnet 7](https://github.com/stegos/stegos/releases/tag/v0.7) |
-| **[Sprint #17](#sprint17)**  | 2019-05-20 - 2019-06-03 | [v0.8 - Mainnet Preview 4](https://github.com/stegos/stegos/releases/tag/v0.8) |
-| **[Sprint #18](#sprint18)**  | 2019-06-03 - 2019-06-17 | [v0.9 - Mainnet Preview 4](https://github.com/stegos/stegos/releases/tag/v0.9) |
-| **[Sprint #19](#sprint19)**  | 2019-06-17 - 2019-07-01 | [v0.10 - Mainnet Preview 4](https://github.com/stegos/stegos/releases/tag/v0.10) |
+| **[Sprint #17](#sprint17)**  | 2019-05-20 - 2019-06-03 | [v0.8 - Mainnet Preview 1](https://github.com/stegos/stegos/releases/tag/v0.8) |
+| **[Sprint #18](#sprint18)**  | 2019-06-03 - 2019-06-17 | [v0.9 - Mainnet Preview 2](https://github.com/stegos/stegos/releases/tag/v0.9) |
+| **[Sprint #19](#sprint19)**  | 2019-06-17 - 2019-07-01 | [v0.10 - Mainnet Preview 3](https://github.com/stegos/stegos/releases/tag/v0.10) |
 | **[Sprint #20](#sprint20)**  | 2019-07-01 - 2019-07-15 | - |
 | **[Sprint #21](#sprint21)**  | 2019-07-15 - 2019-08-05 | [v0.11 - Mainnet Preview 4](https://github.com/stegos/stegos/releases/tag/v0.11) |
 | **[Sprint #22](#sprint22)**  | 2019-08-05 - 2019-08-19 | Mainnet v1.0 |
