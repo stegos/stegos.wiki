@@ -523,15 +523,15 @@
 | ✅ Fix panic!() | | RT |
 | ✅ Snowball: streamline implementation | | DM, RT |
 | Snowball: rework signature collection | | RT, DM |
-| Fix clippy warnings | | ? |
-| OOM protection | | ? |  
-| Other tests && bug fixes | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Mainnet+v1.0%22) | EC, VM, DM, RT |
+| Limit  the maximal size of network packet | | EC |  
 | ✅/🔴 Fuzzing testing | | VM |
 | Forward compatibility design | | RT, VL |
-| Speed up wallet recovery | | ? |  
+| Speed up wallet recovery | | VM |  
 | Streaming protocol for synchronization | | EC |
 | Rewrite loader to use streaming protocol | | RT |
-| ✅ Mainnet launch checklist | | RT |
+| ✅/🔴 Mainnet launch checklist | | RT |
+| Fix clippy warnings | | RT |
+| Other tests && bug fixes | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Mainnet+v1.0%22) | EC, VM, DM, RT |
 | | |
 | Initial token distribution | | VL, JR |
 | Start API before recovery | | ? |  
