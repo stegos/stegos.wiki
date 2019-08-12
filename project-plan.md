@@ -516,21 +516,24 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
-| Stress Testing: run more generators | | EC |
-| Mac CI for Stegos Wallet | | EC |
+| ✅ Stress Testing: run more generators | | EC |
+| ✅ Mac CI for Stegos Wallet | | EC |
 | Stress Testing: shutdown nodes | | EC |
 | Add system monitoring metrics and configure alerts | | EC |
-| Fix panic!() | | RT |
-| Snowball: streamline implementation | | DM, RT |
+| ✅ Fix panic!() | | RT |
+| ✅ Snowball: streamline implementation | | DM, RT |
 | Snowball: rework signature collection | | RT, DM |
 | Fix clippy warnings | | ? |
 | OOM protection | | ? |  
 | Other tests && bug fixes | [link](https://github.com/stegos/stegos/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Mainnet+v1.0%22) | EC, VM, DM, RT |
-| Fuzzing testing | | VM |
+| ✅/🔴 Fuzzing testing | | VM |
 | Forward compatibility design | | RT, VL |
-| Initial token distribution | | VL, JR |
-| | |
 | Speed up wallet recovery | | ? |  
+| Streaming protocol for synchronization | | EC |
+| Rewrite loader to use streaming protocol | | RT |
+| ✅ Mainnet launch checklist | | RT |
+| | |
+| Initial token distribution | | VL, JR |
 | Start API before recovery | | ? |  
 | Document API | | RT, EC |
 
@@ -544,7 +547,6 @@
 
 | **TASK**                                       | **ISSUES** | **RESP** |
 | ---------------------------------------------- | ---------- | -------- |
+| | | 
 | Snowball: track unspent UTXO | | VM |
-| Streaming protocol for synchronization | | EC |
-| Rewrite loader to use streaming protocol | | RT |
 | Windows binaries | | EC, RT |
