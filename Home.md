@@ -17,6 +17,6 @@
   * [Testnet 2](https://github.com/stegos/stegos/releases/tag/v0.2)
   * [Testnet 1](https://github.com/stegos/stegos/releases/tag/v0.1)
 * [Stegos Project Plan](project-plan)
-* [API Documentation](WebSocket-API)
+* [API Documentation](https://docs.stegos.com/about/developers/api)
 * Blog post drafts
 * [FAQ](https://github.com/stegos/stegos/wiki/Stegos-Frequently-Asked-Questions)
