@@ -2,7 +2,8 @@
 
 ## Table of Contents
 
-* [Website](https://stegos.com) 
+* [Website](https://stegos.com)
+* [Developer Portal](https://github.com/stegos/stegos/wiki/Developer-Portal)
 * [Documentation](https://docs.stegos.com) 
 * Whitepaper ([EN](https://stegos.com//docs/stegos-whitepaper.pdf), [CN](https://stegos.com//docs/stegos-whitepaper-zn.pdf))
 * [Releases](https://github.com/stegos/stegos/releases) 
