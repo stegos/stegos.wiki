@@ -5,7 +5,7 @@
 * **Node is up and running**
 * Any [**WebSocket client library**](https://github.com/facundofarias/awesome-websockets) or a browser.
 
-By default, **Node** starts WebSocket API server on `ws://127.0.0.1:3144/` . You can override this value by providing `--api-endpoint` command-line option to **Node** or by setting `STEGOS_API_ENDPOINT` environment variable.
+By default, **Node** starts WebSocket API server on `ws://127.0.0.1:3145/` . You can override this value by providing `--api-endpoint` command-line option to **Node** or by setting `STEGOS_API_ENDPOINT` environment variable.
 
 To communicate with **Node**, you will need **API TOKEN**.
 **API TOKEN** is 16-byte long AES128 encryption key encoded into 24-byte long
