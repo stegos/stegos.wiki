@@ -1,4 +1,4 @@
-Welcome to the Stegos Developer portal.
+Welcome to the Stegos documentation portal, a growing resource for developers and other technically-minded users looking to build their own apps and integrate with the Stegos blockchain.
 
 ## Table of Contents
 
