@@ -5,7 +5,7 @@ Stegos is an evolving project undergoing rapid development. As such, some parts 
 ## Table of Contents
 
 * [Website](https://stegos.com)
-* [Documentation](https://github.com/stegos/stegos/wiki/Developer-Portal)
+* [Documentation](https://github.com/stegos/stegos/wiki/Documentation)
 * Whitepaper ([EN](https://stegos.com//docs/stegos-whitepaper.pdf), [CN](https://stegos.com//docs/stegos-whitepaper-zn.pdf))
 * [Releases](https://github.com/stegos/stegos/releases) 
 * [Technology Demo](https://youtu.be/wb4Q6wyezWM)  
