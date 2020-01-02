@@ -1,7 +1,6 @@
 ## Stegos
 
 * [Website](https://stegos.com) 
-* [Documentation](https://docs.stegos.com) 
 * Whitepaper ([EN](https://stegos.com//docs/stegos-whitepaper.pdf), [CN](https://stegos.com//docs/stegos-whitepaper-zn.pdf))
 * [Releases](https://github.com/stegos/stegos/releases) 
 * [Technology Demo](https://youtu.be/wb4Q6wyezWM)  
