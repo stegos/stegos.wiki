@@ -1,6 +1,6 @@
 ​​Welcome to the Stegos wiki! This wiki contains information about every aspect of the Stegos privacy platform, blockchain and token (STG).
 
-Stegos is an evolving project undergoing rapid development. As such, some parts of this wiki may be incomplete or out of date. If you spot and omission or error, please suggest an edit or get in touch with the Stegos team on Telegram or in our [forums](forum.stegos.com).
+Stegos is an evolving project undergoing rapid development. As such, some parts of this wiki may be incomplete or out of date. If you spot and omission or error, please suggest an edit or get in touch with the Stegos team on Telegram or in our [forums](https://forum.stegos.com).
 
 ## Table of Contents
 
