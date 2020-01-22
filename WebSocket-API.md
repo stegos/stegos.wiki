@@ -11,7 +11,7 @@
 - [Wallet API](#wallet-api)
     - [List accounts](#list-accounts)
     - [Create account](#create-account)
-    - [Delekste account](#delete-account)
+    - [Delete account](#delete-account)
     - [Get recovery phrase](#get-recovery-phrase)
     - [Recover account](#recover-account)
     - [Unlock account](#unlock-account)
