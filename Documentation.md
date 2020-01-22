@@ -4,4 +4,5 @@ Welcome to the Stegos documentation portal, a growing resource for developers an
 
 * [Building From Source](https://github.com/stegos/stegos/wiki/Building-from-Source)
 * [Data Directory Layout](https://github.com/stegos/stegos/wiki/Data-Directory-Layout)
-* [WebSocket API](https://github.com/stegos/stegos/wiki/WebSocket-API) 
+* [WebSocket API](https://github.com/stegos/stegos/wiki/WebSocket-API)
+* [Exchange Integration](https://github.com/stegos/stegos/wiki/Exchange-Integration)
