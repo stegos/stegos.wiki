@@ -1,6 +1,6 @@
 **Stegos Node** offers experimental asynchronous **WebSocket API**. This API allows you to manage accounts, create and track transactions, receive notifications and so on.
 
-### Prerequisites
+# Prerequisites
 
 * **Node is up and running**
 * Any [**WebSocket client library**](https://github.com/facundofarias/awesome-websockets) or a browser.
@@ -29,9 +29,9 @@ C:\Users\$USER\AppData\Roaming\api.token
 ```
 ___
 
-### Protocol
+# Protocol
 
-#### Framing
+## Framing
 
 **API** uses **Text** WebSocket frames. Binary frames are no currently supported.
 
@@ -198,7 +198,7 @@ func main() {
 ```
 
 
-#### Payload
+## Payload
 
 Payload is just a pure JSON:
 
@@ -229,7 +229,7 @@ There are two kinds of JSON messages:
 1. Remote Procedure Calls (RPC) from a client to the server.
 2. Out-of-band notifications from the server to a client.
 
-#### Remote Procedure Calls
+## Remote Procedure Calls
 
 Remote procedure calls are similar to JSON-RPC:
 
@@ -279,7 +279,7 @@ Field `type` is a discriminator of requests and responses as well as notificatio
 }
 ```
 
-#### Notifications
+## Notifications
 
 Out-of-band notifications are sent by server to notify a client about some events, e.g.when block has been added or accounts's balance has changed:
 
@@ -295,7 +295,7 @@ Notifications never have `id` field. For synchronous client library, you can fil
 
 ___
 
-### Wallet API
+# Wallet API
 
 **Stegos Node** provides API to manage accounts and sending transactions.
 
@@ -358,7 +358,7 @@ Each **Account** can be recovered using 24-word **Recovery Phrase**. This recove
 * **Sealed** account doesn't store sensitive information in the memory, such as secret key, balance, history and other.**Sealed** account can't create transaction and spent your money. Since secret key is not loaded, **Sealed** account also doesn't receive notifications about incoming payments.
 * **Unsealed** account has secret key loaded into the memory.**Unsealed** account can create transactions, receive notification about incoming payments and perform other actions. In order to unseal account, a password is needed. Currently account is not **Sealed** automatically by a timeout, but this feature may be added in the future.
 
-#### List Accounts
+## List Accounts
 
 Returns a list of account.
 
@@ -384,7 +384,7 @@ Returns a list of account.
 }
 ```
 
-#### Create Account
+## Create Account
 
 Creates a new account.
 
@@ -406,7 +406,7 @@ Creates a new account.
 }
 ```
 
-#### Delete Account
+## Delete Account
 
 **Request:**
 
@@ -426,7 +426,7 @@ Creates a new account.
 }
 ```
 
-#### Get Recovery Phrase
+## Get Recovery Phrase
 
 Returns 24-word recovery phrase.
 
@@ -454,7 +454,7 @@ Returns 24-word recovery phrase.
 
 * `last_public_address_id` - ID of the last created public address. Remember this number if you want to recover public addresses.
 
-#### Recover Account
+## Recover Account
 
 Recovers an account from 24-word recovery phrase:
 
@@ -479,7 +479,7 @@ Recovers an account from 24-word recovery phrase:
 }
 ```
 
-#### Unseal Account
+## Unseal Account
 
 Unseals an account, i.e.loads a secret key to the memory.
 
@@ -502,7 +502,7 @@ Unseals an account, i.e.loads a secret key to the memory.
 }
 ```
 
-#### Seal Account
+## Seal Account
 
 Seals an account, i.e., removes an account's secret key from memory.
 
@@ -526,7 +526,7 @@ Seals an account, i.e., removes an account's secret key from memory.
 }
 ```
 
-#### Change Password
+## Change Password
 
 Re-encrypts an account's sensitive data using a new password.
 
@@ -551,7 +551,7 @@ Re-encrypts an account's sensitive data using a new password.
 }
 ```
 
-#### Account Information
+## Account Information
 
 Returns information about account's public key (address).
 
@@ -577,7 +577,7 @@ Returns information about account's public key (address).
 }
 ```
 
-#### Balance Information
+## Balance Information
 
 Returns information about current and availabe account's balances.
 
@@ -624,7 +624,7 @@ Returns information about current and availabe account's balances.
 - `current` - total amount, including in-flight transactions and locked UTXO.
 - `available` - amount available to spent.
 
-#### Balance Notifications
+## Balance Notifications
 
 Sent when an account's balance has been changed.
 
@@ -652,7 +652,7 @@ Sent when an account's balance has been changed.
 }
 ```
 
-#### UTXO Information
+## UTXO Information
 
 Returns information about account's UTXO.
 
@@ -689,7 +689,7 @@ Returns information about account's UTXO.
 }
 ```
 
-#### Create Public Address
+## Create Public Address
 
 Creates a new public address.
 
@@ -715,7 +715,7 @@ Creates a new public address.
 }
 ```
 
-#### Public Addresses Information
+## Public Addresses Information
 
 Returns information about created public addresses.
 
@@ -744,7 +744,7 @@ Returns information about created public addresses.
 }
 ```
 
-#### Payments
+## Payments
 
 API for creating transactions to transfer money.
 
@@ -890,7 +890,7 @@ API for creating transactions to transfer money.
   + `committed` - finalized by the consensus.
   + `conflicted` - rejected because of conflict with another TX.
 
-#### Cloak
+## Cloak
 
 Exchange all uncloaked tokens to cloaked tokens.
 
@@ -910,7 +910,7 @@ Exchange all uncloaked tokens to cloaked tokens.
 
 See Payment.
 
-#### Stake
+## Stake
 
 Stake token into the escrow to become an validator.
 
@@ -931,7 +931,7 @@ Stake token into the escrow to become an validator.
 
 See Payment.
 
-#### Unstake
+## Unstake
 
 Unstake tokens from the escrow.
 
@@ -959,7 +959,7 @@ Unstake tokens from the escrow.
 
 See Payment.
 
-#### Restake
+## Restake
 
 Forcefully re-stake (refresh) expering tokens in the escrow. Usually this operation is performed automatically by **Node8*.
 
@@ -978,7 +978,7 @@ Forcefully re-stake (refresh) expering tokens in the escrow. Usually this operat
 
 See Payment.
 
-#### Validate Certificate
+## Validate Certificate
 
 Validate a payment certificate for a payment. This API is doesn't require existing account.
 
@@ -1015,7 +1015,7 @@ Request:
 * `timestamp` - a timestamp from the block.
 * `amount` - decrypted amount.
 
-#### Payment History
+## Payment History
 
 Validate a payment certificate for a payment. This API is doesn't require existing account.
 
@@ -1102,9 +1102,9 @@ Validate a payment certificate for a payment. This API is doesn't require existi
 
 ___
 
-### Node API
+# Node API
 
-#### Status Information
+## Status Information
 
 Return information about the current Node status.
 
@@ -1132,7 +1132,7 @@ Return information about the current Node status.
 }
 ```
 
-#### Status Notification
+## Status Notification
 
 Subscribe for Node status changes.
 
@@ -1176,7 +1176,7 @@ Subscribe for Node status changes.
 }
 ```
 
-#### Blockchain Information
+## Blockchain Information
 
 Get information about a micro/macro block.
 
@@ -1346,7 +1346,7 @@ Get information about a micro/macro block.
 }
 ```
 
-#### Blockchain Notifications
+## Blockchain Notifications
 
 Subscribe for the raw Blockchain changes.
 
@@ -1559,7 +1559,7 @@ Subscribe for the raw Blockchain changes.
 }
 ```
 
-#### Pop Micro Block
+## Pop Micro Block
 
 Pop the last micro block. For debug purposes only.
 
@@ -1575,7 +1575,7 @@ Pop the last micro block. For debug purposes only.
 }
 ```
 
-#### Escrow Information
+## Escrow Information
 
 Show UTXO in the escrow,
 
@@ -1618,7 +1618,7 @@ bbbd38e666ddf86d99a9dc709513b5537d7e723349ecacdb1992c861dce8e49ac6fb329f70364698
 }
 ```
 
-#### Election Information
+## Election Information
 
 **Request:**
 
@@ -1641,7 +1641,7 @@ bbbd38e666ddf86d99a9dc709513b5537d7e723349ecacdb1992c861dce8e49ac6fb329f70364698
 }
 ```
 
-#### Enable Restaking
+## Enable Restaking
 
 **Request:**
 
@@ -1673,9 +1673,9 @@ bbbd38e666ddf86d99a9dc709513b5537d7e723349ecacdb1992c861dce8e49ac6fb329f70364698
 
 ___
 
-### Use Cases
+# Use Cases
 
-#### Transaction Tracking
+## Transaction Tracking
 
 1) Initiate a new transaction by using `payment` , `secure_payment` or `public_payment` call:
 
