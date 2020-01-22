@@ -1,5 +1,47 @@
 **Stegos Node** offers experimental asynchronous **WebSocket API**. This API allows you to manage accounts, create and track transactions, receive notifications and so on.
 
+# Table of Contents
+
+- [Prerequisites](#prerequisites)
+- [Protocol](#protocol)
+    - [Framing](#framing)
+    - [Payload](#payload)
+    - [Remote procedure calls](#remote-procedure-calls)
+    - [Notifications](#notifications)
+- [Wallet API](#wallet-api)
+    - [List accounts](#list-accounts)
+    - [Create account](#create-account)
+    - [Delekste account](#delete-account)
+    - [Get recovery phrase](#get-recovery-phrase)
+    - [Recover account](#recover-account)
+    - [Unlock account](#unlock-account)
+    - [Lock account](#lock-account)
+    - [Change password](#change-password)
+    - [Account information](#account-information)
+    - [Balance information](#balance-information)
+    - [Balance notifications](#balance-notifications)
+    - [UTXO information](#utxo-information)
+    - [Create public address](#create-public-address)
+    - [Public address information](#public-address-information)
+- [Payments](#payments)
+    - [Cloak](#cloak)
+    - [Stake](#stake)
+    - [Unstake](#unstake)
+    - [Restake](#restake)
+    - [Validate Certificate](#validate-certificate)
+    - [Payment history](#payment-history)
+- [Node API](#node-api)
+    - [Status information](#status-information)
+    - [Status notification](#status-notification)
+    - [Blockchain information](#blockchain-information)
+    - [Blockchain notifications](#blockchain-notifications)
+    - [Pop microblock](#pop-microblock)
+    - [Staking information](#staking-information)
+    - [Election information](#election-information)
+    - [Enable restaking](#enable-information)
+- [Use cases](#use-cases)
+    - [Tracking transactions](#tracking-transactions)
+
 # Prerequisites
 
 * **Node is up and running**
@@ -479,9 +521,9 @@ Recovers an account from 24-word recovery phrase:
 }
 ```
 
-## Unseal Account
+## Unlock Account
 
-Unseals an account, i.e.loads a secret key to the memory.
+Unlocks an account and loads its private key into memory.
 
 **Request:**
 
@@ -502,9 +544,9 @@ Unseals an account, i.e.loads a secret key to the memory.
 }
 ```
 
-## Seal Account
+## Lock Account
 
-Seals an account, i.e., removes an account's secret key from memory.
+Locks an account and removes its private key from memory.
 
 **Unsealed:** yes
 
@@ -744,11 +786,11 @@ Returns information about created public addresses.
 }
 ```
 
-## Payments
+# Payments
 
 API for creating transactions to transfer money.
 
-**Unsealed:** yes
+**Unlocked:** yes
 
 **Request:**
 
@@ -961,9 +1003,9 @@ See Payment.
 
 ## Restake
 
-Forcefully re-stake (refresh) expering tokens in the escrow. Usually this operation is performed automatically by **Node8*.
+Forcefully re-stake (refresh) expiring tokens in the escrow. Usually this operation is performed automatically by **Node8*.
 
-**Unsealed:** no, secret key is not needed for this operation.
+**Unlocked:** no, secret key is not needed for this operation.
 
 **Request:**
 
@@ -1033,7 +1075,7 @@ Validate a payment certificate for a payment. This API is doesn't require existi
 **Response:**
 
 ```js
-{                                                                                                                            [31/9149]
+{
   "account_id": "1",
   "type": "history_info",
   "log": [
@@ -1559,7 +1601,7 @@ Subscribe for the raw Blockchain changes.
 }
 ```
 
-## Pop Micro Block
+## Pop Microblock
 
 Pop the last micro block. For debug purposes only.
 
@@ -1575,9 +1617,9 @@ Pop the last micro block. For debug purposes only.
 }
 ```
 
-## Escrow Information
+## Staking Information
 
-Show UTXO in the escrow,
+Show staked UTXO,
 
 **Request:**
 
@@ -1675,7 +1717,7 @@ ___
 
 # Use Cases
 
-## Transaction Tracking
+## Tracking Transactions
 
 1) Initiate a new transaction by using `payment` , `secure_payment` or `public_payment` call:
 
