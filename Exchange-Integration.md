@@ -1,3 +1,13 @@
+# Table of Contents
+
+- [Transaction Signing](#transaction-signing)
+- [Integration design](#integration-design)
+- [Exchange API (offline signing)](#exchange-api)
+- [Websocket protocol](#websocket-protocol)
+- [Outputs list](#outputs-list)
+- [Creating and signing transactions](#creating-and-signing-transactions)
+- [Broadcasting transactions](#broadcasting-transactions)
+
 In a private coin like Stegos, where each utxo has a cloaked public key, one usually needs a secret key to find whether a particular utxo belongs to a particular user.
 
 Exchange services usually handle a large number of users. For security reasons, they store secret keys in a secure place, often without access to the internet. Thus the standard Stegos approach is incompatible with standard exchange processes.
@@ -6,7 +16,7 @@ To get around this problem, for exchanges we make use of `Public` outputs.
 
 Public outputs are already used in the validator service award: they store recipient and amount data in open form. This means anybody can see this data, for example via a block explorer.
 
-### Transaction signing
+# Transaction signing
 
 Stegos handles transaction signing differently from the standard `sign(bytes, secret_key)` approach: in order to sign a transaction, it is necessary to calculate data based on inputs and outputs.
 
@@ -14,7 +24,7 @@ So transaction signing cannot be split from serialization. To simplify this proc
 `create_raw_transaction` to sign transactions from raw data.
 
 
-### Integration design
+# Integration design
 
 To allow exchanges to store secret keys in a separate location without access to the internet, we propose a new architecture.
 
@@ -38,15 +48,15 @@ In order to fully isolate `Cold wallet` from the network, it is also necessary t
 Finally, it is necessary to send transactions to the network. To do this, use the `broadcast_transaction` method.
 
 
-### Exchange API (offline signing) 
+# Exchange API (offline signing) 
 
 To allow exchanges to split their keys, we designed an API for offline signing.
 
-#### Websocket protocol
+## Websocket protocol
 
 For all integration we use the same protocol described in the protocol section of the websocket API page.
 
-#### Outputs list
+## Outputs list
 
 Returns full output blobs, by UTXO IDs.
 
@@ -93,7 +103,7 @@ Returns full output blobs, by UTXO IDs.
 }
 ```
 
-#### Creating and signing transaction
+## Creating and signing transactions
 
 Creates transaction based on array of UTXO IDs, and pre-filled data for newly created outputs.
 
@@ -179,7 +189,7 @@ If an input is missing from the **unspent_list**, inputs will be searched in the
 
 ```
 
-#### Broadcasting transaction
+## Broadcasting transaction
 
 **Request**
 
